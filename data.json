@@ -8620,7 +8620,7 @@
    "time": "17:00",
    "vs": "WAS",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8632,24 +8632,25 @@
     },
     {
      "pos": "SF",
-     "name": "Tristan da Silva"
-    },
-    {
-     "pos": "PF",
      "name": "Franz Wagner"
     },
     {
-     "pos": "C",
+     "pos": "PF",
      "name": "Wendell Carter"
+    },
+    {
+     "pos": "C",
+     "name": "Goga Bitadze"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "WAS": {
    "date": "2026-11-28",
    "time": "17:00",
    "vs": "ORL",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8665,13 +8666,14 @@
     },
     {
      "pos": "PF",
-     "name": "Anthony Davis"
+     "name": "Bilal Coulibaly"
     },
     {
      "pos": "C",
      "name": "Alex Sarr"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "BKN": {
    "date": "2026-11-28",
@@ -15886,7 +15888,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-11-28T21:30:38+00:00",
+  "read_at": "2026-11-28T21:33:43+00:00",
   "date": "2026-11-28",
   "games": {
    "ORL@WAS": {
@@ -19289,18 +19291,6 @@
   },
   {
    "team": "CHI",
-   "player": "Noa Essengue",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Thumb",
-   "upd": "2026-11-27",
-   "until": "",
-   "note": "",
-   "through": "2026-11-30",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Noa%20Essengue"
-  },
-  {
-   "team": "CHI",
    "player": "Norman Powell",
    "src": "CBS",
    "kind": "O",
@@ -19310,6 +19300,18 @@
    "note": "Expected to be out until at least Dec 1",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Norman%20Powell"
+  },
+  {
+   "team": "CHI",
+   "player": "Noa Essengue",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Thumb",
+   "upd": "2026-11-27",
+   "until": "",
+   "note": "",
+   "through": "2026-11-30",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Noa%20Essengue"
   },
   {
    "team": "CHI",
@@ -19913,18 +19915,6 @@
   },
   {
    "team": "OKC",
-   "player": "Aday Mara",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Lower Leg",
-   "upd": "2026-11-27",
-   "until": "2026-11-30",
-   "note": "Expected to be out until at least Nov 30",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Aday%20Mara"
-  },
-  {
-   "team": "OKC",
    "player": "Nikola Topic",
    "src": "CBS",
    "kind": "O",
@@ -19934,6 +19924,18 @@
    "note": "Expected to be out until at least Dec 13",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Nikola%20Topic"
+  },
+  {
+   "team": "OKC",
+   "player": "Aday Mara",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Lower Leg",
+   "upd": "2026-11-27",
+   "until": "2026-11-30",
+   "note": "Expected to be out until at least Nov 30",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Aday%20Mara"
   },
   {
    "team": "OKC",
@@ -19985,6 +19987,18 @@
   },
   {
    "team": "ORL",
+   "player": "Anthony Black",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Back",
+   "upd": "2026-11-28",
+   "until": "2026-11-29",
+   "note": "Expected to be out until at least Nov 29",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Anthony%20Black"
+  },
+  {
+   "team": "ORL",
    "player": "Kevin Porter",
    "src": "CBS",
    "kind": "O",
@@ -19994,18 +20008,6 @@
    "note": "Expected to be out until at least Nov 29",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Kevin%20Porter"
-  },
-  {
-   "team": "ORL",
-   "player": "Anthony Black",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Back",
-   "upd": "2026-11-27",
-   "until": "",
-   "note": "",
-   "through": "2026-11-30",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Anthony%20Black"
   },
   {
    "team": "ORL",
@@ -20335,12 +20337,12 @@
    "team": "WAS",
    "player": "Anthony Davis",
    "src": "CBS",
-   "kind": "G",
+   "kind": "O",
    "injury": "Illness",
    "upd": "2026-11-28",
-   "until": "",
-   "note": "",
-   "through": "2026-11-30",
+   "until": "2026-11-30",
+   "note": "Expected to be out until at least Nov 30",
+   "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Anthony%20Davis"
   },
   {
@@ -24798,7 +24800,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-11-28T21:30:38+00:00",
+ "generated_at": "2026-11-28T21:33:43+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -24809,24 +24811,28 @@
   "espn_depth": {
    "ok": true,
    "at": "2026-11-28T21:30:34+00:00",
-   "teams": 30
+   "teams": 30,
+   "reused": true
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-11-28T21:30:35+00:00",
+   "at": "2026-11-28T21:33:42+00:00",
    "teams": 10,
    "injuries": 50
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-11-28T21:30:35+00:00",
+   "at": "2026-11-28T21:33:42+00:00",
    "teams": 10,
-   "verified": 0,
-   "used": []
+   "verified": 2,
+   "used": [
+    "ORL",
+    "WAS"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-11-28T21:30:35+00:00",
+   "at": "2026-11-28T21:33:42+00:00",
    "current_players": 484,
    "last_players": 582
   },
@@ -24836,17 +24842,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-11-28T21:30:36+00:00",
+   "at": "2026-11-28T21:33:42+00:00",
    "count": 105
   },
   "covers": {
    "ok": true,
-   "at": "2026-11-28T21:30:36+00:00",
+   "at": "2026-11-28T21:33:43+00:00",
    "count": 98
   },
   "espn": {
    "ok": true,
-   "at": "2026-11-28T21:30:36+00:00",
+   "at": "2026-11-28T21:33:43+00:00",
    "count": 106
   },
   "x": {
@@ -24855,39 +24861,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-11-28T21:30:37+00:00",
+   "at": "2026-11-28T21:33:43+00:00",
    "players": 95,
    "read_at": "2026-11-28T21:30:36+00:00",
    "saved_for_history": 111
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-11-28T21:30:37+00:00",
+   "at": "2026-11-28T21:33:43+00:00",
    "players": 56,
    "read_at": "2026-11-28T21:30:37+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-11-28T21:30:38+00:00",
+   "at": "2026-11-28T21:33:43+00:00",
    "players": 10,
    "read_at": "2026-11-28T21:30:37+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-11-28T21:30:38+00:00",
+   "at": "2026-11-28T21:33:43+00:00",
    "games": 5,
-   "read_at": "2026-11-28T21:30:38+00:00"
+   "read_at": "2026-11-28T21:33:43+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-11-28T21:30:38+00:00",
+   "at": "2026-11-28T21:33:43+00:00",
    "injuries": 47,
    "notes": 156,
    "read_at": "2026-11-28T21:30:38+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-11-28T21:30:38+00:00",
+   "at": "2026-11-28T21:33:43+00:00",
    "count": 52
   }
  }
