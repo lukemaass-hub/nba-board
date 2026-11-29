@@ -8707,7 +8707,7 @@
    "time": "16:00",
    "vs": "BOS",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -14538,7 +14538,7 @@
  },
  "expected_minutes": {},
  "sportsline": {
-  "read_at": "2026-11-29T20:30:21+00:00",
+  "read_at": "2026-11-29T20:45:39+00:00",
   "date": "2026-11-29",
   "players": [
    {
@@ -15720,7 +15720,7 @@
   ]
  },
  "rotowire_minutes": {
-  "read_at": "2026-11-29T20:30:21+00:00",
+  "read_at": "2026-11-29T20:45:39+00:00",
   "date": "2026-11-29",
   "players": [
    {
@@ -15899,11 +15899,6 @@
     "min": 35.0
    },
    {
-    "player": "Giannis Antetokounmpo",
-    "team": "MIA",
-    "min": 33.0
-   },
-   {
     "player": "Pelle Larsson",
     "team": "MIA",
     "min": 27.0
@@ -15914,6 +15909,16 @@
     "min": 23.0
    },
    {
+    "player": "Bobby Portis",
+    "team": "MIA",
+    "min": 17.0
+   },
+   {
+    "player": "G. Antetokounmpo",
+    "team": "MIA",
+    "min": 33.0
+   },
+   {
     "player": "Ryan Conwell",
     "team": "MIA",
     "min": 26.0
@@ -15922,11 +15927,6 @@
     "player": "Andrew Wiggins",
     "team": "MIA",
     "min": 25.0
-   },
-   {
-    "player": "Bobby Portis",
-    "team": "MIA",
-    "min": 17.0
    },
    {
     "player": "Myron Gardner",
@@ -16256,7 +16256,7 @@
   ]
  },
  "fantasypros": {
-  "read_at": "2026-11-29T20:30:22+00:00",
+  "read_at": "2026-11-29T20:45:40+00:00",
   "date": "2026-11-29",
   "players": [
    {
@@ -16313,7 +16313,7 @@
  },
  "expected_mix": {
   "date": "2026-11-29",
-  "read_at": "2026-11-29T20:30:22+00:00",
+  "read_at": "2026-11-29T20:45:40+00:00",
   "players": [
    {
     "player": "Giannis Antetokounmpo",
@@ -16592,6 +16592,18 @@
     "src": "RotoWire"
    },
    {
+    "player": "Bobby Portis",
+    "team": "MIA",
+    "min": 17.0,
+    "src": "RotoWire"
+   },
+   {
+    "player": "G. Antetokounmpo",
+    "team": "MIA",
+    "min": 33.0,
+    "src": "RotoWire"
+   },
+   {
     "player": "Ryan Conwell",
     "team": "MIA",
     "min": 26.0,
@@ -16601,12 +16613,6 @@
     "player": "Andrew Wiggins",
     "team": "MIA",
     "min": 25.0,
-    "src": "RotoWire"
-   },
-   {
-    "player": "Bobby Portis",
-    "team": "MIA",
-    "min": 17.0,
     "src": "RotoWire"
    },
    {
@@ -17670,15 +17676,9 @@
   ]
  },
  "lines": {
-  "read_at": "2026-11-29T20:39:32+00:00",
+  "read_at": "2026-11-29T20:45:40+00:00",
   "date": "2026-11-29",
   "games": {
-   "MIA@CLE": {
-    "fav": "CLE",
-    "spread": 1.5,
-    "details": "CLE -1.5",
-    "provider": "DraftKings"
-   },
    "LAL@MEM": {
     "fav": "LAL",
     "spread": 4.5,
@@ -17778,7 +17778,7 @@
   }
  },
  "presserwire": {
-  "read_at": "2026-11-29T20:30:22+00:00",
+  "read_at": "2026-11-29T20:45:40+00:00",
   "injuries": [
    {
     "team": "ATL",
@@ -18915,6 +18915,15 @@
   ],
   "notes": [
    {
+    "team": "SAS",
+    "players": [
+     "Tobias Harris"
+    ],
+    "text": "On Tobias Harris, Spurs coach Mitch Johnson said before facing Boston: \"I would say ramping up the participation and the live-like intensity on the court. ... I think he will be back soon or start soon. I guess he's not back with us, but back on the court for him.\"",
+    "at": "2026-11-29T20:31:27+00:00",
+    "url": "https://x.com/nbapresserwire/status/2127138392924369160"
+   },
+   {
     "team": "DAL",
     "players": [
      "Caleb Martin",
@@ -19832,15 +19841,6 @@
     "url": "https://presserwire.com/nba/availability.html"
    },
    {
-    "team": "SAS",
-    "players": [
-     "Tobias Harris"
-    ],
-    "text": "Spurs coach Mitch Johnson said Tobias Harris is \"progressing well.\" On a return before Christmas: \"For his sake, I hope so.\" He said they'll take it \"very methodical\" and \"whenever he comes back, it'll be later than he wanted and later than he probably could.\"",
-    "at": "2026-11-18T00:33:10+00:00",
-    "url": "https://x.com/nbapresserwire/status/2122850567735394763"
-   },
-   {
     "team": "OKC",
     "players": [
      "Micah Peavy"
@@ -20381,6 +20381,28 @@
   ]
  },
  "news": [
+  {
+   "id": "nba541515",
+   "player": "Lawson Lovering",
+   "headline": "Starting Sunday sans Edey",
+   "text": "Lovering will start Sunday's game against the Lakers.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/lawson-lovering-6744",
+   "at": "2026-11-29T20:43:00+00:00",
+   "team": "MEM"
+  },
+  {
+   "id": "nba541514",
+   "player": "Bobby Portis",
+   "headline": "Starting Sunday",
+   "text": "Portis will start Sunday's game against Cleveland.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/bobby-portis-3705",
+   "at": "2026-11-29T20:40:00+00:00",
+   "team": "MIA"
+  },
   {
    "id": "nba541511",
    "player": "Jaylon Tyson",
@@ -21485,18 +21507,6 @@
   },
   {
    "team": "ATL",
-   "player": "CJ McCollum",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Calf",
-   "upd": "2026-11-17",
-   "until": "2026-12-19",
-   "note": "Expected to be out until at least Dec 19",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=CJ%20McCollum"
-  },
-  {
-   "team": "ATL",
    "player": "Asa Newell",
    "src": "CBS",
    "kind": "O",
@@ -21506,6 +21516,18 @@
    "note": "Expected to be out until at least Mar 17",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Asa%20Newell"
+  },
+  {
+   "team": "ATL",
+   "player": "CJ McCollum",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Calf",
+   "upd": "2026-11-17",
+   "until": "2026-12-19",
+   "note": "Expected to be out until at least Dec 19",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=CJ%20McCollum"
   },
   {
    "team": "ATL",
@@ -21535,12 +21557,12 @@
    "team": "BOS",
    "player": "Mitchell Robinson",
    "src": "CBS",
-   "kind": "G",
+   "kind": "O",
    "injury": "Illness",
-   "upd": "2026-11-28",
-   "until": "",
-   "note": "",
-   "through": "2026-12-01",
+   "upd": "2026-11-29",
+   "until": "2026-11-30",
+   "note": "Expected to be out until at least Nov 30",
+   "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Mitchell%20Robinson"
   },
   {
@@ -21761,18 +21783,6 @@
   },
   {
    "team": "DET",
-   "player": "Taurean Prince",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Knee",
-   "upd": "2026-11-24",
-   "until": "2026-12-26",
-   "note": "Expected to be out until at least Dec 26",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Taurean%20Prince"
-  },
-  {
-   "team": "DET",
    "player": "Ebuka Okorie",
    "src": "CBS",
    "kind": "O",
@@ -21782,6 +21792,18 @@
    "note": "Expected to be out until at least Dec 13",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Ebuka%20Okorie"
+  },
+  {
+   "team": "DET",
+   "player": "Taurean Prince",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Knee",
+   "upd": "2026-11-24",
+   "until": "2026-12-26",
+   "note": "Expected to be out until at least Dec 26",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Taurean%20Prince"
   },
   {
    "team": "DET",
@@ -21869,18 +21891,6 @@
   },
   {
    "team": "IND",
-   "player": "Johnny Furphy",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Knee",
-   "upd": "2026-11-28",
-   "until": "2026-12-13",
-   "note": "Expected to be out until at least Dec 13",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Johnny%20Furphy"
-  },
-  {
-   "team": "IND",
    "player": "Quenton Jackson",
    "src": "CBS",
    "kind": "G",
@@ -21890,6 +21900,18 @@
    "note": "",
    "through": "2026-12-01",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Quenton%20Jackson"
+  },
+  {
+   "team": "IND",
+   "player": "Johnny Furphy",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Knee",
+   "upd": "2026-11-28",
+   "until": "2026-12-13",
+   "note": "Expected to be out until at least Dec 13",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Johnny%20Furphy"
   },
   {
    "team": "IND",
@@ -21917,6 +21939,18 @@
   },
   {
    "team": "LAC",
+   "player": "Bradley Beal",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Knee",
+   "upd": "2026-11-29",
+   "until": "2026-12-06",
+   "note": "Expected to be out until at least Dec 6",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Bradley%20Beal"
+  },
+  {
+   "team": "LAC",
    "player": "Yanic Konan Niederhauser",
    "src": "CBS",
    "kind": "G",
@@ -21926,18 +21960,6 @@
    "note": "",
    "through": "2026-12-01",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Yanic%20Konan%20Niederhauser"
-  },
-  {
-   "team": "LAC",
-   "player": "Bradley Beal",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Knee",
-   "upd": "2026-11-05",
-   "until": "2026-11-29",
-   "note": "Expected to be out until at least Nov 29",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Bradley%20Beal"
   },
   {
    "team": "LAC",
@@ -21962,18 +21984,6 @@
    "note": "Expected to be out until at least Dec 1",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Zach%20Edey"
-  },
-  {
-   "team": "MEM",
-   "player": "Isaiah Stewart",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Hip",
-   "upd": "2026-11-28",
-   "until": "",
-   "note": "",
-   "through": "2026-12-01",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Isaiah%20Stewart"
   },
   {
    "team": "MEM",
@@ -22349,15 +22359,27 @@
   },
   {
    "team": "ORL",
-   "player": "Noah Penda",
+   "player": "Paolo Banchero",
    "src": "CBS",
    "kind": "O",
-   "injury": "Hamstring",
+   "injury": "Ankle",
    "upd": "2026-11-29",
    "until": "2026-12-06",
    "note": "Expected to be out until at least Dec 6",
    "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Noah%20Penda"
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Paolo%20Banchero"
+  },
+  {
+   "team": "ORL",
+   "player": "Izaiyah Nelson",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Ankle",
+   "upd": "2026-11-29",
+   "until": "2026-12-06",
+   "note": "Expected to be out until at least Dec 6",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Izaiyah%20Nelson"
   },
   {
    "team": "ORL",
@@ -22385,27 +22407,15 @@
   },
   {
    "team": "ORL",
-   "player": "Izaiyah Nelson",
+   "player": "Noah Penda",
    "src": "CBS",
    "kind": "O",
-   "injury": "Ankle",
+   "injury": "Hamstring",
    "upd": "2026-11-29",
    "until": "2026-12-06",
    "note": "Expected to be out until at least Dec 6",
    "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Izaiyah%20Nelson"
-  },
-  {
-   "team": "ORL",
-   "player": "Paolo Banchero",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Ankle",
-   "upd": "2026-11-29",
-   "until": "2026-12-06",
-   "note": "Expected to be out until at least Dec 6",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Paolo%20Banchero"
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Noah%20Penda"
   },
   {
    "team": "ORL",
@@ -22457,18 +22467,6 @@
   },
   {
    "team": "PHI",
-   "player": "Joel Embiid",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Foot",
-   "upd": "2026-11-28",
-   "until": "",
-   "note": "",
-   "through": "2026-12-01",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Joel%20Embiid"
-  },
-  {
-   "team": "PHI",
    "player": "Dean Wade",
    "src": "CBS",
    "kind": "G",
@@ -22478,6 +22476,18 @@
    "note": "",
    "through": "2026-12-01",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Dean%20Wade"
+  },
+  {
+   "team": "PHI",
+   "player": "Joel Embiid",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Foot",
+   "upd": "2026-11-28",
+   "until": "",
+   "note": "",
+   "through": "2026-12-01",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Joel%20Embiid"
   },
   {
    "team": "PHI",
@@ -22579,12 +22589,12 @@
    "team": "SAC",
    "player": "Zach LaVine",
    "src": "CBS",
-   "kind": "G",
+   "kind": "O",
    "injury": "Knee",
-   "upd": "2026-11-26",
-   "until": "",
-   "note": "",
-   "through": "2026-12-01",
+   "upd": "2026-11-29",
+   "until": "2026-11-30",
+   "note": "Expected to be out until at least Nov 30",
+   "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Zach%20LaVine"
   },
   {
@@ -22610,18 +22620,6 @@
    "note": "Out for the season",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Ben%20Simmons"
-  },
-  {
-   "team": "SAS",
-   "player": "Keldon Johnson",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Knee",
-   "upd": "2026-11-28",
-   "until": "",
-   "note": "",
-   "through": "2026-12-01",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Keldon%20Johnson"
   },
   {
    "team": "SAS",
@@ -24652,6 +24650,18 @@
    "url": "https://www.espn.com/nba/injuries#:~:text=Richie%20Saunders"
   },
   {
+   "team": "MIA",
+   "player": "Giannis Antetokounmpo",
+   "src": "ESPN",
+   "kind": "G",
+   "injury": "Left Achilles",
+   "upd": "2026-11-29",
+   "until": "",
+   "note": "Antetokounmpo recorded 22 points (10-19 FG, 0-4 3Pt, 2-6 FT), 23 rebounds and three assists across 32 minutes in Friday's 108-105 win over the Knicks.",
+   "through": "2026-12-01",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Giannis%20Antetokounmpo"
+  },
+  {
    "team": "MIL",
    "player": "Kyle Kuzma",
    "src": "ESPN",
@@ -26552,6 +26562,19 @@
    "at": "2026-11-29T00:09:56+00:00"
   },
   {
+   "team": "MIA",
+   "player": "Giannis Antetokounmpo",
+   "src": "RotoWire",
+   "kind": "G",
+   "injury": "",
+   "upd": "2026-11-29",
+   "until": "",
+   "note": "RotoWire tag: Ques",
+   "through": "2026-11-29",
+   "st": "q",
+   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=G.%20Antetokounmpo"
+  },
+  {
    "team": "CLE",
    "player": "Evan Mobley",
    "src": "RotoWire",
@@ -27475,6 +27498,40 @@
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=M.%20Raynaud"
   },
   {
+   "team": "MEM",
+   "player": "Lawson Lovering",
+   "src": "RotoWire news",
+   "kind": "G",
+   "injury": "",
+   "upd": "2026-11-29",
+   "until": "",
+   "note": "Lovering will start Sunday's game against the Lakers.",
+   "through": "2026-11-29",
+   "st": "prob",
+   "url": "https://www.rotowire.com/basketball/player/lawson-lovering-6744",
+   "from": "2026-11-29",
+   "override": true,
+   "at": "2026-11-29T20:43:00+00:00",
+   "from_news": true
+  },
+  {
+   "team": "MIA",
+   "player": "Bobby Portis",
+   "src": "RotoWire news",
+   "kind": "G",
+   "injury": "",
+   "upd": "2026-11-29",
+   "until": "",
+   "note": "Portis will start Sunday's game against Cleveland.",
+   "through": "2026-11-29",
+   "st": "prob",
+   "url": "https://www.rotowire.com/basketball/player/bobby-portis-3705",
+   "from": "2026-11-29",
+   "override": true,
+   "at": "2026-11-29T20:40:00+00:00",
+   "from_news": true
+  },
+  {
    "team": "CLE",
    "player": "Jaylon Tyson",
    "src": "RotoWire news",
@@ -28275,7 +28332,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-11-29T20:39:32+00:00",
+ "generated_at": "2026-11-29T20:45:40+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -28291,20 +28348,20 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-11-29T20:39:31+00:00",
+   "at": "2026-11-29T20:45:37+00:00",
    "teams": 20,
-   "injuries": 71
+   "injuries": 72
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-11-29T20:39:32+00:00",
+   "at": "2026-11-29T20:45:38+00:00",
    "teams": 18,
-   "verified": 2,
+   "verified": 3,
    "used": []
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-11-29T20:39:32+00:00",
+   "at": "2026-11-29T20:45:38+00:00",
    "current_players": 484,
    "last_players": 582
   },
@@ -28314,18 +28371,18 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-11-29T20:39:32+00:00",
-   "count": 112
+   "at": "2026-11-29T20:45:38+00:00",
+   "count": 110
   },
   "covers": {
    "ok": true,
-   "at": "2026-11-29T20:39:32+00:00",
+   "at": "2026-11-29T20:45:39+00:00",
    "count": 107
   },
   "espn": {
    "ok": true,
-   "at": "2026-11-29T20:39:32+00:00",
-   "count": 110
+   "at": "2026-11-29T20:45:39+00:00",
+   "count": 111
   },
   "x": {
    "ok": null,
@@ -28333,40 +28390,40 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-11-29T20:39:32+00:00",
+   "at": "2026-11-29T20:45:39+00:00",
    "players": 196,
-   "read_at": "2026-11-29T20:30:21+00:00",
+   "read_at": "2026-11-29T20:45:39+00:00",
    "saved_for_history": 186
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-11-29T20:39:32+00:00",
+   "at": "2026-11-29T20:45:40+00:00",
    "players": 106,
-   "read_at": "2026-11-29T20:30:21+00:00"
+   "read_at": "2026-11-29T20:45:39+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-11-29T20:39:32+00:00",
+   "at": "2026-11-29T20:45:40+00:00",
    "players": 10,
-   "read_at": "2026-11-29T20:30:22+00:00"
+   "read_at": "2026-11-29T20:45:40+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-11-29T20:39:32+00:00",
-   "games": 10,
-   "read_at": "2026-11-29T20:39:32+00:00"
+   "at": "2026-11-29T20:45:40+00:00",
+   "games": 9,
+   "read_at": "2026-11-29T20:45:40+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-11-29T20:39:32+00:00",
+   "at": "2026-11-29T20:45:40+00:00",
    "injuries": 74,
    "notes": 159,
-   "read_at": "2026-11-29T20:30:22+00:00"
+   "read_at": "2026-11-29T20:45:40+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-11-29T20:39:32+00:00",
-   "count": 58
+   "at": "2026-11-29T20:45:40+00:00",
+   "count": 60
   }
  }
 }
