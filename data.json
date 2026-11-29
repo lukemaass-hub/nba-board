@@ -8852,7 +8852,7 @@
    "time": "18:00",
    "vs": "DET",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8860,19 +8860,19 @@
     },
     {
      "pos": "SG",
-     "name": "Anthony Black"
-    },
-    {
-     "pos": "SF",
      "name": "Desmond Bane"
     },
     {
-     "pos": "PF",
+     "pos": "SF",
      "name": "Franz Wagner"
     },
     {
-     "pos": "C",
+     "pos": "PF",
      "name": "Wendell Carter"
+    },
+    {
+     "pos": "C",
+     "name": "Goga Bitadze"
     }
    ]
   },
@@ -8910,7 +8910,7 @@
    "time": "18:00",
    "vs": "NYK",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8932,14 +8932,15 @@
      "pos": "C",
      "name": "Onyeka Okongwu"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "NYK": {
    "date": "2026-11-29",
    "time": "18:00",
    "vs": "ATL",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8947,11 +8948,11 @@
     },
     {
      "pos": "SG",
-     "name": "Landry Shamet"
+     "name": "Mikal Bridges"
     },
     {
      "pos": "SF",
-     "name": "Mikal Bridges"
+     "name": "Landry Shamet"
     },
     {
      "pos": "PF",
@@ -8961,7 +8962,8 @@
      "pos": "C",
      "name": "Karl-Anthony Towns"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "NOP": {
    "date": "2026-11-29",
@@ -8997,11 +8999,11 @@
    "time": "18:00",
    "vs": "NOP",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
-     "name": "Jrue Holiday"
+     "name": "Ja Morant"
     },
     {
      "pos": "SG",
@@ -17616,7 +17618,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-11-29T22:30:02+00:00",
+  "read_at": "2026-11-29T22:33:06+00:00",
   "date": "2026-11-29",
   "games": {
    "ORL@DET": {
@@ -28726,7 +28728,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-11-29T22:30:03+00:00",
+ "generated_at": "2026-11-29T22:33:06+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -28742,20 +28744,23 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-11-29T22:30:00+00:00",
+   "at": "2026-11-29T22:33:05+00:00",
    "teams": 20,
    "injuries": 59
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-11-29T22:30:00+00:00",
+   "at": "2026-11-29T22:33:05+00:00",
    "teams": 18,
-   "verified": 8,
-   "used": []
+   "verified": 10,
+   "used": [
+    "ATL",
+    "NYK"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-11-29T22:30:00+00:00",
+   "at": "2026-11-29T22:33:05+00:00",
    "current_players": 484,
    "last_players": 582
   },
@@ -28765,17 +28770,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-11-29T22:30:01+00:00",
+   "at": "2026-11-29T22:33:06+00:00",
    "count": 103
   },
   "covers": {
    "ok": true,
-   "at": "2026-11-29T22:30:01+00:00",
+   "at": "2026-11-29T22:33:06+00:00",
    "count": 107
   },
   "espn": {
    "ok": true,
-   "at": "2026-11-29T22:30:01+00:00",
+   "at": "2026-11-29T22:33:06+00:00",
    "count": 101
   },
   "x": {
@@ -28784,39 +28789,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-11-29T22:30:01+00:00",
+   "at": "2026-11-29T22:33:06+00:00",
    "players": 193,
    "read_at": "2026-11-29T22:30:01+00:00",
    "saved_for_history": 121
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-11-29T22:30:02+00:00",
+   "at": "2026-11-29T22:33:06+00:00",
    "players": 104,
    "read_at": "2026-11-29T22:30:01+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-11-29T22:30:02+00:00",
+   "at": "2026-11-29T22:33:06+00:00",
    "players": 10,
    "read_at": "2026-11-29T22:30:02+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-11-29T22:30:02+00:00",
+   "at": "2026-11-29T22:33:06+00:00",
    "games": 6,
-   "read_at": "2026-11-29T22:30:02+00:00"
+   "read_at": "2026-11-29T22:33:06+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-11-29T22:30:02+00:00",
+   "at": "2026-11-29T22:33:06+00:00",
    "injuries": 92,
    "notes": 159,
    "read_at": "2026-11-29T22:30:02+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-11-29T22:30:03+00:00",
+   "at": "2026-11-29T22:33:06+00:00",
    "count": 73
   }
  }
