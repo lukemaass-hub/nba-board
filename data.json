@@ -8932,8 +8932,7 @@
      "pos": "C",
      "name": "Onyeka Okongwu"
     }
-   ],
-   "source": "Basketball Monster"
+   ]
   },
   "NYK": {
    "date": "2026-11-29",
@@ -8948,11 +8947,11 @@
     },
     {
      "pos": "SG",
-     "name": "Mikal Bridges"
+     "name": "Landry Shamet"
     },
     {
      "pos": "SF",
-     "name": "Landry Shamet"
+     "name": "Mikal Bridges"
     },
     {
      "pos": "PF",
@@ -8962,15 +8961,14 @@
      "pos": "C",
      "name": "Karl-Anthony Towns"
     }
-   ],
-   "source": "Basketball Monster"
+   ]
   },
   "NOP": {
    "date": "2026-11-29",
    "time": "18:00",
    "vs": "POR",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8986,7 +8984,7 @@
     },
     {
      "pos": "PF",
-     "name": "Derik Queen"
+     "name": "Saddiq Bey"
     },
     {
      "pos": "C",
@@ -17618,7 +17616,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-11-29T22:36:22+00:00",
+  "read_at": "2026-11-29T22:42:29+00:00",
   "date": "2026-11-29",
   "games": {
    "ORL@DET": {
@@ -20570,6 +20568,28 @@
   ]
  },
  "news": [
+  {
+   "id": "nba541546",
+   "player": "Ja Morant",
+   "headline": "Starting in return",
+   "text": "Morant will start Sunday's game against the Pelicans.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/ja-morant-4761",
+   "at": "2026-11-29T22:38:00+00:00",
+   "team": "POR"
+  },
+  {
+   "id": "nba541544",
+   "player": "Anthony Black",
+   "headline": "Not starting Sunday",
+   "text": "Black won't start Sunday's game against Detroit.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/anthony-black-5910",
+   "at": "2026-11-29T22:35:00+00:00",
+   "team": "ORL"
+  },
   {
    "id": "nba541540",
    "player": "Anthony Davis",
@@ -24725,7 +24745,7 @@
    "injury": "Right Knee",
    "upd": "2026-11-29",
    "until": "2026-12-01",
-   "note": "Adams (knee) has been ruled out for Saturday's game against the 76ers.",
+   "note": "Adams (knee) won't play in Monday's game against the Lakers.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Steven%20Adams"
   },
@@ -25508,6 +25528,18 @@
    "note": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Jaren%20Jackson%20Jr."
+  },
+  {
+   "team": "WAS",
+   "player": "Felix Okpara",
+   "src": "ESPN",
+   "kind": "O",
+   "injury": "Suspension",
+   "upd": "2026-11-29",
+   "until": "2026-12-15",
+   "note": "Okpara (illness) is available for Friday's game against Toronto.",
+   "through": "",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Felix%20Okpara"
   },
   {
    "team": "WAS",
@@ -27724,6 +27756,40 @@
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=M.%20Raynaud"
   },
   {
+   "team": "POR",
+   "player": "Ja Morant",
+   "src": "RotoWire news",
+   "kind": "G",
+   "injury": "",
+   "upd": "2026-11-29",
+   "until": "",
+   "note": "Morant will start Sunday's game against the Pelicans.",
+   "through": "2026-11-29",
+   "st": "prob",
+   "url": "https://www.rotowire.com/basketball/player/ja-morant-4761",
+   "from": "2026-11-29",
+   "override": true,
+   "at": "2026-11-29T22:38:00+00:00",
+   "from_news": true
+  },
+  {
+   "team": "ORL",
+   "player": "Anthony Black",
+   "src": "RotoWire news",
+   "kind": "O",
+   "injury": "",
+   "upd": "2026-11-29",
+   "until": "",
+   "note": "Black won't start Sunday's game against Detroit.",
+   "through": "2026-11-29",
+   "st": "out",
+   "url": "https://www.rotowire.com/basketball/player/anthony-black-5910",
+   "from": "2026-11-29",
+   "override": true,
+   "at": "2026-11-29T22:35:00+00:00",
+   "from_news": true
+  },
+  {
    "team": "NOP",
    "player": "Zion Williamson",
    "src": "RotoWire news",
@@ -28728,7 +28794,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-11-29T22:36:22+00:00",
+ "generated_at": "2026-11-29T22:42:29+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -28739,27 +28805,25 @@
   "espn_depth": {
    "ok": true,
    "at": "2026-11-29T22:36:20+00:00",
-   "teams": 30
+   "teams": 30,
+   "reused": true
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-11-29T22:36:21+00:00",
+   "at": "2026-11-29T22:42:28+00:00",
    "teams": 20,
    "injuries": 59
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-11-29T22:36:21+00:00",
+   "at": "2026-11-29T22:42:28+00:00",
    "teams": 18,
-   "verified": 13,
-   "used": [
-    "ATL",
-    "NYK"
-   ]
+   "verified": 14,
+   "used": []
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-11-29T22:36:21+00:00",
+   "at": "2026-11-29T22:42:28+00:00",
    "current_players": 484,
    "last_players": 582
   },
@@ -28769,18 +28833,18 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-11-29T22:36:21+00:00",
+   "at": "2026-11-29T22:42:28+00:00",
    "count": 103
   },
   "covers": {
    "ok": true,
-   "at": "2026-11-29T22:36:22+00:00",
+   "at": "2026-11-29T22:42:29+00:00",
    "count": 107
   },
   "espn": {
    "ok": true,
-   "at": "2026-11-29T22:36:22+00:00",
-   "count": 101
+   "at": "2026-11-29T22:42:29+00:00",
+   "count": 102
   },
   "x": {
    "ok": null,
@@ -28788,40 +28852,40 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-11-29T22:36:22+00:00",
+   "at": "2026-11-29T22:42:29+00:00",
    "players": 193,
    "read_at": "2026-11-29T22:30:01+00:00",
    "saved_for_history": 121
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-11-29T22:36:22+00:00",
+   "at": "2026-11-29T22:42:29+00:00",
    "players": 104,
    "read_at": "2026-11-29T22:30:01+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-11-29T22:36:22+00:00",
+   "at": "2026-11-29T22:42:29+00:00",
    "players": 10,
    "read_at": "2026-11-29T22:30:02+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-11-29T22:36:22+00:00",
+   "at": "2026-11-29T22:42:29+00:00",
    "games": 6,
-   "read_at": "2026-11-29T22:36:22+00:00"
+   "read_at": "2026-11-29T22:42:29+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-11-29T22:36:22+00:00",
+   "at": "2026-11-29T22:42:29+00:00",
    "injuries": 92,
    "notes": 159,
    "read_at": "2026-11-29T22:30:02+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-11-29T22:36:22+00:00",
-   "count": 73
+   "at": "2026-11-29T22:42:29+00:00",
+   "count": 75
   }
  }
 }
