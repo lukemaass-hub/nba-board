@@ -922,3 +922,15 @@ def test_covered_game_is_skipped_without_alert(monkeypatch):
     log = {}
     e.dm_traders(d, "x", now, 25, log, "")
     assert posts == [] and log["dm 2026-11-21 MIL@PHI"].startswith("skipped")
+
+
+def test_timer_uses_espn_tip_times():
+    """Nov 29 2026: schedule had MIA@CLE at 18:00, ESPN 15:30; the timer slept past it."""
+    import gate
+    d = {"schedule": [{"date": "2026-11-29", "time": "18:00", "away": "MIA", "home": "CLE"},
+                      {"date": "2026-11-29", "time": "16:00", "away": "LAL", "home": "MEM"}]}
+    gate.fix_schedule(d, [("2026-11-29", "MIA", "CLE", "15:30"), ("2026-11-29", "GSW", "LAC", "20:30")])
+    now = dt.datetime(2026, 11, 29, 18, 55, tzinfo=dt.timezone.utc)      # 1:55 PM ET
+    secs, tip = gate.next_start(d, now, {})
+    assert tip.strftime("%H:%M") == "15:30" and secs == 65 * 60
+    assert any(g["away"] == "GSW" for g in d["schedule"])
