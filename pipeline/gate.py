@@ -32,6 +32,52 @@ def go(data, now, sent=None):
 LEAD_MIN = 30       # the timer starts the real run this long before each tip (user, Oct 27 2026)
 
 
+ESPN_SB = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={}"
+ESPN_CODE = {"GS": "GSW", "NY": "NYK", "SA": "SAS", "NO": "NOP", "UTAH": "UTA", "WSH": "WAS"}
+
+
+def espn_tips(now, days=2):
+    """[(date, away, home, "HH:MM")] in ET for today and the next days, from ESPN's scoreboard (standard library only:
+    the timer has no packages). Nov 29 2026: the schedule feed had MIA@CLE at 6 PM, really 3:30 PM, and no refresh had
+    run to correct it, so the timer woke for the 4 PM games and the 3:30 game tipped without its report."""
+    import urllib.request
+    et = ZoneInfo("America/New_York")
+    out = []
+    for i in range(days):
+        day = (now.astimezone(et) + dt.timedelta(days=i)).strftime("%Y%m%d")
+        try:
+            req = urllib.request.Request(ESPN_SB.format(day), headers={"User-Agent": "nba-board timer"})
+            sb = json.load(urllib.request.urlopen(req, timeout=20))
+        except Exception as e:
+            print(f"gate: ESPN tip times unavailable ({e})", file=sys.stderr)
+            continue
+        for ev in sb.get("events", []):
+            try:
+                c = ev["competitions"][0]
+                t = {x["homeAway"]: x["team"]["abbreviation"] for x in c["competitors"]}
+                tip = dt.datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).astimezone(et)
+            except (KeyError, ValueError, IndexError):
+                continue
+            out.append((tip.date().isoformat(), ESPN_CODE.get(t["away"], t["away"]), ESPN_CODE.get(t["home"], t["home"]),
+                        tip.strftime("%H:%M")))
+    return out
+
+
+def fix_schedule(data, tips):
+    """Use ESPN's tip times; add ESPN games the schedule doesn't have for that date."""
+    sched = data.setdefault("schedule", [])
+    by = {(g["date"], g["away"], g["home"]): g for g in sched}
+    for date, away, home, hm in tips:
+        g = by.get((date, away, home))
+        if g:
+            if g["time"] != hm:
+                print(f"gate: {away}@{home} tips {hm}, not {g['time']} (ESPN)", file=sys.stderr)
+                g["time"] = hm
+        else:
+            sched.append({"date": date, "time": hm, "away": away, "home": home})
+    return data
+
+
 def next_start(data, now, sent=None, after=None):
     """Seconds until the timer should start the real run: LEAD_MIN before the next game (the next 2 days; Nov 15 2026:
     the timer no longer stops after the last game and waits for GitHub's morning schedule, which ran 6 hours late and
@@ -57,7 +103,9 @@ if __name__ == "__main__":
         d = json.load(open(sys.argv[2]))
         sent = json.load(open(sys.argv[3])) if os.path.exists(sys.argv[3]) else {}
         after = dt.datetime.fromisoformat(sys.argv[4]) if len(sys.argv) > 4 and sys.argv[4] else None
-        secs, tip = next_start(d, dt.datetime.now(dt.timezone.utc), sent, after)
+        now = dt.datetime.now(dt.timezone.utc)
+        fix_schedule(d, espn_tips(now))
+        secs, tip = next_start(d, now, sent, after)
         print(secs, tip.isoformat() if tip else "")
         sys.exit(0)
     ev, sched = os.environ.get("EVENT", ""), os.environ.get("SCHEDULE", "")
@@ -66,7 +114,9 @@ if __name__ == "__main__":
         try:
             log = sys.argv[2] if len(sys.argv) > 2 else "email_log.json"
             sent = json.load(open(log)) if os.path.exists(log) else {}
-            ok = go(json.load(open(sys.argv[1] if len(sys.argv) > 1 else "data.json")), dt.datetime.now(dt.timezone.utc), sent)
+            now = dt.datetime.now(dt.timezone.utc)
+            d = fix_schedule(json.load(open(sys.argv[1] if len(sys.argv) > 1 else "data.json")), espn_tips(now))
+            ok = go(d, now, sent)
         except Exception as e:          # can't tell: run, to be safe
             print(f"gate: {e}")
     print(f"gate: {'go' if ok else 'no game in the next %d minutes needs its group DM: nothing to do' % SOON_MIN}")

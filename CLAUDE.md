@@ -302,3 +302,7 @@ Plain language, no jargon, short answers. The user is not a developer: say exact
   game without a report, MIL@PHI Nov 21 1 PM, was "Covered by other team" in the trader schedule. User: covered games
   need no DM -> slack_assign.covered_games; dm_traders logs them "skipped: covered by other team" (no retries, no alert).
 - Nov 24 2026 (user): "lets start that again" -> OWNER_ONLY = False: group DMs to each game's traders (+ owner) again.
+- Nov 29 2026: MIA@CLE (3:30 PM) got no report: the schedule feed had it at 6 PM and no refresh corrected it (GitHub never
+  ran the 6 AM refresh; a backup check ran 9 h late), so the timer slept until the 4 PM games. gate.py now reads ESPN's
+  scoreboard (today + tomorrow, standard library) before choosing the next wake-up and in the backup gate
+  (espn_tips / fix_schedule): ESPN's tip time wins, games missing from the schedule are added.
