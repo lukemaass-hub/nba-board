@@ -8736,7 +8736,7 @@
    "time": "20:00",
    "vs": "CHI",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8758,14 +8758,15 @@
      "pos": "C",
      "name": "Ivica Zubac"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "CHI": {
    "date": "2026-11-28",
    "time": "20:00",
    "vs": "IND",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8787,22 +8788,23 @@
      "pos": "C",
      "name": "Jalen Smith"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "OKC": {
    "date": "2026-11-28",
    "time": "20:00",
    "vs": "MIL",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
-     "name": "Shai Gilgeous-Alexander"
+     "name": "Bennett Stirtz"
     },
     {
      "pos": "SG",
-     "name": "Bennett Stirtz"
+     "name": "Shai Gilgeous-Alexander"
     },
     {
      "pos": "SF",
@@ -8816,7 +8818,8 @@
      "pos": "C",
      "name": "Isaiah Hartenstein"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "MIL": {
    "date": "2026-11-28",
@@ -15660,7 +15663,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-11-29T00:30:03+00:00",
+  "read_at": "2026-11-29T00:36:12+00:00",
   "date": "2026-11-28",
   "games": {
    "IND@CHI": {
@@ -18515,6 +18518,28 @@
  },
  "news": [
   {
+   "id": "nba541389",
+   "player": "Collin Murray-Boyles",
+   "headline": "Questionable to play Sunday",
+   "text": "Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports.",
+   "reporter": "Josh Lewenberg",
+   "outlet": "TSN.ca",
+   "url": "https://www.rotowire.com/basketball/player/collin-murray-boyles-6585",
+   "at": "2026-11-29T00:33:00+00:00",
+   "team": "TOR"
+  },
+  {
+   "id": "nba541388",
+   "player": "Ja'Kobe Walter",
+   "headline": "Questionable for Sunday",
+   "text": "Walter (quadriceps) is questionable to play Sunday's game against the Nuggets, Josh Lewenberg of TSN.ca reports.",
+   "reporter": "Josh Lewenberg",
+   "outlet": "TSN.ca",
+   "url": "https://www.rotowire.com/basketball/player/jakobe-walter-6261",
+   "at": "2026-11-29T00:32:00+00:00",
+   "team": "TOR"
+  },
+  {
    "id": "nba541386",
    "player": "Cade Cunningham",
    "headline": "Missing third consecutive game Sunday",
@@ -19818,12 +19843,12 @@
    "team": "DET",
    "player": "Cade Cunningham",
    "src": "CBS",
-   "kind": "G",
+   "kind": "O",
    "injury": "Knee",
    "upd": "2026-11-28",
-   "until": "",
-   "note": "",
-   "through": "2026-11-30",
+   "until": "2026-11-30",
+   "note": "Expected to be out until at least Nov 30",
+   "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Cade%20Cunningham"
   },
   {
@@ -19969,18 +19994,6 @@
    "note": "Expected to be out until at least Dec 1",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Quenton%20Jackson"
-  },
-  {
-   "team": "IND",
-   "player": "T.J. McConnell",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Hamstring",
-   "upd": "2026-11-28",
-   "until": "",
-   "note": "",
-   "through": "2026-11-30",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=T.J.%20McConnell"
   },
   {
    "team": "IND",
@@ -20740,6 +20753,18 @@
   },
   {
    "team": "UTA",
+   "player": "Svi Mykhailiuk",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Calf",
+   "upd": "2026-11-28",
+   "until": "",
+   "note": "",
+   "through": "2026-11-30",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Svi%20Mykhailiuk"
+  },
+  {
+   "team": "UTA",
    "player": "Lauri Markkanen",
    "src": "CBS",
    "kind": "O",
@@ -21244,7 +21269,7 @@
   },
   {
    "team": "IND",
-   "player": "T.J. McConnell",
+   "player": "T J Mcconnell",
    "src": "Covers",
    "kind": "G",
    "injury": "Hamstring",
@@ -25083,19 +25108,6 @@
   },
   {
    "team": "PHI",
-   "player": "Kentavious Caldwell-Pope",
-   "src": "RotoWire",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-11-28",
-   "until": "",
-   "note": "RotoWire tag: Ques",
-   "through": "2026-11-28",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=K.%20Caldwell-Pope"
-  },
-  {
-   "team": "PHI",
    "player": "Ariel Hukporti",
    "src": "RotoWire",
    "kind": "O",
@@ -25106,19 +25118,6 @@
    "through": "2026-11-28",
    "st": "out",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=A.%20Hukporti"
-  },
-  {
-   "team": "PHI",
-   "player": "Kentavious Caldwell-Pope",
-   "src": "RotoWire",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-11-28",
-   "until": "",
-   "note": "RotoWire tag: Ques",
-   "through": "2026-11-28",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=K.%20Caldwell-Pope"
   },
   {
    "team": "PHI",
@@ -25197,6 +25196,40 @@
    "through": "2026-11-28",
    "st": "out",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=S.%20Adams"
+  },
+  {
+   "team": "TOR",
+   "player": "Collin Murray-Boyles",
+   "src": "Josh Lewenberg",
+   "kind": "G",
+   "injury": "",
+   "upd": "2026-11-29",
+   "until": "",
+   "note": "Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports.",
+   "through": "2026-11-29",
+   "st": "q",
+   "url": "https://www.rotowire.com/basketball/player/collin-murray-boyles-6585",
+   "from": "2026-11-29",
+   "override": true,
+   "at": "2026-11-29T00:33:00+00:00",
+   "from_news": true
+  },
+  {
+   "team": "TOR",
+   "player": "Ja'Kobe Walter",
+   "src": "Josh Lewenberg",
+   "kind": "G",
+   "injury": "",
+   "upd": "2026-11-29",
+   "until": "",
+   "note": "Walter (quadriceps) is questionable to play Sunday's game against the Nuggets, Josh Lewenberg of TSN.ca reports.",
+   "through": "2026-11-29",
+   "st": "q",
+   "url": "https://www.rotowire.com/basketball/player/jakobe-walter-6261",
+   "from": "2026-11-29",
+   "override": true,
+   "at": "2026-11-29T00:32:00+00:00",
+   "from_news": true
   },
   {
    "team": "DET",
@@ -25812,7 +25845,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-11-29T00:30:04+00:00",
+ "generated_at": "2026-11-29T00:36:12+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -25828,20 +25861,24 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-11-29T00:30:00+00:00",
+   "at": "2026-11-29T00:36:11+00:00",
    "teams": 10,
-   "injuries": 43
+   "injuries": 41
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-11-29T00:30:00+00:00",
+   "at": "2026-11-29T00:36:11+00:00",
    "teams": 10,
-   "verified": 4,
-   "used": []
+   "verified": 7,
+   "used": [
+    "IND",
+    "CHI",
+    "OKC"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-11-29T00:30:00+00:00",
+   "at": "2026-11-29T00:36:11+00:00",
    "current_players": 484,
    "last_players": 582
   },
@@ -25851,17 +25888,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-11-29T00:30:00+00:00",
+   "at": "2026-11-29T00:36:11+00:00",
    "count": 107
   },
   "covers": {
    "ok": true,
-   "at": "2026-11-29T00:30:01+00:00",
+   "at": "2026-11-29T00:36:11+00:00",
    "count": 98
   },
   "espn": {
    "ok": true,
-   "at": "2026-11-29T00:30:01+00:00",
+   "at": "2026-11-29T00:36:12+00:00",
    "count": 108
   },
   "x": {
@@ -25870,40 +25907,40 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-11-29T00:30:02+00:00",
+   "at": "2026-11-29T00:36:12+00:00",
    "players": 74,
    "read_at": "2026-11-29T00:30:01+00:00",
    "saved_for_history": 62
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-11-29T00:30:03+00:00",
+   "at": "2026-11-29T00:36:12+00:00",
    "players": 55,
    "read_at": "2026-11-29T00:30:02+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-11-29T00:30:03+00:00",
+   "at": "2026-11-29T00:36:12+00:00",
    "players": 10,
    "read_at": "2026-11-29T00:30:03+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-11-29T00:30:03+00:00",
+   "at": "2026-11-29T00:36:12+00:00",
    "games": 3,
-   "read_at": "2026-11-29T00:30:03+00:00"
+   "read_at": "2026-11-29T00:36:12+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-11-29T00:30:04+00:00",
+   "at": "2026-11-29T00:36:12+00:00",
    "injuries": 88,
    "notes": 159,
    "read_at": "2026-11-29T00:30:03+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-11-29T00:30:04+00:00",
-   "count": 52
+   "at": "2026-11-29T00:36:12+00:00",
+   "count": 54
   }
  }
 }
