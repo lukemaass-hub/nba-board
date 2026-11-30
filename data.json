@@ -9172,7 +9172,7 @@
    "time": "21:00",
    "vs": "MIN",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9194,7 +9194,8 @@
      "pos": "C",
      "name": "Domantas Sabonis"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   }
  },
  "season_minutes": {
@@ -16657,20 +16658,20 @@
   ]
  },
  "lines": {
-  "read_at": "2026-11-30T01:33:19+00:00",
+  "read_at": "2026-11-30T01:33:48+00:00",
   "date": "2026-11-29",
   "games": {
    "LAC@GSW": {
     "fav": "GSW",
     "spread": 3.5,
     "details": "GS -3.5",
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "MIN@SAC": {
     "fav": "MIN",
     "spread": 9.5,
     "details": "MIN -9.5",
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   },
   "tips": {
@@ -23709,6 +23710,18 @@
    "url": "https://www.espn.com/nba/injuries#:~:text=Tarik%20Biberovic"
   },
   {
+   "team": "DEN",
+   "player": "Spencer Jones",
+   "src": "ESPN",
+   "kind": "O",
+   "injury": "Left Thumb Sprain",
+   "upd": "2026-11-30",
+   "until": "2026-11-30",
+   "note": "Jones (thumb) has been ruled out for the remainder of Sunday's game against the Raptors, Bennett Durando of The Denver Post reports.",
+   "through": "",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Spencer%20Jones"
+  },
+  {
    "team": "DET",
    "player": "Duncan Robinson",
    "src": "ESPN",
@@ -28002,7 +28015,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-11-30T01:33:19+00:00",
+ "generated_at": "2026-11-30T01:33:48+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -28018,22 +28031,23 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-11-30T01:33:18+00:00",
+   "at": "2026-11-30T01:33:46+00:00",
    "teams": 20,
    "injuries": 59
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-11-30T01:33:19+00:00",
+   "at": "2026-11-30T01:33:47+00:00",
    "teams": 18,
-   "verified": 17,
+   "verified": 18,
    "used": [
-    "MIN"
+    "MIN",
+    "SAC"
    ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-11-30T01:33:19+00:00",
+   "at": "2026-11-30T01:33:47+00:00",
    "current_players": 484,
    "last_players": 582
   },
@@ -28043,18 +28057,18 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-11-30T01:33:19+00:00",
+   "at": "2026-11-30T01:33:47+00:00",
    "count": 96
   },
   "covers": {
    "ok": true,
-   "at": "2026-11-30T01:33:19+00:00",
+   "at": "2026-11-30T01:33:47+00:00",
    "count": 102
   },
   "espn": {
    "ok": true,
-   "at": "2026-11-30T01:33:19+00:00",
-   "count": 97
+   "at": "2026-11-30T01:33:48+00:00",
+   "count": 98
   },
   "x": {
    "ok": null,
@@ -28062,39 +28076,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-11-30T01:33:19+00:00",
+   "at": "2026-11-30T01:33:48+00:00",
    "players": 92,
    "read_at": "2026-11-30T01:30:13+00:00",
    "saved_for_history": 20
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-11-30T01:33:19+00:00",
+   "at": "2026-11-30T01:33:48+00:00",
    "players": 103,
    "read_at": "2026-11-30T01:30:13+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-11-30T01:33:19+00:00",
+   "at": "2026-11-30T01:33:48+00:00",
    "players": 10,
    "read_at": "2026-11-30T01:30:15+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-11-30T01:33:19+00:00",
+   "at": "2026-11-30T01:33:48+00:00",
    "games": 2,
-   "read_at": "2026-11-30T01:33:19+00:00"
+   "read_at": "2026-11-30T01:33:48+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-11-30T01:33:19+00:00",
+   "at": "2026-11-30T01:33:48+00:00",
    "injuries": 98,
    "notes": 159,
    "read_at": "2026-11-30T01:30:15+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-11-30T01:33:19+00:00",
+   "at": "2026-11-30T01:33:48+00:00",
    "count": 89
   }
  }
