@@ -8620,11 +8620,11 @@
    "time": "19:00",
    "vs": "DET",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
-     "name": "Tyus Jones"
+     "name": "Ryan Nembhard"
     },
     {
      "pos": "SG",
@@ -8649,7 +8649,7 @@
    "time": "19:00",
    "vs": "DEN",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8657,11 +8657,11 @@
     },
     {
      "pos": "SG",
-     "name": "Duncan Robinson"
+     "name": "Isaiah Joe"
     },
     {
      "pos": "SF",
-     "name": "Kevin Huerter"
+     "name": "Duncan Robinson"
     },
     {
      "pos": "PF",
@@ -8678,7 +8678,7 @@
    "time": "19:00",
    "vs": "CHA",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -14364,7 +14364,7 @@
  },
  "expected_minutes": {},
  "sportsline": {
-  "read_at": "2026-11-30T23:30:43+00:00",
+  "read_at": "2026-11-30T23:46:02+00:00",
   "date": "2026-11-30",
   "players": [
    {
@@ -14464,22 +14464,16 @@
     "min": 34.0
    },
    {
-    "player": "Kevin Durant",
-    "team": "HOU",
-    "game": "LAL@HOU",
-    "min": 35.0
-   },
-   {
-    "player": "Julius Randle",
-    "team": "BKN",
-    "game": "OKC@BKN",
-    "min": 33.0
-   },
-   {
     "player": "Kyrie Irving",
     "team": "DAL",
     "game": "BOS@DAL",
     "min": 33.0
+   },
+   {
+    "player": "Kevin Durant",
+    "team": "HOU",
+    "game": "LAL@HOU",
+    "min": 35.0
    },
    {
     "player": "Cameron Johnson",
@@ -14488,10 +14482,22 @@
     "min": 30.0
    },
    {
+    "player": "Julius Randle",
+    "team": "BKN",
+    "game": "OKC@BKN",
+    "min": 33.0
+   },
+   {
     "player": "Naz Reid",
     "team": "CHA",
     "game": "WAS@CHA",
     "min": 33.0
+   },
+   {
+    "player": "Derrick White",
+    "team": "BOS",
+    "game": "BOS@DAL",
+    "min": 32.0
    },
    {
     "player": "Brandon Miller",
@@ -14506,10 +14512,16 @@
     "min": 32.0
    },
    {
-    "player": "Derrick White",
-    "team": "BOS",
-    "game": "BOS@DAL",
-    "min": 32.0
+    "player": "AJ Dybantsa",
+    "team": "WAS",
+    "game": "WAS@CHA",
+    "min": 38.0
+   },
+   {
+    "player": "Ajay Mitchell",
+    "team": "OKC",
+    "game": "OKC@BKN",
+    "min": 29.0
    },
    {
     "player": "Isaiah Hartenstein",
@@ -14524,22 +14536,10 @@
     "min": 35.0
    },
    {
-    "player": "AJ Dybantsa",
-    "team": "WAS",
-    "game": "WAS@CHA",
-    "min": 38.0
-   },
-   {
     "player": "Paul Reed",
     "team": "DET",
     "game": "DEN@DET",
     "min": 25.0
-   },
-   {
-    "player": "Ajay Mitchell",
-    "team": "OKC",
-    "game": "OKC@BKN",
-    "min": 29.0
    },
    {
     "player": "Michael Porter Jr.",
@@ -14552,12 +14552,6 @@
     "team": "HOU",
     "game": "LAL@HOU",
     "min": 34.0
-   },
-   {
-    "player": "Daniss Jenkins",
-    "team": "DET",
-    "game": "DEN@DET",
-    "min": 26.0
    },
    {
     "player": "Saddiq Bey",
@@ -14576,6 +14570,12 @@
     "team": "SAS",
     "game": "SA@MIL",
     "min": 29.0
+   },
+   {
+    "player": "Daniss Jenkins",
+    "team": "DET",
+    "game": "DEN@DET",
+    "min": 26.0
    },
    {
     "player": "Devin Vassell",
@@ -14680,6 +14680,12 @@
     "min": 33.0
    },
    {
+    "player": "PJ Washington",
+    "team": "DAL",
+    "game": "BOS@DAL",
+    "min": 31.0
+   },
+   {
     "player": "Jabari Smith",
     "team": "HOU",
     "game": "LAL@HOU",
@@ -14690,6 +14696,12 @@
     "team": "CHA",
     "game": "WAS@CHA",
     "min": 28.0
+   },
+   {
+    "player": "Keldon Johnson",
+    "team": "SAS",
+    "game": "SA@MIL",
+    "min": 21.0
    },
    {
     "player": "Malik Monk",
@@ -14704,10 +14716,16 @@
     "min": 25.0
    },
    {
-    "player": "Keldon Johnson",
-    "team": "SAS",
-    "game": "SA@MIL",
-    "min": 21.0
+    "player": "Alex Sarr",
+    "team": "WAS",
+    "game": "WAS@CHA",
+    "min": 27.0
+   },
+   {
+    "player": "Naji Marshall",
+    "team": "DAL",
+    "game": "BOS@DAL",
+    "min": 27.0
    },
    {
     "player": "Kel`El Ware",
@@ -14716,33 +14734,15 @@
     "min": 21.0
    },
    {
-    "player": "PJ Washington",
-    "team": "DAL",
-    "game": "BOS@DAL",
-    "min": 31.0
-   },
-   {
     "player": "Precious Achiuwa",
     "team": "SAC",
     "game": "NO@SAC",
     "min": 26.0
    },
    {
-    "player": "Alex Sarr",
-    "team": "WAS",
-    "game": "WAS@CHA",
-    "min": 27.0
-   },
-   {
     "player": "Mikel Brown Jr.",
     "team": "BKN",
     "game": "OKC@BKN",
-    "min": 27.0
-   },
-   {
-    "player": "Naji Marshall",
-    "team": "DAL",
-    "game": "BOS@DAL",
     "min": 27.0
    },
    {
@@ -14836,6 +14836,12 @@
     "min": 21.0
    },
    {
+    "player": "Zaccharie Risacher",
+    "team": "DAL",
+    "game": "BOS@DAL",
+    "min": 23.0
+   },
+   {
     "player": "EJ Harkless",
     "team": "DET",
     "game": "DEN@DET",
@@ -14846,12 +14852,6 @@
     "team": "CHA",
     "game": "WAS@CHA",
     "min": 27.0
-   },
-   {
-    "player": "Zaccharie Risacher",
-    "team": "DAL",
-    "game": "BOS@DAL",
-    "min": 23.0
    },
    {
     "player": "Sam Hauser",
@@ -14872,16 +14872,10 @@
     "min": 23.0
    },
    {
-    "player": "Tari Eason",
-    "team": "HOU",
-    "game": "LAL@HOU",
-    "min": 19.0
-   },
-   {
-    "player": "Royce O`Neale",
-    "team": "CHA",
-    "game": "WAS@CHA",
-    "min": 21.0
+    "player": "Trevon Brazile",
+    "team": "DEN",
+    "game": "DEN@DET",
+    "min": 16.0
    },
    {
     "player": "Mitchell Robinson",
@@ -14890,16 +14884,28 @@
     "min": 18.0
    },
    {
+    "player": "Royce O`Neale",
+    "team": "CHA",
+    "game": "WAS@CHA",
+    "min": 21.0
+   },
+   {
     "player": "Dylan Cardwell",
     "team": "SAC",
     "game": "NO@SAC",
     "min": 16.0
    },
    {
-    "player": "Trevon Brazile",
+    "player": "Tari Eason",
+    "team": "HOU",
+    "game": "LAL@HOU",
+    "min": 19.0
+   },
+   {
+    "player": "Bryce Hopkins",
     "team": "DEN",
     "game": "DEN@DET",
-    "min": 16.0
+    "min": 14.0
    },
    {
     "player": "Ziaire Williams",
@@ -14914,18 +14920,6 @@
     "min": 20.0
    },
    {
-    "player": "Caleb Martin",
-    "team": "DAL",
-    "game": "BOS@DAL",
-    "min": 21.0
-   },
-   {
-    "player": "Bryce Hopkins",
-    "team": "DEN",
-    "game": "DEN@DET",
-    "min": 14.0
-   },
-   {
     "player": "Jake LaRavia",
     "team": "LAL",
     "game": "LAL@HOU",
@@ -14938,16 +14932,16 @@
     "min": 19.0
    },
    {
-    "player": "Ron Holland",
-    "team": "DET",
-    "game": "DEN@DET",
-    "min": 13.0
-   },
-   {
     "player": "Grant Williams",
     "team": "CHA",
     "game": "WAS@CHA",
     "min": 20.0
+   },
+   {
+    "player": "Ron Holland",
+    "team": "DET",
+    "game": "DEN@DET",
+    "min": 13.0
    },
    {
     "player": "Ryan Kalkbrenner",
@@ -14956,16 +14950,10 @@
     "min": 18.0
    },
    {
-    "player": "Ousmane Dieng",
-    "team": "MIL",
-    "game": "SA@MIL",
+    "player": "Walter Clayton Jr.",
+    "team": "DAL",
+    "game": "BOS@DAL",
     "min": 15.0
-   },
-   {
-    "player": "Karlo Matkovic",
-    "team": "NOP",
-    "game": "NO@SAC",
-    "min": 16.0
    },
    {
     "player": "Tre Johnson",
@@ -14978,6 +14966,18 @@
     "team": "BOS",
     "game": "BOS@DAL",
     "min": 18.0
+   },
+   {
+    "player": "Karlo Matkovic",
+    "team": "NOP",
+    "game": "NO@SAC",
+    "min": 16.0
+   },
+   {
+    "player": "Ousmane Dieng",
+    "team": "MIL",
+    "game": "SA@MIL",
+    "min": 15.0
    },
    {
     "player": "Reed Sheppard",
@@ -14998,6 +14998,12 @@
     "min": 14.0
    },
    {
+    "player": "Morez Johnson Jr.",
+    "team": "DAL",
+    "game": "BOS@DAL",
+    "min": 16.0
+   },
+   {
     "player": "Marcus Smart",
     "team": "HOU",
     "game": "LAL@HOU",
@@ -15016,10 +15022,10 @@
     "min": 15.0
    },
    {
-    "player": "Walter Clayton Jr.",
+    "player": "Max Christie",
     "team": "DAL",
     "game": "BOS@DAL",
-    "min": 15.0
+    "min": 18.0
    },
    {
     "player": "Christian Anderson",
@@ -15034,22 +15040,10 @@
     "min": 13.0
    },
    {
-    "player": "Morez Johnson Jr.",
-    "team": "DAL",
-    "game": "BOS@DAL",
-    "min": 15.0
-   },
-   {
     "player": "Carter Bryant",
     "team": "SAS",
     "game": "SA@MIL",
     "min": 12.0
-   },
-   {
-    "player": "Max Christie",
-    "team": "DAL",
-    "game": "BOS@DAL",
-    "min": 17.0
    },
    {
     "player": "Keon Ellis",
@@ -15094,6 +15088,12 @@
     "min": 13.0
    },
    {
+    "player": "Santi Aldama",
+    "team": "DAL",
+    "game": "BOS@DAL",
+    "min": 10.0
+   },
+   {
     "player": "Jordan Walsh",
     "team": "BOS",
     "game": "BOS@DAL",
@@ -15118,10 +15118,10 @@
     "min": 9.0
    },
    {
-    "player": "Santi Aldama",
+    "player": "Marcus Sasser",
     "team": "DAL",
     "game": "BOS@DAL",
-    "min": 10.0
+    "min": 11.0
    },
    {
     "player": "Brooks Barnhizer",
@@ -15142,12 +15142,6 @@
     "min": 10.0
    },
    {
-    "player": "Marcus Sasser",
-    "team": "DAL",
-    "game": "BOS@DAL",
-    "min": 10.0
-   },
-   {
     "player": "Josh Minott",
     "team": "BKN",
     "game": "OKC@BKN",
@@ -15164,17 +15158,11 @@
     "team": "DEN",
     "game": "DEN@DET",
     "min": 5.0
-   },
-   {
-    "player": "Ryan Nembhard",
-    "team": "DEN",
-    "game": "DEN@DET",
-    "min": 3.0
    }
   ]
  },
  "rotowire_minutes": {
-  "read_at": "2026-11-30T23:30:44+00:00",
+  "read_at": "2026-11-30T23:46:02+00:00",
   "date": "2026-11-30",
   "players": [
    {
@@ -15303,11 +15291,6 @@
     "min": 34.0
    },
    {
-    "player": "Tyus Jones",
-    "team": "DEN",
-    "min": 30.0
-   },
-   {
     "player": "Julian Strawther",
     "team": "DEN",
     "min": 30.0
@@ -15321,6 +15304,11 @@
     "player": "Ryan Nembhard",
     "team": "DEN",
     "min": 24.0
+   },
+   {
+    "player": "Tyus Jones",
+    "team": "DEN",
+    "min": 30.0
    },
    {
     "player": "Marvin Bagley",
@@ -15555,7 +15543,7 @@
   ]
  },
  "fantasypros": {
-  "read_at": "2026-11-30T23:30:45+00:00",
+  "read_at": "2026-11-30T23:46:03+00:00",
   "date": "2026-11-30",
   "players": [
    {
@@ -15607,7 +15595,7 @@
  },
  "expected_mix": {
   "date": "2026-11-30",
-  "read_at": "2026-11-30T23:30:45+00:00",
+  "read_at": "2026-11-30T23:46:03+00:00",
   "players": [
    {
     "player": "Shai Gilgeous-Alexander",
@@ -15796,12 +15784,6 @@
     "src": "RotoWire"
    },
    {
-    "player": "Tyus Jones",
-    "team": "DEN",
-    "min": 30.0,
-    "src": "RotoWire"
-   },
-   {
     "player": "Julian Strawther",
     "team": "DEN",
     "min": 30.0,
@@ -15817,6 +15799,12 @@
     "player": "Ryan Nembhard",
     "team": "DEN",
     "min": 24.0,
+    "src": "RotoWire"
+   },
+   {
+    "player": "Tyus Jones",
+    "team": "DEN",
+    "min": 30.0,
     "src": "RotoWire"
    },
    {
@@ -16118,6 +16106,13 @@
     "src": "SportsLine"
    },
    {
+    "player": "Kyrie Irving",
+    "team": "DAL",
+    "game": "BOS@DAL",
+    "min": 33.0,
+    "src": "SportsLine"
+   },
+   {
     "player": "Kevin Durant",
     "team": "HOU",
     "game": "LAL@HOU",
@@ -16128,13 +16123,6 @@
     "player": "Julius Randle",
     "team": "BKN",
     "game": "OKC@BKN",
-    "min": 33.0,
-    "src": "SportsLine"
-   },
-   {
-    "player": "Kyrie Irving",
-    "team": "DAL",
-    "game": "BOS@DAL",
     "min": 33.0,
     "src": "SportsLine"
    },
@@ -16174,17 +16162,17 @@
     "src": "SportsLine"
    },
    {
-    "player": "Daniss Jenkins",
-    "team": "DET",
-    "game": "DEN@DET",
-    "min": 26.0,
-    "src": "SportsLine"
-   },
-   {
     "player": "Day'Ron Sharpe",
     "team": "BKN",
     "game": "OKC@BKN",
     "min": 27.0,
+    "src": "SportsLine"
+   },
+   {
+    "player": "Daniss Jenkins",
+    "team": "DET",
+    "game": "DEN@DET",
+    "min": 26.0,
     "src": "SportsLine"
    },
    {
@@ -16251,6 +16239,13 @@
     "src": "SportsLine"
    },
    {
+    "player": "PJ Washington",
+    "team": "DAL",
+    "game": "BOS@DAL",
+    "min": 31.0,
+    "src": "SportsLine"
+   },
+   {
     "player": "Jabari Smith",
     "team": "HOU",
     "game": "LAL@HOU",
@@ -16279,17 +16274,17 @@
     "src": "SportsLine"
    },
    {
+    "player": "Naji Marshall",
+    "team": "DAL",
+    "game": "BOS@DAL",
+    "min": 27.0,
+    "src": "SportsLine"
+   },
+   {
     "player": "Kel`El Ware",
     "team": "MIL",
     "game": "SA@MIL",
     "min": 21.0,
-    "src": "SportsLine"
-   },
-   {
-    "player": "PJ Washington",
-    "team": "DAL",
-    "game": "BOS@DAL",
-    "min": 31.0,
     "src": "SportsLine"
    },
    {
@@ -16303,13 +16298,6 @@
     "player": "Mikel Brown Jr.",
     "team": "BKN",
     "game": "OKC@BKN",
-    "min": 27.0,
-    "src": "SportsLine"
-   },
-   {
-    "player": "Naji Marshall",
-    "team": "DAL",
-    "game": "BOS@DAL",
     "min": 27.0,
     "src": "SportsLine"
    },
@@ -16356,6 +16344,13 @@
     "src": "SportsLine"
    },
    {
+    "player": "Zaccharie Risacher",
+    "team": "DAL",
+    "game": "BOS@DAL",
+    "min": 23.0,
+    "src": "SportsLine"
+   },
+   {
     "player": "EJ Harkless",
     "team": "DET",
     "game": "DEN@DET",
@@ -16370,31 +16365,10 @@
     "src": "SportsLine"
    },
    {
-    "player": "Zaccharie Risacher",
-    "team": "DAL",
-    "game": "BOS@DAL",
-    "min": 23.0,
-    "src": "SportsLine"
-   },
-   {
     "player": "Carlton Carrington",
     "team": "WAS",
     "game": "WAS@CHA",
     "min": 23.0,
-    "src": "SportsLine"
-   },
-   {
-    "player": "Tari Eason",
-    "team": "HOU",
-    "game": "LAL@HOU",
-    "min": 19.0,
-    "src": "SportsLine"
-   },
-   {
-    "player": "Royce O`Neale",
-    "team": "CHA",
-    "game": "WAS@CHA",
-    "min": 21.0,
     "src": "SportsLine"
    },
    {
@@ -16405,6 +16379,13 @@
     "src": "SportsLine"
    },
    {
+    "player": "Royce O`Neale",
+    "team": "CHA",
+    "game": "WAS@CHA",
+    "min": 21.0,
+    "src": "SportsLine"
+   },
+   {
     "player": "Dylan Cardwell",
     "team": "SAC",
     "game": "NO@SAC",
@@ -16412,10 +16393,10 @@
     "src": "SportsLine"
    },
    {
-    "player": "Caleb Martin",
-    "team": "DAL",
-    "game": "BOS@DAL",
-    "min": 21.0,
+    "player": "Tari Eason",
+    "team": "HOU",
+    "game": "LAL@HOU",
+    "min": 19.0,
     "src": "SportsLine"
    },
    {
@@ -16433,13 +16414,6 @@
     "src": "SportsLine"
    },
    {
-    "player": "Ron Holland",
-    "team": "DET",
-    "game": "DEN@DET",
-    "min": 13.0,
-    "src": "SportsLine"
-   },
-   {
     "player": "Grant Williams",
     "team": "CHA",
     "game": "WAS@CHA",
@@ -16447,10 +16421,24 @@
     "src": "SportsLine"
    },
    {
+    "player": "Ron Holland",
+    "team": "DET",
+    "game": "DEN@DET",
+    "min": 13.0,
+    "src": "SportsLine"
+   },
+   {
     "player": "Ryan Kalkbrenner",
     "team": "CHA",
     "game": "WAS@CHA",
     "min": 18.0,
+    "src": "SportsLine"
+   },
+   {
+    "player": "Walter Clayton Jr.",
+    "team": "DAL",
+    "game": "BOS@DAL",
+    "min": 15.0,
     "src": "SportsLine"
    },
    {
@@ -16468,6 +16456,13 @@
     "src": "SportsLine"
    },
    {
+    "player": "Morez Johnson Jr.",
+    "team": "DAL",
+    "game": "BOS@DAL",
+    "min": 16.0,
+    "src": "SportsLine"
+   },
+   {
     "player": "Marcus Smart",
     "team": "HOU",
     "game": "LAL@HOU",
@@ -16475,10 +16470,10 @@
     "src": "SportsLine"
    },
    {
-    "player": "Walter Clayton Jr.",
+    "player": "Max Christie",
     "team": "DAL",
     "game": "BOS@DAL",
-    "min": 15.0,
+    "min": 18.0,
     "src": "SportsLine"
    },
    {
@@ -16486,20 +16481,6 @@
     "team": "CHA",
     "game": "WAS@CHA",
     "min": 12.0,
-    "src": "SportsLine"
-   },
-   {
-    "player": "Morez Johnson Jr.",
-    "team": "DAL",
-    "game": "BOS@DAL",
-    "min": 15.0,
-    "src": "SportsLine"
-   },
-   {
-    "player": "Max Christie",
-    "team": "DAL",
-    "game": "BOS@DAL",
-    "min": 17.0,
     "src": "SportsLine"
    },
    {
@@ -16545,6 +16526,13 @@
     "src": "SportsLine"
    },
    {
+    "player": "Santi Aldama",
+    "team": "DAL",
+    "game": "BOS@DAL",
+    "min": 10.0,
+    "src": "SportsLine"
+   },
+   {
     "player": "Chaney Johnson",
     "team": "BKN",
     "game": "OKC@BKN",
@@ -16566,17 +16554,10 @@
     "src": "SportsLine"
    },
    {
-    "player": "Santi Aldama",
-    "team": "DAL",
-    "game": "BOS@DAL",
-    "min": 10.0,
-    "src": "SportsLine"
-   },
-   {
     "player": "Marcus Sasser",
     "team": "DAL",
     "game": "BOS@DAL",
-    "min": 10.0,
+    "min": 11.0,
     "src": "SportsLine"
    },
    {
@@ -16589,7 +16570,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-11-30T23:30:45+00:00",
+  "read_at": "2026-11-30T23:46:03+00:00",
   "date": "2026-11-30",
   "games": {
    "WAS@CHA": {
@@ -16606,8 +16587,8 @@
    },
    "OKC@BKN": {
     "fav": "OKC",
-    "spread": 8.5,
-    "details": "OKC -8.5",
+    "spread": 9.5,
+    "details": "OKC -9.5",
     "provider": "Draft Kings"
    },
    "LAL@HOU": {
@@ -16667,7 +16648,7 @@
   }
  },
  "presserwire": {
-  "read_at": "2026-11-30T23:30:45+00:00",
+  "read_at": "2026-11-30T23:46:03+00:00",
   "injuries": [
    {
     "team": "BOS",
@@ -16854,6 +16835,66 @@
    },
    {
     "team": "DEN",
+    "player": "Aaron Gordon",
+    "src": "NBA report",
+    "kind": "O",
+    "injury": "Left Knee Injury Management",
+    "upd": "2026-11-30",
+    "until": "",
+    "note": "",
+    "through": "2026-11-30",
+    "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
+    "from": "2026-11-30",
+    "override": true,
+    "at": "2026-11-30T23:46:03+00:00"
+   },
+   {
+    "team": "DEN",
+    "player": "Christian Braun",
+    "src": "NBA report",
+    "kind": "O",
+    "injury": "Illness",
+    "upd": "2026-11-30",
+    "until": "",
+    "note": "",
+    "through": "2026-11-30",
+    "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
+    "from": "2026-11-30",
+    "override": true,
+    "at": "2026-11-30T23:46:03+00:00"
+   },
+   {
+    "team": "DEN",
+    "player": "DeMar DeRozan",
+    "src": "NBA report",
+    "kind": "O",
+    "injury": "Low Back Spasms",
+    "upd": "2026-11-30",
+    "until": "",
+    "note": "",
+    "through": "2026-11-30",
+    "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
+    "from": "2026-11-30",
+    "override": true,
+    "at": "2026-11-30T23:46:03+00:00"
+   },
+   {
+    "team": "DEN",
+    "player": "Jamal Murray",
+    "src": "NBA report",
+    "kind": "O",
+    "injury": "Left Knee Injury Management",
+    "upd": "2026-11-30",
+    "until": "",
+    "note": "",
+    "through": "2026-11-30",
+    "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
+    "from": "2026-11-30",
+    "override": true,
+    "at": "2026-11-30T23:46:03+00:00"
+   },
+   {
+    "team": "DEN",
     "player": "Spencer Jones",
     "src": "NBA report",
     "kind": "O",
@@ -16862,70 +16903,6 @@
     "until": "",
     "note": "",
     "through": "2026-11-30",
-    "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
-    "from": "2026-11-30",
-    "override": true,
-    "at": "2026-11-30T23:30:45+00:00"
-   },
-   {
-    "team": "DEN",
-    "player": "Aaron Gordon",
-    "src": "NBA report",
-    "kind": "G",
-    "injury": "Left Knee Injury Management Team Qs played 20/27",
-    "upd": "2026-11-30",
-    "until": "",
-    "note": "",
-    "through": "2026-11-30",
-    "st": "q",
-    "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
-    "from": "2026-11-30",
-    "override": true,
-    "at": "2026-11-30T23:30:45+00:00"
-   },
-   {
-    "team": "DEN",
-    "player": "Christian Braun",
-    "src": "NBA report",
-    "kind": "G",
-    "injury": "Illness Team Qs played 20/27",
-    "upd": "2026-11-30",
-    "until": "",
-    "note": "",
-    "through": "2026-11-30",
-    "st": "q",
-    "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
-    "from": "2026-11-30",
-    "override": true,
-    "at": "2026-11-30T23:30:45+00:00"
-   },
-   {
-    "team": "DEN",
-    "player": "DeMar DeRozan",
-    "src": "NBA report",
-    "kind": "G",
-    "injury": "Low Back Spasms Team Qs played 20/27",
-    "upd": "2026-11-30",
-    "until": "",
-    "note": "",
-    "through": "2026-11-30",
-    "st": "q",
-    "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
-    "from": "2026-11-30",
-    "override": true,
-    "at": "2026-11-30T23:30:45+00:00"
-   },
-   {
-    "team": "DEN",
-    "player": "Jamal Murray",
-    "src": "NBA report",
-    "kind": "G",
-    "injury": "Left Knee Injury Management Listed Q 8x, played 6 \u00b7 Team Qs played 20/27",
-    "upd": "2026-11-30",
-    "until": "",
-    "note": "",
-    "through": "2026-11-30",
-    "st": "q",
     "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
     "from": "2026-11-30",
     "override": true,
@@ -18287,7 +18264,7 @@
    {
     "team": "DEN",
     "players": [
-     "Spencer Jones"
+     "Aaron Gordon"
     ],
     "text": "David Adelman said he went back to Aaron Gordon on Scottie Barnes once Spencer Jones got hurt at Toronto, which kept Trevon Brazile out of the second half: \"Barnes was on a heater and I just thought AG was our best matchup for him.\" He added: \"So nothing TB did wrong.\"",
     "at": "2026-11-30T03:32:01+00:00",
@@ -19650,19 +19627,32 @@
     "text": "Ime Udoka said Steven Adams and Clint Capela are targeting Washington and Miami, and Oscar Tshiebwe is sick, \"hopefully a one-game thing.\" He said Houston will play small, with Jabari Smith Jr., Marcus Smart and Jae'Sean Tate taking turns on Nikola Jokic.",
     "at": "2026-11-10T00:17:19+00:00",
     "url": "https://presserwire.com/nba/availability.html"
-   },
-   {
-    "team": "POR",
-    "players": [
-     "Shaedon Sharpe"
-    ],
-    "text": "Ja Morant and Shaedon Sharpe are out for Portland, and Robert Williams sits out back-to-backs. Trail Blazers coach Micah Nori said Yang Hansen \"has shown himself to be good on nights when Rob's been out\" and Chris Youngblood has filled in very well.",
-    "at": "2026-11-09T23:04:49+00:00",
-    "url": "https://presserwire.com/nba/availability.html"
    }
   ]
  },
  "news": [
+  {
+   "id": "nba541771",
+   "player": "Ryan Nembhard",
+   "headline": "Starting Monday",
+   "text": "Nembhard is listed in the starting lineup for Monday's game against the Pistons.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/ryan-nembhard-6614",
+   "at": "2026-11-30T23:38:00+00:00",
+   "team": "DEN"
+  },
+  {
+   "id": "nba541770",
+   "player": "Trevon Brazile",
+   "headline": "Starting Monday",
+   "text": "Brazile will start Monday against the Pistons.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/trevon-brazile-6999",
+   "at": "2026-11-30T23:37:00+00:00",
+   "team": "DEN"
+  },
   {
    "id": "nba541766",
    "player": "Daniel Gafford",
@@ -20575,17 +20565,6 @@
    "url": "https://www.rotowire.com/basketball/player/terrence-shannon-6278",
    "at": "2026-11-27T23:53:00+00:00",
    "team": "MIN"
-  },
-  {
-   "id": "nba541187",
-   "player": "Dean Wade",
-   "headline": "Not playing Friday",
-   "text": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
-   "reporter": "Austin Krell",
-   "outlet": "Vertical 76",
-   "url": "https://www.rotowire.com/basketball/player/dean-wade-4893",
-   "at": "2026-11-27T23:32:00+00:00",
-   "team": "PHI"
   }
  ],
  "matchup_alerts": [
@@ -25280,6 +25259,66 @@
   },
   {
    "team": "DEN",
+   "player": "Aaron Gordon",
+   "src": "NBA report",
+   "kind": "O",
+   "injury": "Left Knee Injury Management",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "",
+   "through": "2026-11-30",
+   "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
+   "from": "2026-11-30",
+   "override": true,
+   "at": "2026-11-30T23:46:03+00:00"
+  },
+  {
+   "team": "DEN",
+   "player": "Christian Braun",
+   "src": "NBA report",
+   "kind": "O",
+   "injury": "Illness",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "",
+   "through": "2026-11-30",
+   "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
+   "from": "2026-11-30",
+   "override": true,
+   "at": "2026-11-30T23:46:03+00:00"
+  },
+  {
+   "team": "DEN",
+   "player": "DeMar DeRozan",
+   "src": "NBA report",
+   "kind": "O",
+   "injury": "Low Back Spasms",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "",
+   "through": "2026-11-30",
+   "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
+   "from": "2026-11-30",
+   "override": true,
+   "at": "2026-11-30T23:46:03+00:00"
+  },
+  {
+   "team": "DEN",
+   "player": "Jamal Murray",
+   "src": "NBA report",
+   "kind": "O",
+   "injury": "Left Knee Injury Management",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "",
+   "through": "2026-11-30",
+   "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
+   "from": "2026-11-30",
+   "override": true,
+   "at": "2026-11-30T23:46:03+00:00"
+  },
+  {
+   "team": "DEN",
    "player": "Spencer Jones",
    "src": "NBA report",
    "kind": "O",
@@ -25288,70 +25327,6 @@
    "until": "",
    "note": "",
    "through": "2026-11-30",
-   "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
-   "from": "2026-11-30",
-   "override": true,
-   "at": "2026-11-30T23:30:45+00:00"
-  },
-  {
-   "team": "DEN",
-   "player": "Aaron Gordon",
-   "src": "NBA report",
-   "kind": "G",
-   "injury": "Left Knee Injury Management Team Qs played 20/27",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-11-30",
-   "st": "q",
-   "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
-   "from": "2026-11-30",
-   "override": true,
-   "at": "2026-11-30T23:30:45+00:00"
-  },
-  {
-   "team": "DEN",
-   "player": "Christian Braun",
-   "src": "NBA report",
-   "kind": "G",
-   "injury": "Illness Team Qs played 20/27",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-11-30",
-   "st": "q",
-   "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
-   "from": "2026-11-30",
-   "override": true,
-   "at": "2026-11-30T23:30:45+00:00"
-  },
-  {
-   "team": "DEN",
-   "player": "DeMar DeRozan",
-   "src": "NBA report",
-   "kind": "G",
-   "injury": "Low Back Spasms Team Qs played 20/27",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-11-30",
-   "st": "q",
-   "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
-   "from": "2026-11-30",
-   "override": true,
-   "at": "2026-11-30T23:30:45+00:00"
-  },
-  {
-   "team": "DEN",
-   "player": "Jamal Murray",
-   "src": "NBA report",
-   "kind": "G",
-   "injury": "Left Knee Injury Management Listed Q 8x, played 6 \u00b7 Team Qs played 20/27",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-11-30",
-   "st": "q",
    "url": "https://presserwire.com/nba/games/2026-11-30-denver-nuggets-at-detroit-pistons.html",
    "from": "2026-11-30",
    "override": true,
@@ -26719,19 +26694,6 @@
   },
   {
    "team": "DET",
-   "player": "Kevin Huerter",
-   "src": "RotoWire",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "RotoWire tag: Ques",
-   "through": "2026-11-30",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=K.%20Huerter"
-  },
-  {
-   "team": "DET",
    "player": "Paul Reed",
    "src": "RotoWire",
    "kind": "G",
@@ -27314,6 +27276,40 @@
    "through": "2026-11-30",
    "st": "out",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=M.%20Raynaud"
+  },
+  {
+   "team": "DEN",
+   "player": "Ryan Nembhard",
+   "src": "RotoWire news",
+   "kind": "G",
+   "injury": "",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "Nembhard is listed in the starting lineup for Monday's game against the Pistons.",
+   "through": "2026-11-30",
+   "st": "prob",
+   "url": "https://www.rotowire.com/basketball/player/ryan-nembhard-6614",
+   "from": "2026-11-30",
+   "override": true,
+   "at": "2026-11-30T23:38:00+00:00",
+   "from_news": true
+  },
+  {
+   "team": "DEN",
+   "player": "Trevon Brazile",
+   "src": "RotoWire news",
+   "kind": "G",
+   "injury": "",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "Brazile will start Monday against the Pistons.",
+   "through": "2026-11-30",
+   "st": "prob",
+   "url": "https://www.rotowire.com/basketball/player/trevon-brazile-6999",
+   "from": "2026-11-30",
+   "override": true,
+   "at": "2026-11-30T23:37:00+00:00",
+   "from_news": true
   },
   {
    "team": "DAL",
@@ -28368,54 +28364,39 @@
    "override": true,
    "at": "2026-11-27T23:53:00+00:00",
    "from_news": true
-  },
-  {
-   "team": "PHI",
-   "player": "Dean Wade",
-   "src": "Austin Krell",
-   "kind": "O",
-   "injury": "",
-   "upd": "2026-11-27",
-   "until": "",
-   "note": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
-   "through": "2026-11-27",
-   "st": "out",
-   "url": "https://www.rotowire.com/basketball/player/dean-wade-4893",
-   "from": "2026-11-27",
-   "override": true,
-   "at": "2026-11-27T23:32:00+00:00",
-   "from_news": true
   }
  ],
  "restrictions": [],
- "generated_at": "2026-11-30T23:30:45+00:00",
+ "generated_at": "2026-11-30T23:46:04+00:00",
  "sources": {
   "schedule": {
    "ok": true,
    "at": "2026-11-30T23:30:29+00:00",
-   "count": 1200
+   "count": 1200,
+   "reused": true
   },
   "espn_depth": {
    "ok": true,
    "at": "2026-11-30T23:30:41+00:00",
-   "teams": 30
+   "teams": 30,
+   "reused": true
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-11-30T23:30:42+00:00",
+   "at": "2026-11-30T23:46:01+00:00",
    "teams": 14,
-   "injuries": 53
+   "injuries": 52
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-11-30T23:30:42+00:00",
+   "at": "2026-11-30T23:46:01+00:00",
    "teams": 12,
-   "verified": 0,
+   "verified": 3,
    "used": []
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-11-30T23:30:43+00:00",
+   "at": "2026-11-30T23:46:01+00:00",
    "current_players": 484,
    "last_players": 582
   },
@@ -28425,17 +28406,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-11-30T23:30:43+00:00",
+   "at": "2026-11-30T23:46:01+00:00",
    "count": 116
   },
   "covers": {
    "ok": true,
-   "at": "2026-11-30T23:30:43+00:00",
+   "at": "2026-11-30T23:46:01+00:00",
    "count": 107
   },
   "espn": {
    "ok": true,
-   "at": "2026-11-30T23:30:43+00:00",
+   "at": "2026-11-30T23:46:02+00:00",
    "count": 115
   },
   "x": {
@@ -28444,40 +28425,40 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-11-30T23:30:44+00:00",
-   "players": 134,
-   "read_at": "2026-11-30T23:30:43+00:00",
-   "saved_for_history": 151
+   "at": "2026-11-30T23:46:02+00:00",
+   "players": 132,
+   "read_at": "2026-11-30T23:46:02+00:00",
+   "saved_for_history": 150
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-11-30T23:30:45+00:00",
+   "at": "2026-11-30T23:46:03+00:00",
    "players": 75,
-   "read_at": "2026-11-30T23:30:44+00:00"
+   "read_at": "2026-11-30T23:46:02+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-11-30T23:30:45+00:00",
+   "at": "2026-11-30T23:46:03+00:00",
    "players": 9,
-   "read_at": "2026-11-30T23:30:45+00:00"
+   "read_at": "2026-11-30T23:46:03+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-11-30T23:30:45+00:00",
+   "at": "2026-11-30T23:46:03+00:00",
    "games": 7,
-   "read_at": "2026-11-30T23:30:45+00:00"
+   "read_at": "2026-11-30T23:46:03+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-11-30T23:30:45+00:00",
+   "at": "2026-11-30T23:46:04+00:00",
    "injuries": 100,
-   "notes": 160,
-   "read_at": "2026-11-30T23:30:45+00:00"
+   "notes": 159,
+   "read_at": "2026-11-30T23:46:03+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-11-30T23:30:45+00:00",
-   "count": 84
+   "at": "2026-11-30T23:46:04+00:00",
+   "count": 85
   }
  }
 }
