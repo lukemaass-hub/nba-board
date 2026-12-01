@@ -8831,7 +8831,7 @@
    "time": "19:00",
    "vs": "IND",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8853,14 +8853,15 @@
      "pos": "C",
      "name": "Jarrett Allen"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "MEM": {
    "date": "2026-12-01",
    "time": "19:00",
    "vs": "PHI",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8868,11 +8869,11 @@
     },
     {
      "pos": "SG",
-     "name": "Cedric Coward"
+     "name": "Jaylen Wells"
     },
     {
      "pos": "SF",
-     "name": "Jaylen Wells"
+     "name": "Cedric Coward"
     },
     {
      "pos": "PF",
@@ -8882,14 +8883,15 @@
      "pos": "C",
      "name": "Isaiah Stewart"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "PHI": {
    "date": "2026-12-01",
    "time": "19:00",
    "vs": "MEM",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8901,17 +8903,18 @@
     },
     {
      "pos": "SF",
-     "name": "Kentavious Caldwell-Pope"
+     "name": "LeBron James"
     },
     {
      "pos": "PF",
-     "name": "LeBron James"
+     "name": "Dominick Barlow"
     },
     {
      "pos": "C",
      "name": "Joel Embiid"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "ATL": {
    "date": "2026-12-01",
@@ -17171,7 +17174,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-01T23:30:40+00:00",
+  "read_at": "2026-12-01T23:33:45+00:00",
   "date": "2026-12-01",
   "games": {
    "IND@CLE": {
@@ -24455,7 +24458,7 @@
    "injury": "Illness",
    "upd": "2026-12-01",
    "until": "2026-12-03",
-   "note": "Harden (illness) is listed as questionable for Tuesday's game against the Pacers.",
+   "note": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=James%20Harden"
   },
@@ -24497,27 +24500,51 @@
   },
   {
    "team": "DAL",
+   "player": "Tobi Lawal",
+   "src": "ESPN",
+   "kind": "O",
+   "injury": "Right Groin Strain",
+   "upd": "2026-12-01",
+   "until": "2026-12-14",
+   "note": "Lawal (groin) won't play Wednesday versus the Magic.",
+   "through": "",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Tobi%20Lawal"
+  },
+  {
+   "team": "DAL",
+   "player": "Marcus Sasser",
+   "src": "ESPN",
+   "kind": "O",
+   "injury": "Left Leg",
+   "upd": "2026-12-01",
+   "until": "2026-12-04",
+   "note": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
+   "through": "",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Marcus%20Sasser"
+  },
+  {
+   "team": "DAL",
+   "player": "Tarik Biberovic",
+   "src": "ESPN",
+   "kind": "O",
+   "injury": "Right Heel Inflammation",
+   "upd": "2026-12-01",
+   "until": "2026-12-19",
+   "note": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
+   "through": "",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Tarik%20Biberovic"
+  },
+  {
+   "team": "DAL",
    "player": "Caleb Martin",
    "src": "ESPN",
    "kind": "G",
    "injury": "Left Ankle Sprain",
    "upd": "2026-12-01",
    "until": "",
-   "note": "Martin (ankle) won't play Monday against the Celtics.",
+   "note": "Martin (ankle) is doubtful for Wednesday's game against the Magic.",
    "through": "2026-12-03",
    "url": "https://www.espn.com/nba/injuries#:~:text=Caleb%20Martin"
-  },
-  {
-   "team": "DAL",
-   "player": "Tobi Lawal",
-   "src": "ESPN",
-   "kind": "O",
-   "injury": "Right Groin Strain",
-   "upd": "2026-11-29",
-   "until": "2026-12-02",
-   "note": "Lawal (groin) has been ruled out for Monday's game against the Celtics.",
-   "through": "",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Tobi%20Lawal"
   },
   {
    "team": "DAL",
@@ -24542,18 +24569,6 @@
    "note": "De Larrea (knee) is out for Friday's game against the Suns.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Sergio%20de%20Larrea"
-  },
-  {
-   "team": "DAL",
-   "player": "Tarik Biberovic",
-   "src": "ESPN",
-   "kind": "O",
-   "injury": "Right Heel Inflammation",
-   "upd": "2026-11-26",
-   "until": "2026-12-04",
-   "note": "Biberovic (heel) is out for Friday's game against the Suns.",
-   "through": "",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Tarik%20Biberovic"
   },
   {
    "team": "DEN",
@@ -24820,6 +24835,18 @@
    "url": "https://www.espn.com/nba/injuries#:~:text=Jordan%20Miller"
   },
   {
+   "team": "LAL",
+   "player": "Matisse Thybulle",
+   "src": "ESPN",
+   "kind": "G",
+   "injury": "Back Spasms",
+   "upd": "2026-12-01",
+   "until": "",
+   "note": "Thybulle (back) is listed as questionable for Wednesday's game versus New Orleans.",
+   "through": "2026-12-03",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Matisse%20Thybulle"
+  },
+  {
    "team": "MEM",
    "player": "Zach Edey",
    "src": "ESPN",
@@ -24911,7 +24938,7 @@
    "injury": "Right Ankle",
    "upd": "2026-12-01",
    "until": "",
-   "note": "Jaquez (ankle) won't play Monday against San Antonio.",
+   "note": "Jaquez (ankle) is questionable for Wednesday's game against the Knicks.",
    "through": "2026-12-03",
    "url": "https://www.espn.com/nba/injuries#:~:text=Jaime%20Jaquez%20Jr."
   },
@@ -25094,18 +25121,6 @@
    "note": "Williams (back) has been ruled out for Monday's game against the Nets.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Jaylin%20Williams"
-  },
-  {
-   "team": "OKC",
-   "player": "Aday Mara",
-   "src": "ESPN",
-   "kind": "O",
-   "injury": "out",
-   "upd": "2026-11-29",
-   "until": "",
-   "note": "Mara (shin) has been ruled out for Monday's game against the Nets.",
-   "through": "",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Aday%20Mara"
   },
   {
    "team": "OKC",
@@ -28879,34 +28894,40 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-01T23:30:41+00:00",
+ "generated_at": "2026-12-01T23:33:45+00:00",
  "sources": {
   "schedule": {
    "ok": true,
    "at": "2026-12-01T23:30:26+00:00",
-   "count": 1226
+   "count": 1226,
+   "reused": true
   },
   "espn_depth": {
    "ok": true,
    "at": "2026-12-01T23:30:37+00:00",
-   "teams": 30
+   "teams": 30,
+   "reused": true
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-01T23:30:37+00:00",
+   "at": "2026-12-01T23:33:43+00:00",
    "teams": 16,
    "injuries": 58
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-01T23:30:38+00:00",
+   "at": "2026-12-01T23:33:44+00:00",
    "teams": 16,
-   "verified": 0,
-   "used": []
+   "verified": 3,
+   "used": [
+    "CLE",
+    "MEM",
+    "PHI"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-01T23:30:38+00:00",
+   "at": "2026-12-01T23:33:44+00:00",
    "current_players": 484,
    "last_players": 582
   },
@@ -28916,18 +28937,18 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-01T23:30:38+00:00",
+   "at": "2026-12-01T23:33:44+00:00",
    "count": 110
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-01T23:30:39+00:00",
+   "at": "2026-12-01T23:33:45+00:00",
    "count": 110
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-01T23:30:39+00:00",
-   "count": 104
+   "at": "2026-12-01T23:33:45+00:00",
+   "count": 105
   },
   "x": {
    "ok": null,
@@ -28935,39 +28956,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-01T23:30:39+00:00",
+   "at": "2026-12-01T23:33:45+00:00",
    "players": 160,
    "read_at": "2026-12-01T23:30:39+00:00",
    "saved_for_history": 172
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-01T23:30:40+00:00",
+   "at": "2026-12-01T23:33:45+00:00",
    "players": 84,
    "read_at": "2026-12-01T23:30:39+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-01T23:30:40+00:00",
+   "at": "2026-12-01T23:33:45+00:00",
    "players": 10,
    "read_at": "2026-12-01T23:30:40+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-01T23:30:40+00:00",
+   "at": "2026-12-01T23:33:45+00:00",
    "games": 8,
-   "read_at": "2026-12-01T23:30:40+00:00"
+   "read_at": "2026-12-01T23:33:45+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-01T23:30:41+00:00",
+   "at": "2026-12-01T23:33:45+00:00",
    "injuries": 106,
    "notes": 154,
    "read_at": "2026-12-01T23:30:40+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-01T23:30:41+00:00",
+   "at": "2026-12-01T23:33:45+00:00",
    "count": 84
   }
  }
