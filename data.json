@@ -8758,8 +8758,7 @@
      "pos": "C",
      "name": "Walker Kessler"
     }
-   ],
-   "source": "Basketball Monster"
+   ]
   },
   "HOU": {
    "date": "2026-11-30",
@@ -8788,15 +8787,14 @@
      "pos": "C",
      "name": "Alperen Sengun"
     }
-   ],
-   "source": "Basketball Monster"
+   ]
   },
   "OKC": {
    "date": "2026-11-30",
    "time": "19:30",
    "vs": "BKN",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8825,7 +8823,7 @@
    "time": "19:30",
    "vs": "OKC",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8953,7 +8951,7 @@
     },
     {
      "pos": "SF",
-     "name": "Jaime Jaquez"
+     "name": "Brayden Burries"
     },
     {
      "pos": "PF",
@@ -16572,21 +16570,9 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-01T00:03:07+00:00",
+  "read_at": "2026-12-01T00:15:22+00:00",
   "date": "2026-11-30",
   "games": {
-   "WAS@CHA": {
-    "fav": "CHA",
-    "spread": 3.5,
-    "details": "CHA -3.5",
-    "provider": "Draft Kings"
-   },
-   "DEN@DET": {
-    "fav": "DET",
-    "spread": 4.5,
-    "details": "DET -4.5",
-    "provider": "Draft Kings"
-   },
    "OKC@BKN": {
     "fav": "OKC",
     "spread": 9.5,
@@ -19632,6 +19618,17 @@
  },
  "news": [
   {
+   "id": "nba541784",
+   "player": "Jaime Jaquez",
+   "headline": "Ruled out Monday",
+   "text": "Jaquez (ankle) won't play Monday against San Antonio.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/jaime-jaquez-5960",
+   "at": "2026-12-01T00:11:00+00:00",
+   "team": "MIL"
+  },
+  {
    "id": "nba541780",
    "player": "Isaiah Joe",
    "headline": "Joins starting unit Monday",
@@ -20587,17 +20584,6 @@
    "url": "https://www.rotowire.com/basketball/player/kyrie-irving-3186",
    "at": "2026-11-28T00:30:00+00:00",
    "team": "DAL"
-  },
-  {
-   "id": "nba541191",
-   "player": "Joel Embiid",
-   "headline": "Available and starting Friday",
-   "text": "Embiid (illness) is available and starting Friday against the Pacers.",
-   "reporter": "",
-   "outlet": "",
-   "url": "https://www.rotowire.com/basketball/player/joel-embiid-3572",
-   "at": "2026-11-28T00:08:00+00:00",
-   "team": "PHI"
   }
  ],
  "matchup_alerts": [
@@ -24035,7 +24021,7 @@
    "injury": "Right Wrist Sprain",
    "upd": "2026-11-30",
    "until": "2026-12-02",
-   "note": "Reed (wrist) is listed as questionable for Monday's game against the Nuggets.",
+   "note": "Reed (wrist) has been ruled out for Monday's game against the Nuggets.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Paul%20Reed"
   },
@@ -24047,7 +24033,7 @@
    "injury": "Left Calf Bruise",
    "upd": "2026-11-30",
    "until": "2026-12-02",
-   "note": "Huerter (calf) is questionable for Monday's game against Denver.",
+   "note": "Huerter (calf) is out for Monday's meeting with the Nuggets.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Kevin%20Huerter"
   },
@@ -24389,6 +24375,18 @@
   },
   {
    "team": "MIL",
+   "player": "Jaime Jaquez Jr.",
+   "src": "ESPN",
+   "kind": "O",
+   "injury": "Right Ankle",
+   "upd": "2026-12-01",
+   "until": "2026-12-02",
+   "note": "Jaquez (ankle) has been downgraded to questionable for Monday's game against the Spurs.",
+   "through": "",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Jaime%20Jaquez%20Jr."
+  },
+  {
+   "team": "MIL",
    "player": "Kasparas Jakucionis",
    "src": "ESPN",
    "kind": "O",
@@ -24398,18 +24396,6 @@
    "note": "Jakucionis (ankle) has been ruled out for Monday's game against the Spurs.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Kasparas%20Jakucionis"
-  },
-  {
-   "team": "MIL",
-   "player": "Jaime Jaquez Jr.",
-   "src": "ESPN",
-   "kind": "G",
-   "injury": "Right Ankle",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "Jaquez (ankle) has been downgraded to questionable for Monday's game against the Spurs.",
-   "through": "2026-12-02",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Jaime%20Jaquez%20Jr."
   },
   {
    "team": "MIL",
@@ -24890,18 +24876,6 @@
    "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Ben%20Simmons"
-  },
-  {
-   "team": "SAS",
-   "player": "Keldon Johnson",
-   "src": "ESPN",
-   "kind": "G",
-   "injury": "day-to-day",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "Johnson (knee) is questionable for Monday's game against Milwaukee due to left knee soreness.",
-   "through": "2026-12-02",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Keldon%20Johnson"
   },
   {
    "team": "SAS",
@@ -27079,32 +27053,6 @@
   },
   {
    "team": "MIL",
-   "player": "Jaime Jaquez Jr.",
-   "src": "RotoWire",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "RotoWire tag: Ques",
-   "through": "2026-11-30",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=J.%20Jaquez"
-  },
-  {
-   "team": "MIL",
-   "player": "Jaime Jaquez Jr.",
-   "src": "RotoWire",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "RotoWire tag: Ques",
-   "through": "2026-11-30",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=J.%20Jaquez"
-  },
-  {
-   "team": "MIL",
    "player": "Kasparas Jakucionis",
    "src": "RotoWire",
    "kind": "O",
@@ -27115,6 +27063,19 @@
    "through": "2026-11-30",
    "st": "out",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=K.%20Jakucionis"
+  },
+  {
+   "team": "MIL",
+   "player": "Jaime Jaquez Jr.",
+   "src": "RotoWire",
+   "kind": "O",
+   "injury": "",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "RotoWire tag: Out",
+   "through": "2026-11-30",
+   "st": "out",
+   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=J.%20Jaquez"
   },
   {
    "team": "MIL",
@@ -27232,6 +27193,23 @@
    "through": "2026-11-30",
    "st": "out",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=M.%20Raynaud"
+  },
+  {
+   "team": "MIL",
+   "player": "Jaime Jaquez",
+   "src": "RotoWire news",
+   "kind": "O",
+   "injury": "",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "Jaquez (ankle) won't play Monday against San Antonio.",
+   "through": "2026-11-30",
+   "st": "out",
+   "url": "https://www.rotowire.com/basketball/player/jaime-jaquez-5960",
+   "from": "2026-11-30",
+   "override": true,
+   "at": "2026-12-01T00:11:00+00:00",
+   "from_news": true
   },
   {
    "team": "DET",
@@ -28337,27 +28315,10 @@
    "override": true,
    "at": "2026-11-28T00:30:00+00:00",
    "from_news": true
-  },
-  {
-   "team": "PHI",
-   "player": "Joel Embiid",
-   "src": "RotoWire news",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-11-27",
-   "until": "",
-   "note": "Embiid (illness) is available and starting Friday against the Pacers.",
-   "through": "2026-11-27",
-   "st": "prob",
-   "url": "https://www.rotowire.com/basketball/player/joel-embiid-3572",
-   "from": "2026-11-27",
-   "override": true,
-   "at": "2026-11-28T00:08:00+00:00",
-   "from_news": true
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-01T00:03:08+00:00",
+ "generated_at": "2026-12-01T00:15:22+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -28373,23 +28334,20 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-01T00:03:04+00:00",
+   "at": "2026-12-01T00:15:21+00:00",
    "teams": 14,
-   "injuries": 49
+   "injuries": 48
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-01T00:03:04+00:00",
+   "at": "2026-12-01T00:15:21+00:00",
    "teams": 12,
-   "verified": 6,
-   "used": [
-    "LAL",
-    "HOU"
-   ]
+   "verified": 8,
+   "used": []
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-01T00:03:04+00:00",
+   "at": "2026-12-01T00:15:21+00:00",
    "current_players": 484,
    "last_players": 582
   },
@@ -28399,18 +28357,18 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-01T00:03:05+00:00",
+   "at": "2026-12-01T00:15:21+00:00",
    "count": 114
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-01T00:03:05+00:00",
+   "at": "2026-12-01T00:15:22+00:00",
    "count": 107
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-01T00:03:05+00:00",
-   "count": 114
+   "at": "2026-12-01T00:15:22+00:00",
+   "count": 113
   },
   "x": {
    "ok": null,
@@ -28418,39 +28376,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-01T00:03:06+00:00",
+   "at": "2026-12-01T00:15:22+00:00",
    "players": 132,
    "read_at": "2026-12-01T00:03:05+00:00",
    "saved_for_history": 107
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-01T00:03:06+00:00",
+   "at": "2026-12-01T00:15:22+00:00",
    "players": 75,
    "read_at": "2026-12-01T00:03:06+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-01T00:03:07+00:00",
+   "at": "2026-12-01T00:15:22+00:00",
    "players": 9,
    "read_at": "2026-12-01T00:03:06+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-01T00:03:07+00:00",
-   "games": 7,
-   "read_at": "2026-12-01T00:03:07+00:00"
+   "at": "2026-12-01T00:15:22+00:00",
+   "games": 5,
+   "read_at": "2026-12-01T00:15:22+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-01T00:03:08+00:00",
+   "at": "2026-12-01T00:15:22+00:00",
    "injuries": 100,
    "notes": 159,
    "read_at": "2026-12-01T00:03:07+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-01T00:03:08+00:00",
+   "at": "2026-12-01T00:15:22+00:00",
    "count": 88
   }
  }
