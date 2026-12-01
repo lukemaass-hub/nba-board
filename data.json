@@ -8852,7 +8852,7 @@
    "time": "20:00",
    "vs": "DAL",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8860,28 +8860,29 @@
     },
     {
      "pos": "SG",
-     "name": "Hugo Gonzalez"
+     "name": "Jordan Walsh"
     },
     {
      "pos": "SF",
-     "name": "Jayson Tatum"
+     "name": "Baylor Scheierman"
     },
     {
      "pos": "PF",
-     "name": "Sam Hauser"
+     "name": "Jayson Tatum"
     },
     {
      "pos": "C",
      "name": "Neemias Queta"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "DAL": {
    "date": "2026-11-30",
    "time": "20:00",
    "vs": "BOS",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8889,7 +8890,7 @@
     },
     {
      "pos": "SG",
-     "name": "Zaccharie Risacher"
+     "name": "Max Christie"
     },
     {
      "pos": "SF",
@@ -8897,7 +8898,7 @@
     },
     {
      "pos": "PF",
-     "name": "P.J. Washington"
+     "name": "Zaccharie Risacher"
     },
     {
      "pos": "C",
@@ -16563,21 +16564,9 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-01T00:36:22+00:00",
+  "read_at": "2026-12-01T00:42:32+00:00",
   "date": "2026-11-30",
   "games": {
-   "OKC@BKN": {
-    "fav": "OKC",
-    "spread": 9.5,
-    "details": "OKC -9.5",
-    "provider": "Draft Kings"
-   },
-   "LAL@HOU": {
-    "fav": "HOU",
-    "spread": 5.5,
-    "details": "HOU -5.5",
-    "provider": "Draft Kings"
-   },
    "BOS@DAL": {
     "fav": "BOS",
     "spread": 2.5,
@@ -16586,8 +16575,8 @@
    },
    "SAS@MIL": {
     "fav": "SAS",
-    "spread": 7.5,
-    "details": "SA -7.5",
+    "spread": 8.5,
+    "details": "SA -8.5",
     "provider": "Draft Kings"
    },
    "NOP@SAC": {
@@ -19763,6 +19752,17 @@
   ]
  },
  "news": [
+  {
+   "id": "nba541794",
+   "player": "Max Christie",
+   "headline": "Starting Monday",
+   "text": "Christie will start Monday against the Celtics.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/max-christie-5723",
+   "at": "2026-12-01T00:41:00+00:00",
+   "team": "DAL"
+  },
   {
    "id": "nba541787",
    "player": "Damian Lillard",
@@ -27494,6 +27494,23 @@
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=M.%20Raynaud"
   },
   {
+   "team": "DAL",
+   "player": "Max Christie",
+   "src": "RotoWire news",
+   "kind": "G",
+   "injury": "",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "Christie will start Monday against the Celtics.",
+   "through": "2026-11-30",
+   "st": "prob",
+   "url": "https://www.rotowire.com/basketball/player/max-christie-5723",
+   "from": "2026-11-30",
+   "override": true,
+   "at": "2026-12-01T00:41:00+00:00",
+   "from_news": true
+  },
+  {
    "team": "POR",
    "player": "Damian Lillard",
    "src": "RotoWire news",
@@ -28634,7 +28651,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-01T00:36:22+00:00",
+ "generated_at": "2026-12-01T00:42:32+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -28650,20 +28667,22 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-01T00:36:20+00:00",
+   "at": "2026-12-01T00:42:30+00:00",
    "teams": 14,
    "injuries": 47
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-01T00:36:21+00:00",
+   "at": "2026-12-01T00:42:30+00:00",
    "teams": 12,
-   "verified": 8,
-   "used": []
+   "verified": 12,
+   "used": [
+    "BOS"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-01T00:36:21+00:00",
+   "at": "2026-12-01T00:42:30+00:00",
    "current_players": 484,
    "last_players": 582
   },
@@ -28673,17 +28692,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-01T00:36:21+00:00",
+   "at": "2026-12-01T00:42:31+00:00",
    "count": 114
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-01T00:36:21+00:00",
+   "at": "2026-12-01T00:42:31+00:00",
    "count": 107
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-01T00:36:21+00:00",
+   "at": "2026-12-01T00:42:31+00:00",
    "count": 112
   },
   "x": {
@@ -28692,40 +28711,40 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-01T00:36:21+00:00",
+   "at": "2026-12-01T00:42:31+00:00",
    "players": 132,
    "read_at": "2026-12-01T00:30:01+00:00",
    "saved_for_history": 62
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-01T00:36:21+00:00",
+   "at": "2026-12-01T00:42:31+00:00",
    "players": 75,
    "read_at": "2026-12-01T00:30:02+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-01T00:36:21+00:00",
+   "at": "2026-12-01T00:42:31+00:00",
    "players": 9,
    "read_at": "2026-12-01T00:30:02+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-01T00:36:22+00:00",
-   "games": 5,
-   "read_at": "2026-12-01T00:36:22+00:00"
+   "at": "2026-12-01T00:42:32+00:00",
+   "games": 3,
+   "read_at": "2026-12-01T00:42:32+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-01T00:36:22+00:00",
+   "at": "2026-12-01T00:42:32+00:00",
    "injuries": 111,
    "notes": 158,
    "read_at": "2026-12-01T00:30:03+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-01T00:36:22+00:00",
-   "count": 89
+   "at": "2026-12-01T00:42:32+00:00",
+   "count": 90
   }
  }
 }
