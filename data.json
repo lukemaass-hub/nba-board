@@ -9036,7 +9036,7 @@
    "time": "20:30",
    "vs": "HOU",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9048,24 +9048,25 @@
     },
     {
      "pos": "SF",
-     "name": "Allen Graves"
+     "name": "Scottie Barnes"
     },
     {
      "pos": "PF",
-     "name": "Scottie Barnes"
+     "name": "Allen Graves"
     },
     {
      "pos": "C",
      "name": "Jakob Poeltl"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "HOU": {
    "date": "2026-12-01",
    "time": "20:30",
    "vs": "TOR",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9087,7 +9088,8 @@
      "pos": "C",
      "name": "Alperen Sengun"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "LAC": {
    "date": "2026-12-01",
@@ -17147,7 +17149,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-02T01:00:02+00:00",
+  "read_at": "2026-12-02T01:03:08+00:00",
   "date": "2026-12-01",
   "games": {
    "NYK@CHI": {
@@ -28606,7 +28608,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-02T01:00:04+00:00",
+ "generated_at": "2026-12-02T01:03:08+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -28622,23 +28624,25 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-02T01:00:00+00:00",
+   "at": "2026-12-02T01:03:07+00:00",
    "teams": 16,
    "injuries": 56
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-02T01:00:00+00:00",
+   "at": "2026-12-02T01:03:07+00:00",
    "teams": 16,
-   "verified": 9,
+   "verified": 11,
    "used": [
     "NYK",
-    "CHI"
+    "CHI",
+    "TOR",
+    "HOU"
    ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-02T01:00:00+00:00",
+   "at": "2026-12-02T01:03:07+00:00",
    "current_players": 484,
    "last_players": 582
   },
@@ -28648,17 +28652,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-02T01:00:01+00:00",
+   "at": "2026-12-02T01:03:07+00:00",
    "count": 102
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-02T01:00:01+00:00",
+   "at": "2026-12-02T01:03:08+00:00",
    "count": 107
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-02T01:00:01+00:00",
+   "at": "2026-12-02T01:03:08+00:00",
    "count": 102
   },
   "x": {
@@ -28667,39 +28671,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-02T01:00:02+00:00",
+   "at": "2026-12-02T01:03:08+00:00",
    "players": 158,
    "read_at": "2026-12-02T01:00:01+00:00",
    "saved_for_history": 85
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-02T01:00:02+00:00",
+   "at": "2026-12-02T01:03:08+00:00",
    "players": 84,
    "read_at": "2026-12-02T01:00:02+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-02T01:00:02+00:00",
+   "at": "2026-12-02T01:03:08+00:00",
    "players": 10,
    "read_at": "2026-12-02T01:00:02+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-02T01:00:02+00:00",
+   "at": "2026-12-02T01:03:08+00:00",
    "games": 5,
-   "read_at": "2026-12-02T01:00:02+00:00"
+   "read_at": "2026-12-02T01:03:08+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-02T01:00:04+00:00",
+   "at": "2026-12-02T01:03:08+00:00",
    "injuries": 108,
    "notes": 155,
    "read_at": "2026-12-02T01:00:02+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-02T01:00:04+00:00",
+   "at": "2026-12-02T01:03:08+00:00",
    "count": 81
   }
  }
