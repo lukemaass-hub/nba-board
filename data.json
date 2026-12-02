@@ -8976,7 +8976,7 @@
    "time": "20:00",
    "vs": "CHI",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8984,11 +8984,11 @@
     },
     {
      "pos": "SG",
-     "name": "Landry Shamet"
+     "name": "Mikal Bridges"
     },
     {
      "pos": "SF",
-     "name": "Mikal Bridges"
+     "name": "Landry Shamet"
     },
     {
      "pos": "PF",
@@ -8998,14 +8998,15 @@
      "pos": "C",
      "name": "Karl-Anthony Towns"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "CHI": {
    "date": "2026-12-01",
    "time": "20:00",
    "vs": "NYK",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9027,7 +9028,8 @@
      "pos": "C",
      "name": "Jalen Smith"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "TOR": {
    "date": "2026-12-01",
@@ -17145,7 +17147,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-02T00:30:03+00:00",
+  "read_at": "2026-12-02T00:39:25+00:00",
   "date": "2026-12-01",
   "games": {
    "ATL@MIA": {
@@ -21172,39 +21174,6 @@
    "url": "https://www.rotowire.com/basketball/player/gary-trent-4433",
    "at": "2026-11-29T00:40:00+00:00",
    "team": "MIL"
-  },
-  {
-   "id": "nba541391",
-   "player": "Immanuel Quickley",
-   "headline": "Tagged questionable for Sunday",
-   "text": "Quickley (foot) is questionable to play Sunday's game against Denver, Josh Lewenberg of TSN.ca reports.",
-   "reporter": "Josh Lewenberg",
-   "outlet": "TSN.ca",
-   "url": "https://www.rotowire.com/basketball/player/immanuel-quickley-5201",
-   "at": "2026-11-29T00:36:00+00:00",
-   "team": "TOR"
-  },
-  {
-   "id": "nba541389",
-   "player": "Collin Murray-Boyles",
-   "headline": "Questionable to play Sunday",
-   "text": "Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports.",
-   "reporter": "Josh Lewenberg",
-   "outlet": "TSN.ca",
-   "url": "https://www.rotowire.com/basketball/player/collin-murray-boyles-6585",
-   "at": "2026-11-29T00:33:00+00:00",
-   "team": "TOR"
-  },
-  {
-   "id": "nba541388",
-   "player": "Ja'Kobe Walter",
-   "headline": "Questionable for Sunday",
-   "text": "Walter (quadriceps) is questionable to play Sunday's game against the Nuggets, Josh Lewenberg of TSN.ca reports.",
-   "reporter": "Josh Lewenberg",
-   "outlet": "TSN.ca",
-   "url": "https://www.rotowire.com/basketball/player/jakobe-walter-6261",
-   "at": "2026-11-29T00:32:00+00:00",
-   "team": "TOR"
   }
  ],
  "matchup_alerts": [
@@ -22914,9 +22883,21 @@
    "injury": "Toe",
    "upd": "2026-11-16",
    "until": "2027-03-16",
-   "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network.",
+   "note": "Newell underwent surgery on Tuesday (Nov. 17) for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, per Brad Rowland of the Locked On Podcast Network.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=A.%20Newell"
+  },
+  {
+   "team": "ATL",
+   "player": "Mouhamed Gueye",
+   "src": "Covers",
+   "kind": "O",
+   "injury": "Foot",
+   "upd": "2026-11-11",
+   "until": "2026-12-09",
+   "note": "The Hawks said on Thursday (Nov. 12) that Gueye is ready to begin on-court activities and will be re-evaluated in four weeks, per Brad Rowland of the Locked On Podcast Network",
+   "through": "",
+   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=M.%20Gueye"
   },
   {
    "team": "ATL",
@@ -22931,39 +22912,15 @@
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=H.%20Veesaar"
   },
   {
-   "team": "ATL",
-   "player": "Mouhamed Gueye",
-   "src": "Covers",
-   "kind": "O",
-   "injury": "Foot",
-   "upd": "2026-07-14",
-   "until": "2026-10-12",
-   "note": "The Hawks said on Wednesday (Jul. 15) that Gueye underwent surgery on fractured foot and is to be re-evaluated in 3-4 months, per Brad Rowland of the Locked On Podcast Network.",
-   "through": "",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=M.%20Gueye"
-  },
-  {
-   "team": "BOS",
-   "player": "Paul George",
-   "src": "Covers",
-   "kind": "O",
-   "injury": "Rest",
-   "upd": "2026-11-29",
-   "until": "",
-   "note": "The Celtics have listed George as OUT for Monday's (Nov. 30) game against the Mavericks.",
-   "through": "",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=P.%20George"
-  },
-  {
    "team": "BKN",
    "player": "Moritz Wagner",
    "src": "Covers",
-   "kind": "G",
+   "kind": "O",
    "injury": "Knee",
-   "upd": "2026-11-28",
+   "upd": "2026-11-29",
    "until": "",
-   "note": "Wagner did not play on Saturday's (Nov. 28) game against the Hornets.",
-   "through": "2026-12-03",
+   "note": "The Nets said that Wagner is OUT for Wednesday's (Nov. 30) game against the Thunder, per Erik Slater of ClutchPoints.com.",
+   "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=M.%20Wagner"
   },
   {
@@ -22974,7 +22931,7 @@
    "injury": "Hamstring",
    "upd": "2026-11-22",
    "until": "2027-01-17",
-   "note": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, per Michael Scotto of HoopsHype.com",
+   "note": "The Nets said on Monday (Nov. 23) that Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, per Michael Scotto of HoopsHype.com",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=N.%20Traore"
   },
@@ -22984,9 +22941,9 @@
    "src": "Covers",
    "kind": "O",
    "injury": "Hamstring",
-   "upd": "2026-11-07",
-   "until": "2026-11-21",
-   "note": "Schroder has been diagnosed with a left hamstring strain and will be re-evaluated in two weeks, Michael Scotto of HoopsHype.com.",
+   "upd": "2026-11-23",
+   "until": "",
+   "note": "Schroder is out for Wednesday's (Nov. 25) game against the Bulls.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=D.%20Schroder"
   },
@@ -22998,7 +22955,7 @@
    "injury": "Hamstring",
    "upd": "2026-11-07",
    "until": "2026-12-05",
-   "note": "Knueppel was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
+   "note": "The Hornets said on Sunday (Nov. 8) that Knueppel was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=K.%20Knueppel"
   },
@@ -23016,25 +22973,13 @@
   },
   {
    "team": "CHI",
-   "player": "Josh Giddey",
-   "src": "Covers",
-   "kind": "G",
-   "injury": "Ankle",
-   "upd": "2026-11-29",
-   "until": "",
-   "note": "Giddey is Probable for Tuesday's (Dec. 1) game against the Knicks.",
-   "through": "2026-12-03",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=J.%20Giddey"
-  },
-  {
-   "team": "CHI",
    "player": "Norman Powell",
    "src": "Covers",
    "kind": "O",
    "injury": "Hamstring",
-   "upd": "2026-11-20",
+   "upd": "2026-11-29",
    "until": "",
-   "note": "The Bulls reported on Sunday (Nov. 22) that Powell is to be re-evaluated later this week due to a hamstring injury.",
+   "note": "The Bulls reported that Powell is OUT for Tuesday's (Dec. 1) game against the Knicks.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=N.%20Powell"
   },
@@ -23046,7 +22991,7 @@
    "injury": "Hand",
    "upd": "2026-11-11",
    "until": "2026-12-23",
-   "note": "Wilson is undergoing surgery for a fractured right hand and will miss at least four to six weeks, per Shams Charania of ESPN.",
+   "note": "The Bulls said on Thursday (Nov. 12) that Wilson is undergoing surgery for a fractured right hand and will miss at least four to six weeks, per Shams Charania of ESPN.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=C.%20Wilson"
   },
@@ -23058,7 +23003,7 @@
    "injury": "Toe",
    "upd": "2026-11-29",
    "until": "2026-12-06",
-   "note": "Mobley has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
+   "note": "The Cavaliers said on Monday (Nov. 30) that Mobley has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=E.%20Mobley"
   },
@@ -23070,7 +23015,7 @@
    "injury": "Back",
    "upd": "2026-11-29",
    "until": "",
-   "note": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
+   "note": "The Cavaliers said on Monday (Nov. 30) that Tomlin was recently re-evaluated with no significant improvement on his back injury.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=N.%20Tomlin"
   },
@@ -23078,25 +23023,37 @@
    "team": "DAL",
    "player": "Caleb Martin",
    "src": "Covers",
-   "kind": "O",
+   "kind": "G",
    "injury": "Ankle",
-   "upd": "2026-11-29",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "Martin is OUT for Monday's (Nov. 30) game against Boston.",
-   "through": "",
+   "note": "Martin did not play in Monday's (Nov. 30) game against the Celtics.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=C.%20Martin"
   },
   {
    "team": "DAL",
    "player": "Tobi Lawal",
    "src": "Covers",
-   "kind": "O",
+   "kind": "G",
    "injury": "Groin",
-   "upd": "2026-11-28",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "Lawal is OUT for Monday's (Nov. 30) game against Boston.",
-   "through": "",
+   "note": "Lawal did not play in Monday's (Nov. 30) game against the Celtics.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=T.%20Lawal"
+  },
+  {
+   "team": "DAL",
+   "player": "Dereck Lively II",
+   "src": "Covers",
+   "kind": "G",
+   "injury": "Foot",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "Lively II did not play in Monday's (Nov. 30) game against the Celtics.",
+   "through": "2026-12-03",
+   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=D.%20Lively%20II"
   },
   {
    "team": "DAL",
@@ -23104,23 +23061,11 @@
    "src": "Covers",
    "kind": "O",
    "injury": "Knee",
-   "upd": "2026-11-28",
+   "upd": "2026-11-25",
    "until": "",
-   "note": "De Larrea is OUT for Monday's (Nov. 30) game against Boston.",
+   "note": "De Larrea did not play in Friday's (Nov. 27) game against the Suns.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=S.%20De%20Larrea"
-  },
-  {
-   "team": "DAL",
-   "player": "Dereck Lively II",
-   "src": "Covers",
-   "kind": "O",
-   "injury": "Foot",
-   "upd": "2026-11-19",
-   "until": "",
-   "note": "Head coach Dusty May said Friday (Nov. 20) that Lively is moving well and progressing in his recovery, and the big man told May he's close to returning, Mike Curtis of The Dallas Morning News.",
-   "through": "",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=D.%20Lively%20II"
   },
   {
    "team": "DAL",
@@ -23128,107 +23073,107 @@
    "src": "Covers",
    "kind": "O",
    "injury": "Heel",
-   "upd": "2026-11-15",
+   "upd": "2026-11-25",
    "until": "",
-   "note": "Biberovic has not played since Oct. 14 and there is no timetable for his return.",
+   "note": "Biberovic did not play in Friday's (Nov. 27) game against the Suns.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=T.%20Biberovic"
   },
   {
    "team": "DEN",
-   "player": "Aaron Gordon",
-   "src": "Covers",
-   "kind": "O",
-   "injury": "Injury Management",
-   "upd": "2026-11-29",
-   "until": "",
-   "note": "The Nuggets have listed Gordon as OUT for Monday's (Nov. 30) game against the Pistons.",
-   "through": "",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=A.%20Gordon"
-  },
-  {
-   "team": "DEN",
    "player": "Demar Derozan",
    "src": "Covers",
-   "kind": "O",
+   "kind": "G",
    "injury": "Back",
-   "upd": "2026-11-29",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "The Nuggets have listed DeRozan as OUT for Monday's (Nov. 30) game against the Pistons.",
-   "through": "",
+   "note": "DeRozan did not play in Monday's (Nov. 30) game against the Pistons.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=D.%20DeRozan"
   },
   {
    "team": "DEN",
    "player": "Jamal Murray",
    "src": "Covers",
-   "kind": "O",
-   "injury": "Injury Management",
-   "upd": "2026-11-29",
+   "kind": "G",
+   "injury": "Knee",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "The Nuggets have listed Murray as OUT for Monday's (Nov. 30) game against the Pistons.",
-   "through": "",
+   "note": "Murray did not play in Monday's (Nov. 30) game against the Pistons.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=J.%20Murray"
   },
   {
    "team": "DEN",
    "player": "Christian Braun",
    "src": "Covers",
-   "kind": "O",
+   "kind": "G",
    "injury": "Illness",
-   "upd": "2026-11-29",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "The Nuggets have listed Braun as OUT for Monday's (Nov. 30) game against the Pistons.",
-   "through": "",
+   "note": "Braun did not play in Monday's (Nov. 30) game against the Pistons.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=C.%20Braun"
   },
   {
    "team": "DEN",
    "player": "Spencer Jones",
    "src": "Covers",
-   "kind": "O",
+   "kind": "G",
    "injury": "Thumb",
-   "upd": "2026-11-29",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "The Nuggets have listed Jones as OUT for Monday's (Nov. 30) game against the Pistons.",
-   "through": "",
+   "note": "Jones did not play in Monday's (Nov. 30) game against the Pistons.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=S.%20Jones"
   },
   {
    "team": "DET",
    "player": "Paul Reed",
    "src": "Covers",
-   "kind": "O",
+   "kind": "G",
    "injury": "Wrist",
-   "upd": "2026-11-29",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "The Pistons have listed Reed as OUT for Monday's (Nov. 30) game against the Nuggets.",
-   "through": "",
+   "note": "Reed did not play in Monday's (Nov. 30) game against the Nuggets.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=P.%20Reed"
   },
   {
    "team": "DET",
    "player": "Kevin Huerter",
    "src": "Covers",
-   "kind": "O",
+   "kind": "G",
    "injury": "Calf",
-   "upd": "2026-11-29",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "The Pistons have listed Huerter as OUT for Monday's (Nov. 30) game against the Nuggets.",
-   "through": "",
+   "note": "Huerter did not play in Monday's (Nov. 30) game against the Nuggets.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=K.%20Huerter"
   },
   {
    "team": "DET",
    "player": "Cade Cunningham",
    "src": "Covers",
-   "kind": "O",
+   "kind": "G",
    "injury": "Knee",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "Cunningham did not play in Monday's (Nov. 30) game against the Nuggets.",
+   "through": "2026-12-03",
+   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=C.%20Cunningham"
+  },
+  {
+   "team": "DET",
+   "player": "Jalen Duren",
+   "src": "Covers",
+   "kind": "O",
+   "injury": "Hamstring",
    "upd": "2026-11-29",
    "until": "",
-   "note": "The Pistons have listed Cunningham as OUT for Monday's (Nov. 30) game against the Nuggets.",
+   "note": "The Pistons reported that Duren is OUT for Monday's (Nov. 30) game versus the Nuggets.",
    "through": "",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=C.%20Cunningham"
+   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=J.%20Duren"
   },
   {
    "team": "DET",
@@ -23238,7 +23183,7 @@
    "injury": "Oblique",
    "upd": "2026-11-23",
    "until": "2026-12-07",
-   "note": "The Pistons announced Tuesday that Okorie will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",
+   "note": "The Pistons announced on Tuesday (Nov. 24) that Okorie will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=E.%20Okorie"
   },
@@ -23250,21 +23195,9 @@
    "injury": "Knee",
    "upd": "2026-11-23",
    "until": "2026-12-21",
-   "note": "The Pistons said on Thursday (Nov. 19) that Prince underwent right knee surgery and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
+   "note": "The Pistons said on Tuesday (Nov. 24) that Prince underwent right knee surgery and will be re-evaluated in four weeks, per Eric Vincent of ClutchPoints.com.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=T.%20Prince"
-  },
-  {
-   "team": "DET",
-   "player": "Jalen Duren",
-   "src": "Covers",
-   "kind": "O",
-   "injury": "Hamstring",
-   "upd": "2026-11-07",
-   "until": "",
-   "note": "The Pistons reported Duren to miss at least 2 more weeks due to a right hamstring injury.",
-   "through": "",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=J.%20Duren"
   },
   {
    "team": "GSW",
@@ -23308,9 +23241,9 @@
    "src": "Covers",
    "kind": "O",
    "injury": "Abdomen",
-   "upd": "2026-11-11",
-   "until": "2026-12-11",
-   "note": "The Warriors said on Thursday (Nov. 12) that Curry will miss closer to 1 month with oblique abdominal tear, per Shams Charania of ESPN.",
+   "upd": "2026-11-29",
+   "until": "",
+   "note": "The Warriors said that Curry will join the team in full practices at the end of the week and could return soon, per Nick Friedell of The Athletic.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=S.%20Curry"
   },
@@ -23322,7 +23255,7 @@
    "injury": "Illness",
    "upd": "2026-11-05",
    "until": "",
-   "note": "Porzingis announced on his social media that he's stepping away from basketball.",
+   "note": "Porzingis announced on Friday (Nov. 6) on his social media that he's stepping away from basketball.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=K.%20Porzingis"
   },
@@ -23358,7 +23291,7 @@
    "injury": "Hamstring",
    "upd": "2026-11-29",
    "until": "",
-   "note": "McConnell is Questionable for Tuesday's (Dec. 1) game against Cleveland..",
+   "note": "McConnell is Questionable for Tuesday's (Dec. 1) game against Cleveland.",
    "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=T.%20McConnell"
   },
@@ -23370,7 +23303,7 @@
    "injury": "Hamstring",
    "upd": "2026-11-29",
    "until": "",
-   "note": "Haliburton is Probable for Tuesday's (Dec. 1) game against Cleveland..",
+   "note": "Haliburton is Probable for Tuesday's (Dec. 1) game against Cleveland.",
    "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=T.%20Haliburton"
   },
@@ -23382,7 +23315,7 @@
    "injury": "Meniscus",
    "upd": "2026-10-27",
    "until": "",
-   "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com.",
+   "note": "Head coach Rick Carlise said on Wednesday (Oct. 28) that Sheppard will miss months after undergoing surgery to repair a torn meniscus in his left knee, per Tony East of Forbes.com.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=B.%20Sheppard"
   },
@@ -23418,7 +23351,7 @@
    "injury": "Knee",
    "upd": "2026-10-13",
    "until": "",
-   "note": "Beal is not anticipated to be ready by opening night of the regular season, as per NBA writer Justin Russo.",
+   "note": "The Clippers said on Wednesday (Oct. 14) that Beal is not anticipated to be ready by opening night of the regular season, as per NBA writer Justin Russo.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=B.%20Beal"
   },
@@ -23442,7 +23375,7 @@
    "injury": "Knee",
    "upd": "2026-11-29",
    "until": "",
-   "note": "Saunders is Questionable for Tuesday's (Dec. 1) game against the 76ers.",
+   "note": "Saunders is OUT for Tuesday's (Dec. 1) game against the 76ers.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=R.%20Saunders"
   },
@@ -23450,12 +23383,12 @@
    "team": "MEM",
    "player": "Isaiah Stewart",
    "src": "Covers",
-   "kind": "O",
+   "kind": "G",
    "injury": "Illness",
    "upd": "2026-11-29",
    "until": "",
    "note": "Stewart is Questionable for Tuesday's (Dec. 1) game against the 76ers.",
-   "through": "",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=I.%20Stewart"
   },
   {
@@ -23472,15 +23405,15 @@
   },
   {
    "team": "MEM",
-   "player": "Jerami Grant",
+   "player": "Scotty Pippen Jr.",
    "src": "Covers",
    "kind": "O",
-   "injury": "Calf",
-   "upd": "2026-11-22",
-   "until": "2026-12-06",
-   "note": "The Grizzlies said on Monday's (Nov. 23) that Grant will be re-evaluated in two weeks.",
+   "injury": "Back",
+   "upd": "2026-11-23",
+   "until": "",
+   "note": "The Grizzlies said that Pippen Jr. is OUT for Wednesday's (Nov. 25) game against the Clippers.",
    "through": "",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=J.%20Grant"
+   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=S.%20Pippen%20Jr."
   },
   {
    "team": "MEM",
@@ -23488,11 +23421,23 @@
    "src": "Covers",
    "kind": "O",
    "injury": "Ankle",
-   "upd": "2026-11-21",
-   "until": "2026-12-19",
-   "note": "The Grizzlies reported Boozer to miss at least 4 weeks due to an ankle injury.",
+   "upd": "2026-11-22",
+   "until": "2026-12-20",
+   "note": "The Grizzlies reported on Monday (Nov. 23) that Boozer will be re-evaluated in four weeks, per Brett Siegel of ClutchPoints.com.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=C.%20Boozer"
+  },
+  {
+   "team": "MEM",
+   "player": "Jerami Grant",
+   "src": "Covers",
+   "kind": "O",
+   "injury": "Calf",
+   "upd": "2026-11-21",
+   "until": "2026-12-05",
+   "note": "The Grizzlies said on Sunday (Nov. 22) that Grant will be re-evaluated in two weeks.",
+   "through": "",
+   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=J.%20Grant"
   },
   {
    "team": "MEM",
@@ -23505,18 +23450,6 @@
    "note": "Jackson underwent a procedure on Tuesday (Nov. 17) to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=G.%20Jackson"
-  },
-  {
-   "team": "MEM",
-   "player": "Scotty Pippen Jr.",
-   "src": "Covers",
-   "kind": "O",
-   "injury": "Back",
-   "upd": "2026-11-15",
-   "until": "",
-   "note": "The Grizzlies say that Pippen Jr. is week-to-week. He hasn't played since Oct. 29.",
-   "through": "",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=S.%20Pippen%20Jr."
   },
   {
    "team": "MIA",
@@ -23546,13 +23479,25 @@
    "team": "MIL",
    "player": "Jaime Jaquez Jr.",
    "src": "Covers",
-   "kind": "O",
+   "kind": "G",
    "injury": "Ankle",
-   "upd": "2026-11-29",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "The Bucks have listed Jaquez Jr. as OUT for Monday's (Nov. 30) game against the Spurs.",
-   "through": "",
+   "note": "Jaquez Jr. did not play in Monday's (Nov. 30) game against the Spurs.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=J.%20Jaquez%20Jr."
+  },
+  {
+   "team": "MIL",
+   "player": "Kasparas Jakucionis",
+   "src": "Covers",
+   "kind": "G",
+   "injury": "Ankle",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "Jakucionis did not play in Monday's (Nov. 30) game against the Spurs.",
+   "through": "2026-12-03",
+   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=K.%20Jakucionis"
   },
   {
    "team": "MIL",
@@ -23562,21 +23507,9 @@
    "injury": "Knee",
    "upd": "2026-11-29",
    "until": "2027-01-10",
-   "note": "Turner is expected to be sidelined for a minimum of six weeks after suffering a sprained MCL in his right knee.",
+   "note": "The Bucks said on Monday (Nov. 30) that Turner is expected to be sidelined for a minimum of six weeks after suffering a sprained MCL in his right knee.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=M.%20Turner"
-  },
-  {
-   "team": "MIL",
-   "player": "Kasparas Jakucionis",
-   "src": "Covers",
-   "kind": "O",
-   "injury": "Ankle",
-   "upd": "2026-11-29",
-   "until": "",
-   "note": "The Bucks have listed Jakucionis as Questionable for Monday's (Nov. 30) game against the Spurs.",
-   "through": "",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=K.%20Jakucionis"
   },
   {
    "team": "MIN",
@@ -23586,7 +23519,7 @@
    "injury": "Ankle",
    "upd": "2026-11-30",
    "until": "",
-   "note": "Ball is OUT for Tuesday's (dec. 1) game against Portland.",
+   "note": "Ball is OUT for Tuesday's (Dec. 1) game against Portland.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=L.%20Ball"
   },
@@ -23596,11 +23529,23 @@
    "src": "Covers",
    "kind": "O",
    "injury": "Hamstring",
-   "upd": "2026-11-15",
-   "until": "2026-11-29",
-   "note": "The Wolves announced that Clark is dealing with a right hamstring strain and he will be re-evaluated in two weeks.",
+   "upd": "2026-11-28",
+   "until": "",
+   "note": "The Wolves announced on Sunday (Nov. 29) that Clark has begun individual on-court workouts and will be re-evaluated in 10 days.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=J.%20Clark"
+  },
+  {
+   "team": "MIN",
+   "player": "Donte DiVincenzo",
+   "src": "Covers",
+   "kind": "O",
+   "injury": "Achilles",
+   "upd": "2026-11-23",
+   "until": "",
+   "note": "The Timberwolves said on Tuesday (Nov. 24) that DiVincenzo has been cleared for team basketball activities, per Jon Krawczynski of The Athletic.",
+   "through": "",
+   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=D.%20DiVincenzo"
   },
   {
    "team": "MIN",
@@ -23610,56 +23555,44 @@
    "injury": "Knee",
    "upd": "2026-10-28",
    "until": "",
-   "note": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
+   "note": "The Timberwolves said on Sunday (Nov. 29) that Edwards underwent a successful arthroscopic procedure on his right knee.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=A.%20Edwards"
-  },
-  {
-   "team": "MIN",
-   "player": "Donte DiVincenzo",
-   "src": "Covers",
-   "kind": "O",
-   "injury": "Achilles",
-   "upd": "2026-10-04",
-   "until": "",
-   "note": "DiVincenzo said on Monday (Oct. 5) that he remains confident that he'll return during the 2026-27 season, per Jon Krawczynski of The Athletic.",
-   "through": "",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=D.%20DiVincenzo"
   },
   {
    "team": "NOP",
    "player": "Herbert Jones",
    "src": "Covers",
-   "kind": "O",
+   "kind": "G",
    "injury": "Knee",
-   "upd": "2026-11-29",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "Jones is OUT for Monday's (Nov. 30) game against the Kings.",
-   "through": "",
+   "note": "Jones did not play in Monday's (Nov. 30) game against the Kings.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=H.%20Jones"
   },
   {
    "team": "NOP",
    "player": "Trey Murphy III",
    "src": "Covers",
-   "kind": "O",
+   "kind": "G",
    "injury": "Knee",
-   "upd": "2026-11-29",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "Murphy III is OUT for Monday's (Nov. 30) game against the Kings.",
-   "through": "",
+   "note": "Murphy III did not play in Monday's (Nov. 30) game against the Kings.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=T.%20Murphy%20III"
   },
   {
    "team": "NOP",
    "player": "Yves Missi",
    "src": "Covers",
-   "kind": "O",
+   "kind": "G",
    "injury": "Knee",
-   "upd": "2026-11-29",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "Missi is OUT for Monday's (Nov. 30) game against the Kings.",
-   "through": "",
+   "note": "Missi did not play in Monday's (Nov. 30) game against the Kings.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=Y.%20Missi"
   },
   {
@@ -23668,9 +23601,9 @@
    "src": "Covers",
    "kind": "O",
    "injury": "Ankle",
-   "upd": "2026-11-23",
+   "upd": "2026-11-12",
    "until": "",
-   "note": "Murray did not play in Monday's (Nov. 23) game against the Suns.",
+   "note": "Murray did not play in Friday's (Nov. 13) game against the Grizzlies.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=D.%20Murray"
   },
@@ -23682,7 +23615,7 @@
    "injury": "Plantar",
    "upd": "2026-11-29",
    "until": "",
-   "note": "Hart is Questionable for Tuesday's (Dec. 1) game against the Bulls.",
+   "note": "Clarkson is Questionable for Tuesday's (Dec. 1) game against the Bulls.",
    "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=J.%20Clarkson"
   },
@@ -23703,7 +23636,7 @@
    "player": "Andre Drummond",
    "src": "Covers",
    "kind": "O",
-   "injury": "Head",
+   "injury": "Concussion",
    "upd": "2026-11-29",
    "until": "",
    "note": "Drummond is OUT for Tuesday's (Dec. 1) game against the Bulls.",
@@ -23714,12 +23647,12 @@
    "team": "OKC",
    "player": "Aday Mara",
    "src": "Covers",
-   "kind": "O",
+   "kind": "G",
    "injury": "Shin",
-   "upd": "2026-11-28",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "Mara is OUT for Monday's (Nov. 30) game against Brooklyn.",
-   "through": "",
+   "note": "Mara did not play in Monday's (Nov. 30) game against the Nets.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=A.%20Mara"
   },
   {
@@ -23728,9 +23661,9 @@
    "src": "Covers",
    "kind": "O",
    "injury": "Back",
-   "upd": "2026-11-28",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "Williams is OUT for Monday's (Nov. 30) game against Brooklyn.",
+   "note": "Williams did not play in Monday's (Nov. 30) game against the Nets.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=J.%20Williams"
   },
@@ -23740,9 +23673,9 @@
    "src": "Covers",
    "kind": "O",
    "injury": "Hip",
-   "upd": "2026-11-28",
+   "upd": "2026-11-26",
    "until": "",
-   "note": "Topic is OUT for Monday's (Nov. 30) game against Brooklyn.",
+   "note": "Topic is OUT for Saturday's (Nov. 28) game against the Bucks, per Brandon Rahbar of DailyThunder.com.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=N.%20Topic"
   },
@@ -23874,7 +23807,7 @@
    "injury": "Hamstring",
    "upd": "2026-11-29",
    "until": "",
-   "note": "Wade is OUT for Tuesday's (Dec. 1) game against Memphis.",
+   "note": "Wade is OUT for Tuesday's (Dec. 1) game against the Grizzlies.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=D.%20Wade"
   },
@@ -23886,7 +23819,7 @@
    "injury": "Hamstring",
    "upd": "2026-11-29",
    "until": "",
-   "note": "Brown is OUT for Tuesday's (Dec. 1) game against Memphis.",
+   "note": "Brown is OUT for Tuesday's (Dec. 1) game against the Grizzlies.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=J.%20Brown"
   },
@@ -24002,13 +23935,25 @@
    "team": "SAC",
    "player": "Zach LaVine",
    "src": "Covers",
+   "kind": "G",
+   "injury": "Knee",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "LaVine did not play in Monday's (Nov. 30) game against the Pelicans.",
+   "through": "2026-12-03",
+   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=Z.%20LaVine"
+  },
+  {
+   "team": "SAC",
+   "player": "Maxime Raynaud",
+   "src": "Covers",
    "kind": "O",
    "injury": "Knee",
    "upd": "2026-11-29",
    "until": "",
-   "note": "LaVine is OUT for Monday's (Nov. 30) game against the Pelicans.",
+   "note": "The Kings said that Raynaud was recalled from his G-League conditioning, per James Ham of ESPN 1320 Sacramento.",
    "through": "",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=Z.%20LaVine"
+   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=M.%20Raynaud"
   },
   {
    "team": "SAC",
@@ -24023,39 +23968,27 @@
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=B.%20Simmons"
   },
   {
-   "team": "SAC",
-   "player": "Maxime Raynaud",
-   "src": "Covers",
-   "kind": "O",
-   "injury": "Knee",
-   "upd": "2026-10-14",
-   "until": "2026-10-28",
-   "note": "Raynaud is progressing in his rehabilitation and will be re-evaluated in approximately two weeks, per Brenden Nunes of KHTK Sactown Sports 1140.",
-   "through": "",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=M.%20Raynaud"
-  },
-  {
    "team": "SAS",
    "player": "Victor Wembanyama",
    "src": "Covers",
-   "kind": "O",
-   "injury": "Injury Management",
-   "upd": "2026-11-29",
+   "kind": "G",
+   "injury": "Back",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "The Spurs have listed Wembanyama as OUT for Monday's (Nov. 30) game against the Bucks.",
-   "through": "",
+   "note": "Wembanyama did not play in Monday's (Nov. 30) game against the Bucks.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=V.%20Wembanyama"
   },
   {
    "team": "SAS",
    "player": "Dylan Harper",
    "src": "Covers",
-   "kind": "O",
-   "injury": "Injury Management",
-   "upd": "2026-11-29",
+   "kind": "G",
+   "injury": "Hip",
+   "upd": "2026-11-30",
    "until": "",
-   "note": "The Spurs have listed Harper as OUT for Monday's (Nov. 30) game against the Bucks.",
-   "through": "",
+   "note": "Harper did not play in Monday's (Nov. 30) game against the Bucks.",
+   "through": "2026-12-03",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=D.%20Harper"
   },
   {
@@ -24064,9 +23997,9 @@
    "src": "Covers",
    "kind": "O",
    "injury": "Calf",
-   "upd": "2026-11-19",
+   "upd": "2026-11-28",
    "until": "",
-   "note": "Harris is likely to be sidelined until early December, per Jeff Garcia of KENS 5 San Antonio.",
+   "note": "The Spurs said on Sunday (Nov. 29) that Harris has been ramping up with live reps, and the coach expects him to return to game action soon, per NBA reporter Matthew Tynan.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=T.%20Harris"
   },
@@ -24102,7 +24035,7 @@
    "injury": "Knee",
    "upd": "2026-11-23",
    "until": "2026-11-30",
-   "note": "The Clippers reported on Tuesday (Nov. 24) that Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",
+   "note": "The Raptors reported on Tuesday (Nov. 24) that Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=K.%20Leonard"
   },
@@ -24114,7 +24047,7 @@
    "injury": "Hamstring",
    "upd": "2026-11-18",
    "until": "2026-12-02",
-   "note": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, per Brett Siegel of ClutchPoints.com.",
+   "note": "The Raptors said on Thursday (Nov. 19) that Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, per Brett Siegel of ClutchPoints.com.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=R.%20Barrett"
   },
@@ -24138,7 +24071,7 @@
    "injury": "Wrist",
    "upd": "2026-11-10",
    "until": "2026-12-10",
-   "note": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, per Shams Charania of ESPN.",
+   "note": "The Jazz said on Wednesday (Nov. 11) that Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, per Shams Charania of ESPN.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=L.%20Markkanen"
   },
@@ -24150,7 +24083,7 @@
    "injury": "Knee",
    "upd": "2026-10-26",
    "until": "2026-12-07",
-   "note": "The Jazz reported Jackson Jr. to miss at least 6-8 weeks with torn MCL.",
+   "note": "The Jazz reported on Tuesday (Oct. 27) that Jackson Jr. will miss at least 6-8 weeks with a torn MCL.",
    "through": "",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=J.%20Jackson%20Jr."
   },
@@ -25265,7 +25198,7 @@
    "kind": "O",
    "injury": "Right Knee Soreness",
    "upd": "2026-11-30",
-   "until": "2026-12-02",
+   "until": "2026-12-06",
    "note": "LaVine (knee) has been ruled out for Monday's game against the Pelicans.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Zach%20LaVine"
@@ -25332,25 +25265,13 @@
   },
   {
    "team": "TOR",
-   "player": "Allen Graves",
-   "src": "ESPN",
-   "kind": "G",
-   "injury": "Left Hip",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "Graves (hip) is listed as probable for Tuesday's game against the Rockets.",
-   "through": "2026-12-03",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Allen%20Graves"
-  },
-  {
-   "team": "TOR",
    "player": "Kawhi Leonard",
    "src": "ESPN",
    "kind": "O",
    "injury": "Left Knee Inflammation",
-   "upd": "2026-11-24",
+   "upd": "2026-12-02",
    "until": "2026-12-07",
-   "note": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.",
+   "note": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Kawhi%20Leonard"
   },
@@ -25360,9 +25281,9 @@
    "src": "ESPN",
    "kind": "O",
    "injury": "Right Hamstring Strain",
-   "upd": "2026-11-19",
+   "upd": "2026-12-02",
    "until": "2026-12-13",
-   "note": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.",
+   "note": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=RJ%20Barrett"
   },
@@ -28715,61 +28636,10 @@
    "override": true,
    "at": "2026-11-29T00:40:00+00:00",
    "from_news": true
-  },
-  {
-   "team": "TOR",
-   "player": "Immanuel Quickley",
-   "src": "Josh Lewenberg",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-11-29",
-   "until": "",
-   "note": "Quickley (foot) is questionable to play Sunday's game against Denver, Josh Lewenberg of TSN.ca reports.",
-   "through": "2026-11-29",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/player/immanuel-quickley-5201",
-   "from": "2026-11-29",
-   "override": true,
-   "at": "2026-11-29T00:36:00+00:00",
-   "from_news": true
-  },
-  {
-   "team": "TOR",
-   "player": "Collin Murray-Boyles",
-   "src": "Josh Lewenberg",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-11-29",
-   "until": "",
-   "note": "Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports.",
-   "through": "2026-11-29",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/player/collin-murray-boyles-6585",
-   "from": "2026-11-29",
-   "override": true,
-   "at": "2026-11-29T00:33:00+00:00",
-   "from_news": true
-  },
-  {
-   "team": "TOR",
-   "player": "Ja'Kobe Walter",
-   "src": "Josh Lewenberg",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-11-29",
-   "until": "",
-   "note": "Walter (quadriceps) is questionable to play Sunday's game against the Nuggets, Josh Lewenberg of TSN.ca reports.",
-   "through": "2026-11-29",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/player/jakobe-walter-6261",
-   "from": "2026-11-29",
-   "override": true,
-   "at": "2026-11-29T00:32:00+00:00",
-   "from_news": true
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-02T00:30:04+00:00",
+ "generated_at": "2026-12-02T00:39:25+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -28779,26 +28649,29 @@
   },
   "espn_depth": {
    "ok": true,
-   "at": "2026-12-01T23:30:37+00:00",
+   "at": "2026-12-02T00:33:18+00:00",
    "teams": 30,
    "reused": true
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-02T00:30:00+00:00",
+   "at": "2026-12-02T00:39:23+00:00",
    "teams": 16,
    "injuries": 56
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-02T00:30:01+00:00",
+   "at": "2026-12-02T00:39:24+00:00",
    "teams": 16,
-   "verified": 7,
-   "used": []
+   "verified": 9,
+   "used": [
+    "NYK",
+    "CHI"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-02T00:30:01+00:00",
+   "at": "2026-12-02T00:39:24+00:00",
    "current_players": 484,
    "last_players": 582
   },
@@ -28808,18 +28681,18 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-02T00:30:01+00:00",
+   "at": "2026-12-02T00:39:24+00:00",
    "count": 102
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-02T00:30:01+00:00",
-   "count": 110
+   "at": "2026-12-02T00:39:24+00:00",
+   "count": 107
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-02T00:30:01+00:00",
-   "count": 104
+   "at": "2026-12-02T00:39:25+00:00",
+   "count": 103
   },
   "x": {
    "ok": null,
@@ -28827,40 +28700,40 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-02T00:30:02+00:00",
+   "at": "2026-12-02T00:39:25+00:00",
    "players": 158,
    "read_at": "2026-12-02T00:30:01+00:00",
    "saved_for_history": 105
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-02T00:30:03+00:00",
+   "at": "2026-12-02T00:39:25+00:00",
    "players": 84,
    "read_at": "2026-12-02T00:30:02+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-02T00:30:03+00:00",
+   "at": "2026-12-02T00:39:25+00:00",
    "players": 10,
    "read_at": "2026-12-02T00:30:03+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-02T00:30:03+00:00",
+   "at": "2026-12-02T00:39:25+00:00",
    "games": 6,
-   "read_at": "2026-12-02T00:30:03+00:00"
+   "read_at": "2026-12-02T00:39:25+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-02T00:30:04+00:00",
+   "at": "2026-12-02T00:39:25+00:00",
    "injuries": 106,
    "notes": 154,
    "read_at": "2026-12-02T00:30:03+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-02T00:30:04+00:00",
-   "count": 87
+   "at": "2026-12-02T00:39:25+00:00",
+   "count": 84
   }
  }
 }
