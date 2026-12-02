@@ -8802,7 +8802,7 @@
    "time": "19:00",
    "vs": "DET",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8860,7 +8860,7 @@
    "time": "19:00",
    "vs": "PHI",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8882,14 +8882,15 @@
      "pos": "C",
      "name": "Nikola Jokic"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "PHI": {
    "date": "2026-12-02",
    "time": "19:00",
    "vs": "DEN",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8911,14 +8912,15 @@
      "pos": "C",
      "name": "Adem Bona"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "CHA": {
    "date": "2026-12-02",
    "time": "19:30",
    "vs": "BOS",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8940,7 +8942,8 @@
      "pos": "C",
      "name": "Moussa Diabate"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "BOS": {
    "date": "2026-12-02",
@@ -18206,7 +18209,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-02T23:30:42+00:00",
+  "read_at": "2026-12-02T23:36:51+00:00",
   "date": "2026-12-02",
   "games": {
    "MEM@DET": {
@@ -24949,7 +24952,7 @@
    "injury": "Left Ankle Sprain",
    "upd": "2026-12-02",
    "until": "2026-12-04",
-   "note": "Martin (ankle) is doubtful for Wednesday's game against the Magic.",
+   "note": "Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Caleb%20Martin"
   },
@@ -29097,34 +29100,40 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-02T23:30:43+00:00",
+ "generated_at": "2026-12-02T23:36:51+00:00",
  "sources": {
   "schedule": {
    "ok": true,
    "at": "2026-12-02T23:30:28+00:00",
-   "count": 1226
+   "count": 1226,
+   "reused": true
   },
   "espn_depth": {
    "ok": true,
    "at": "2026-12-02T23:30:39+00:00",
-   "teams": 30
+   "teams": 30,
+   "reused": true
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-02T23:30:39+00:00",
+   "at": "2026-12-02T23:36:50+00:00",
    "teams": 22,
    "injuries": 85
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-02T23:30:40+00:00",
+   "at": "2026-12-02T23:36:50+00:00",
    "teams": 20,
-   "verified": 0,
-   "used": []
+   "verified": 4,
+   "used": [
+    "DEN",
+    "PHI",
+    "CHA"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-02T23:30:40+00:00",
+   "at": "2026-12-02T23:36:50+00:00",
    "current_players": 485,
    "last_players": 582
   },
@@ -29134,17 +29143,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-02T23:30:40+00:00",
+   "at": "2026-12-02T23:36:50+00:00",
    "count": 110
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-02T23:30:40+00:00",
+   "at": "2026-12-02T23:36:51+00:00",
    "count": 96
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-02T23:30:40+00:00",
+   "at": "2026-12-02T23:36:51+00:00",
    "count": 107
   },
   "x": {
@@ -29153,39 +29162,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-02T23:30:41+00:00",
+   "at": "2026-12-02T23:36:51+00:00",
    "players": 213,
    "read_at": "2026-12-02T23:30:40+00:00",
    "saved_for_history": 231
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-02T23:30:42+00:00",
+   "at": "2026-12-02T23:36:51+00:00",
    "players": 115,
    "read_at": "2026-12-02T23:30:41+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-02T23:30:42+00:00",
+   "at": "2026-12-02T23:36:51+00:00",
    "players": 10,
    "read_at": "2026-12-02T23:30:42+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-02T23:30:42+00:00",
+   "at": "2026-12-02T23:36:51+00:00",
    "games": 11,
-   "read_at": "2026-12-02T23:30:42+00:00"
+   "read_at": "2026-12-02T23:36:51+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-02T23:30:43+00:00",
+   "at": "2026-12-02T23:36:51+00:00",
    "injuries": 91,
    "notes": 153,
    "read_at": "2026-12-02T23:30:42+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-02T23:30:43+00:00",
+   "at": "2026-12-02T23:36:51+00:00",
    "count": 66
   }
  }
