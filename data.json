@@ -8918,7 +8918,7 @@
    "time": "19:30",
    "vs": "MIA",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8926,11 +8926,11 @@
     },
     {
      "pos": "SG",
-     "name": "Nickeil Alexander-Walker"
+     "name": "Dyson Daniels"
     },
     {
      "pos": "SF",
-     "name": "Dyson Daniels"
+     "name": "Aaron Wiggins"
     },
     {
      "pos": "PF",
@@ -8940,14 +8940,15 @@
      "pos": "C",
      "name": "Onyeka Okongwu"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "MIA": {
    "date": "2026-12-01",
    "time": "19:30",
    "vs": "ATL",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -17171,7 +17172,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-02T00:00:03+00:00",
+  "read_at": "2026-12-02T00:09:14+00:00",
   "date": "2026-12-01",
   "games": {
    "IND@CLE": {
@@ -21687,18 +21688,6 @@
  "injuries": [
   {
    "team": "ATL",
-   "player": "Nickeil Alexander-Walker",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Illness",
-   "upd": "2026-12-01",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Nickeil%20Alexander-Walker"
-  },
-  {
-   "team": "ATL",
    "player": "Jock Landale",
    "src": "CBS",
    "kind": "O",
@@ -21711,18 +21700,6 @@
   },
   {
    "team": "ATL",
-   "player": "CJ McCollum",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Calf",
-   "upd": "2026-11-17",
-   "until": "2026-12-19",
-   "note": "Expected to be out until at least Dec 19",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=CJ%20McCollum"
-  },
-  {
-   "team": "ATL",
    "player": "Asa Newell",
    "src": "CBS",
    "kind": "O",
@@ -21732,6 +21709,18 @@
    "note": "Expected to be out until at least Mar 17",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Asa%20Newell"
+  },
+  {
+   "team": "ATL",
+   "player": "CJ McCollum",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Calf",
+   "upd": "2026-11-17",
+   "until": "2026-12-19",
+   "note": "Expected to be out until at least Dec 19",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=CJ%20McCollum"
   },
   {
    "team": "ATL",
@@ -21809,12 +21798,12 @@
    "team": "CHI",
    "player": "Leonard Miller",
    "src": "CBS",
-   "kind": "G",
+   "kind": "O",
    "injury": "Hamstring",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
+   "upd": "2026-12-01",
+   "until": "2026-12-03",
+   "note": "Expected to be out until at least Dec 3",
+   "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Leonard%20Miller"
   },
   {
@@ -21843,6 +21832,18 @@
   },
   {
    "team": "CLE",
+   "player": "James Harden",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Illness",
+   "upd": "2026-12-01",
+   "until": "2026-12-03",
+   "note": "Expected to be out until at least Dec 3",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=James%20Harden"
+  },
+  {
+   "team": "CLE",
    "player": "Norchad Omier",
    "src": "CBS",
    "kind": "O",
@@ -21852,18 +21853,6 @@
    "note": "Expected to be out until at least Jan 13",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Norchad%20Omier"
-  },
-  {
-   "team": "CLE",
-   "player": "James Harden",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Illness",
-   "upd": "2026-12-01",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=James%20Harden"
   },
   {
    "team": "CLE",
@@ -21891,27 +21880,51 @@
   },
   {
    "team": "DAL",
+   "player": "Tobi Lawal",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Groin",
+   "upd": "2026-12-01",
+   "until": "2026-12-14",
+   "note": "Expected to be out until at least Dec 14",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Tobi%20Lawal"
+  },
+  {
+   "team": "DAL",
+   "player": "Marcus Sasser",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Leg",
+   "upd": "2026-12-01",
+   "until": "2026-12-04",
+   "note": "Expected to be out until at least Dec 4",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Marcus%20Sasser"
+  },
+  {
+   "team": "DAL",
    "player": "Dereck Lively II",
    "src": "CBS",
-   "kind": "G",
+   "kind": "O",
    "injury": "Foot",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
+   "upd": "2026-12-01",
+   "until": "2026-12-14",
+   "note": "Expected to be out until at least Dec 14",
+   "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Dereck%20Lively%20II"
   },
   {
    "team": "DAL",
-   "player": "Tobi Lawal",
+   "player": "Tarik Biberovic",
    "src": "CBS",
-   "kind": "G",
-   "injury": "Groin",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Tobi%20Lawal"
+   "kind": "O",
+   "injury": "Heel",
+   "upd": "2026-12-01",
+   "until": "2026-12-19",
+   "note": "Expected to be out until at least Dec 19",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Tarik%20Biberovic"
   },
   {
    "team": "DAL",
@@ -21924,18 +21937,6 @@
    "note": "",
    "through": "2026-12-03",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Caleb%20Martin"
-  },
-  {
-   "team": "DAL",
-   "player": "Tarik Biberovic",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Heel",
-   "upd": "2026-11-26",
-   "until": "2026-12-04",
-   "note": "Expected to be out until at least Dec 4",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Tarik%20Biberovic"
   },
   {
    "team": "DAL",
@@ -22023,18 +22024,6 @@
   },
   {
    "team": "DET",
-   "player": "Ebuka Okorie",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Oblique",
-   "upd": "2026-11-24",
-   "until": "2026-12-13",
-   "note": "Expected to be out until at least Dec 13",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Ebuka%20Okorie"
-  },
-  {
-   "team": "DET",
    "player": "Taurean Prince",
    "src": "CBS",
    "kind": "O",
@@ -22046,16 +22035,16 @@
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Taurean%20Prince"
   },
   {
-   "team": "GSW",
-   "player": "Gui Santos",
+   "team": "DET",
+   "player": "Ebuka Okorie",
    "src": "CBS",
-   "kind": "G",
-   "injury": "Knee",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Gui%20Santos"
+   "kind": "O",
+   "injury": "Oblique",
+   "upd": "2026-11-24",
+   "until": "2026-12-13",
+   "note": "Expected to be out until at least Dec 13",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Ebuka%20Okorie"
   },
   {
    "team": "GSW",
@@ -22068,6 +22057,18 @@
    "note": "",
    "through": "2026-12-03",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Brandin%20Podziemski"
+  },
+  {
+   "team": "GSW",
+   "player": "Gui Santos",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Knee",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "",
+   "through": "2026-12-03",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Gui%20Santos"
   },
   {
    "team": "GSW",
@@ -22155,30 +22156,6 @@
   },
   {
    "team": "IND",
-   "player": "Tyrese Haliburton",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Hamstring",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Tyrese%20Haliburton"
-  },
-  {
-   "team": "IND",
-   "player": "T.J. McConnell",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Hamstring",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=T.J.%20McConnell"
-  },
-  {
-   "team": "IND",
    "player": "Johnny Furphy",
    "src": "CBS",
    "kind": "O",
@@ -22239,30 +22216,6 @@
   },
   {
    "team": "MEM",
-   "player": "Richie Saunders",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Knee",
-   "upd": "2026-11-30",
-   "until": "2027-01-18",
-   "note": "Expected to be out until at least Jan 18",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Richie%20Saunders"
-  },
-  {
-   "team": "MEM",
-   "player": "Isaiah Stewart",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Hip",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Isaiah%20Stewart"
-  },
-  {
-   "team": "MEM",
    "player": "Zach Edey",
    "src": "CBS",
    "kind": "O",
@@ -22272,6 +22225,18 @@
    "note": "Expected to be out until at least Dec 2",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Zach%20Edey"
+  },
+  {
+   "team": "MEM",
+   "player": "Richie Saunders",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Knee",
+   "upd": "2026-11-30",
+   "until": "2027-01-18",
+   "note": "Expected to be out until at least Jan 18",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Richie%20Saunders"
   },
   {
    "team": "MEM",
@@ -22322,30 +22287,6 @@
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Gregory%20Jackson"
   },
   {
-   "team": "MIA",
-   "player": "Pelle Larsson",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Hip",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Pelle%20Larsson"
-  },
-  {
-   "team": "MIA",
-   "player": "Giannis Antetokounmpo",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Lower Leg",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Giannis%20Antetokounmpo"
-  },
-  {
    "team": "MIL",
    "player": "Jaime Jaquez Jr.",
    "src": "CBS",
@@ -22368,18 +22309,6 @@
    "note": "Expected to be out until at least Jan 12",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Myles%20Turner"
-  },
-  {
-   "team": "MIL",
-   "player": "Kasparas Jakucionis",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Ankle",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Kasparas%20Jakucionis"
   },
   {
    "team": "MIN",
@@ -22443,18 +22372,6 @@
   },
   {
    "team": "NOP",
-   "player": "Yves Missi",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Knee",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Yves%20Missi"
-  },
-  {
-   "team": "NOP",
    "player": "Trey Murphy III",
    "src": "CBS",
    "kind": "G",
@@ -22476,6 +22393,18 @@
    "note": "",
    "through": "2026-12-03",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Herbert%20Jones"
+  },
+  {
+   "team": "NOP",
+   "player": "Yves Missi",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Knee",
+   "upd": "2026-11-30",
+   "until": "",
+   "note": "",
+   "through": "2026-12-03",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Yves%20Missi"
   },
   {
    "team": "NOP",
@@ -22503,18 +22432,6 @@
   },
   {
    "team": "NYK",
-   "player": "Josh Hart",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Calf",
-   "upd": "2026-12-01",
-   "until": "2026-12-02",
-   "note": "Expected to be out until at least Dec 2",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Josh%20Hart"
-  },
-  {
-   "team": "NYK",
    "player": "Jordan Clarkson",
    "src": "CBS",
    "kind": "O",
@@ -22524,6 +22441,18 @@
    "note": "Expected to be out until at least Dec 2",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jordan%20Clarkson"
+  },
+  {
+   "team": "NYK",
+   "player": "Josh Hart",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Calf",
+   "upd": "2026-12-01",
+   "until": "2026-12-02",
+   "note": "Expected to be out until at least Dec 2",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Josh%20Hart"
   },
   {
    "team": "NYK",
@@ -22541,25 +22470,13 @@
    "team": "OKC",
    "player": "Jaylin Williams",
    "src": "CBS",
-   "kind": "G",
+   "kind": "O",
    "injury": "Back",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
+   "upd": "2026-12-01",
+   "until": "2026-12-09",
+   "note": "Expected to be out until at least Dec 9",
+   "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jaylin%20Williams"
-  },
-  {
-   "team": "OKC",
-   "player": "Aday Mara",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Lower Leg",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Aday%20Mara"
   },
   {
    "team": "OKC",
@@ -22599,18 +22516,6 @@
   },
   {
    "team": "OKC",
-   "player": "Jalen Williams",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Leg",
-   "upd": "2026-10-26",
-   "until": "2027-03-02",
-   "note": "Expected to be out until at least Mar 2",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jalen%20Williams"
-  },
-  {
-   "team": "OKC",
    "player": "Cason Wallace",
    "src": "CBS",
    "kind": "O",
@@ -22622,16 +22527,16 @@
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Cason%20Wallace"
   },
   {
-   "team": "ORL",
-   "player": "Jonathan Isaac",
+   "team": "OKC",
+   "player": "Jalen Williams",
    "src": "CBS",
    "kind": "O",
-   "injury": "Knee",
-   "upd": "2026-11-29",
-   "until": "2026-12-06",
-   "note": "Expected to be out until at least Dec 6",
+   "injury": "Leg",
+   "upd": "2026-10-26",
+   "until": "2027-03-02",
+   "note": "Expected to be out until at least Mar 2",
    "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jonathan%20Isaac"
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jalen%20Williams"
   },
   {
    "team": "ORL",
@@ -22670,16 +22575,16 @@
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Izaiyah%20Nelson"
   },
   {
-   "team": "PHI",
-   "player": "Dean Wade",
+   "team": "ORL",
+   "player": "Jonathan Isaac",
    "src": "CBS",
    "kind": "O",
-   "injury": "Hamstring",
-   "upd": "2026-11-30",
-   "until": "2026-12-02",
-   "note": "Expected to be out until at least Dec 2",
+   "injury": "Knee",
+   "upd": "2026-11-29",
+   "until": "2026-12-06",
+   "note": "Expected to be out until at least Dec 6",
    "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Dean%20Wade"
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jonathan%20Isaac"
   },
   {
    "team": "PHI",
@@ -22695,15 +22600,15 @@
   },
   {
    "team": "PHI",
-   "player": "Dom Barlow",
+   "player": "Dean Wade",
    "src": "CBS",
-   "kind": "G",
-   "injury": "Back",
-   "upd": "2026-11-28",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Dom%20Barlow"
+   "kind": "O",
+   "injury": "Hamstring",
+   "upd": "2026-11-30",
+   "until": "2026-12-02",
+   "note": "Expected to be out until at least Dec 2",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Dean%20Wade"
   },
   {
    "team": "PHI",
@@ -22851,15 +22756,27 @@
   },
   {
    "team": "SAS",
-   "player": "Victor Wembanyama",
+   "player": "Julian Champagnie",
    "src": "CBS",
    "kind": "G",
-   "injury": "Back",
-   "upd": "2026-11-30",
+   "injury": "Hamstring",
+   "upd": "2026-12-01",
    "until": "",
    "note": "",
    "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Victor%20Wembanyama"
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Julian%20Champagnie"
+  },
+  {
+   "team": "SAS",
+   "player": "Stephon Castle",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Hip",
+   "upd": "2026-12-01",
+   "until": "2026-12-04",
+   "note": "Expected to be out until at least Dec 4",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Stephon%20Castle"
   },
   {
    "team": "SAS",
@@ -22872,18 +22789,6 @@
    "note": "Expected to be out until at least Dec 4",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Tobias%20Harris"
-  },
-  {
-   "team": "SAS",
-   "player": "Dylan Harper",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Hip",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "",
-   "through": "2026-12-03",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Dylan%20Harper"
   },
   {
    "team": "SAS",
@@ -23475,7 +23380,7 @@
   },
   {
    "team": "IND",
-   "player": "T.J. McConnell",
+   "player": "T J Mcconnell",
    "src": "Covers",
    "kind": "G",
    "injury": "Hamstring",
@@ -24615,6 +24520,18 @@
   },
   {
    "team": "DET",
+   "player": "Jalen Duren",
+   "src": "ESPN",
+   "kind": "O",
+   "injury": "Right Hamstring Strain",
+   "upd": "2026-12-01",
+   "until": "2026-12-13",
+   "note": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies.",
+   "through": "",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Jalen%20Duren"
+  },
+  {
+   "team": "DET",
    "player": "Cade Cunningham",
    "src": "ESPN",
    "kind": "O",
@@ -24648,18 +24565,6 @@
    "note": "Huerter (calf) is questionable for Wednesday's game against the Grizzlies.",
    "through": "2026-12-03",
    "url": "https://www.espn.com/nba/injuries#:~:text=Kevin%20Huerter"
-  },
-  {
-   "team": "DET",
-   "player": "Jalen Duren",
-   "src": "ESPN",
-   "kind": "O",
-   "injury": "Right Hamstring Strain",
-   "upd": "2026-11-30",
-   "until": "2026-12-13",
-   "note": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets.",
-   "through": "",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Jalen%20Duren"
   },
   {
    "team": "DET",
@@ -24939,6 +24844,18 @@
   },
   {
    "team": "MIL",
+   "player": "Kasparas Jakucionis",
+   "src": "ESPN",
+   "kind": "O",
+   "injury": "Left Ankle",
+   "upd": "2026-12-02",
+   "until": "2026-12-06",
+   "note": "Jakucionis (ankle) has been ruled out for Wednesday's game against the Knicks.",
+   "through": "",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Kasparas%20Jakucionis"
+  },
+  {
+   "team": "MIL",
    "player": "Jaime Jaquez Jr.",
    "src": "ESPN",
    "kind": "G",
@@ -25128,18 +25045,6 @@
    "note": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Jaylin%20Williams"
-  },
-  {
-   "team": "OKC",
-   "player": "Nikola Topic",
-   "src": "ESPN",
-   "kind": "O",
-   "injury": "out",
-   "upd": "2026-11-27",
-   "until": "",
-   "note": "Topic (hip) is out for Saturday's game against the Bucks, Brandon Rahbar of DailyThunder.com reports.",
-   "through": "",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Nikola%20Topic"
   },
   {
    "team": "OKC",
@@ -27513,7 +27418,7 @@
    "injury": "",
    "upd": "2026-12-01",
    "until": "",
-   "note": "RotoWire tag: Ques",
+   "note": "RotoWire tag: Prob",
    "through": "2026-12-01",
    "st": "q",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=A.%20Graves"
@@ -27526,7 +27431,7 @@
    "injury": "",
    "upd": "2026-12-01",
    "until": "",
-   "note": "RotoWire tag: Ques",
+   "note": "RotoWire tag: Prob",
    "through": "2026-12-01",
    "st": "q",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=A.%20Graves"
@@ -28935,7 +28840,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-02T00:00:04+00:00",
+ "generated_at": "2026-12-02T00:09:14+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -28951,20 +28856,22 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-02T00:00:00+00:00",
+   "at": "2026-12-02T00:09:12+00:00",
    "teams": 16,
    "injuries": 58
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-02T00:00:00+00:00",
+   "at": "2026-12-02T00:09:13+00:00",
    "teams": 16,
-   "verified": 4,
-   "used": []
+   "verified": 6,
+   "used": [
+    "ATL"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-02T00:00:00+00:00",
+   "at": "2026-12-02T00:09:13+00:00",
    "current_players": 484,
    "last_players": 582
   },
@@ -28974,17 +28881,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-02T00:00:00+00:00",
-   "count": 110
+   "at": "2026-12-02T00:09:13+00:00",
+   "count": 102
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-02T00:00:01+00:00",
+   "at": "2026-12-02T00:09:14+00:00",
    "count": 110
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-02T00:00:01+00:00",
+   "at": "2026-12-02T00:09:14+00:00",
    "count": 104
   },
   "x": {
@@ -28993,39 +28900,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-02T00:00:01+00:00",
+   "at": "2026-12-02T00:09:14+00:00",
    "players": 160,
    "read_at": "2026-12-02T00:00:01+00:00",
    "saved_for_history": 126
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-02T00:00:03+00:00",
+   "at": "2026-12-02T00:09:14+00:00",
    "players": 84,
    "read_at": "2026-12-02T00:00:01+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-02T00:00:03+00:00",
+   "at": "2026-12-02T00:09:14+00:00",
    "players": 10,
    "read_at": "2026-12-02T00:00:03+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-02T00:00:03+00:00",
+   "at": "2026-12-02T00:09:14+00:00",
    "games": 8,
-   "read_at": "2026-12-02T00:00:03+00:00"
+   "read_at": "2026-12-02T00:09:14+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-02T00:00:04+00:00",
+   "at": "2026-12-02T00:09:14+00:00",
    "injuries": 106,
    "notes": 154,
    "read_at": "2026-12-02T00:00:03+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-02T00:00:04+00:00",
+   "at": "2026-12-02T00:09:14+00:00",
    "count": 86
   }
  }
