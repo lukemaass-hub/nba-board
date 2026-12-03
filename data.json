@@ -9382,29 +9382,30 @@
    "time": "22:30",
    "vs": "LAC",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
-     "name": "Terrence Shannon"
-    },
-    {
-     "pos": "SG",
      "name": "Ayo Dosunmu"
     },
     {
+     "pos": "SG",
+     "name": "Terrence Shannon"
+    },
+    {
      "pos": "SF",
-     "name": "Jonathan Kuminga"
+     "name": "Jaden McDaniels"
     },
     {
      "pos": "PF",
-     "name": "Jaden McDaniels"
+     "name": "Jonathan Kuminga"
     },
     {
      "pos": "C",
      "name": "Joan Beringer"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "LAC": {
    "date": "2026-12-02",
@@ -17651,7 +17652,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-03T03:00:03+00:00",
+  "read_at": "2026-12-03T03:03:08+00:00",
   "date": "2026-12-02",
   "games": {
    "MIN@LAC": {
@@ -20718,6 +20719,17 @@
   ]
  },
  "news": [
+  {
+   "id": "nba542165",
+   "player": "Ty Jerome",
+   "headline": "Leads team in scoring Wednesday",
+   "text": "Jerome recorded 17 points (7-14 FG, 1-4 3Pt, 2-2 FT), four rebounds, four assists and one steal in 28 minutes during Wednesday's 97-89 loss to Detroit.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/ty-jerome-4774",
+   "at": "2026-12-03T02:59:00+00:00",
+   "team": "MEM"
+  },
   {
    "id": "nba542162",
    "player": "Jamal Murray",
@@ -29068,7 +29080,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-03T03:00:03+00:00",
+ "generated_at": "2026-12-03T03:03:09+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -29084,20 +29096,22 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-03T03:00:00+00:00",
+   "at": "2026-12-03T03:03:07+00:00",
    "teams": 22,
    "injuries": 75
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-03T03:00:00+00:00",
+   "at": "2026-12-03T03:03:08+00:00",
    "teams": 20,
-   "verified": 19,
-   "used": []
+   "verified": 20,
+   "used": [
+    "MIN"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-03T03:00:00+00:00",
+   "at": "2026-12-03T03:03:08+00:00",
    "current_players": 485,
    "last_players": 582
   },
@@ -29107,17 +29121,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-03T03:00:01+00:00",
+   "at": "2026-12-03T03:03:08+00:00",
    "count": 103
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-03T03:00:01+00:00",
+   "at": "2026-12-03T03:03:08+00:00",
    "count": 96
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-03T03:00:01+00:00",
+   "at": "2026-12-03T03:03:08+00:00",
    "count": 104
   },
   "x": {
@@ -29126,40 +29140,40 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-03T03:00:02+00:00",
+   "at": "2026-12-03T03:03:08+00:00",
    "players": 154,
    "read_at": "2026-12-03T03:00:01+00:00",
    "saved_for_history": 24
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-03T03:00:02+00:00",
+   "at": "2026-12-03T03:03:08+00:00",
    "players": 112,
    "read_at": "2026-12-03T03:00:02+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-03T03:00:03+00:00",
+   "at": "2026-12-03T03:03:08+00:00",
    "players": 10,
    "read_at": "2026-12-03T03:00:02+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-03T03:00:03+00:00",
+   "at": "2026-12-03T03:03:08+00:00",
    "games": 1,
-   "read_at": "2026-12-03T03:00:03+00:00"
+   "read_at": "2026-12-03T03:03:08+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-03T03:00:03+00:00",
+   "at": "2026-12-03T03:03:08+00:00",
    "injuries": 105,
    "notes": 156,
    "read_at": "2026-12-03T03:00:03+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-03T03:00:03+00:00",
-   "count": 78
+   "at": "2026-12-03T03:03:09+00:00",
+   "count": 79
   }
  }
 }
