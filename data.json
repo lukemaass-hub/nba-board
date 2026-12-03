@@ -8976,15 +8976,15 @@
    "time": "20:00",
    "vs": "ATL",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
-     "name": "Andrew Nembhard"
+     "name": "Braden Smith"
     },
     {
      "pos": "SG",
-     "name": "Kelly Oubre"
+     "name": "Andrew Nembhard"
     },
     {
      "pos": "SF",
@@ -8998,14 +8998,15 @@
      "pos": "C",
      "name": "Ivica Zubac"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "ATL": {
    "date": "2026-12-02",
    "time": "20:00",
    "vs": "IND",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9027,7 +9028,8 @@
      "pos": "C",
      "name": "Onyeka Okongwu"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "LAL": {
    "date": "2026-12-02",
@@ -9108,14 +9110,13 @@
     },
     {
      "pos": "PF",
-     "name": "Goga Bitadze"
+     "name": "Wendell Carter"
     },
     {
      "pos": "C",
-     "name": "Wendell Carter"
+     "name": "Goga Bitadze"
     }
-   ],
-   "source": "Basketball Monster"
+   ]
   },
   "DAL": {
    "date": "2026-12-02",
@@ -9130,11 +9131,11 @@
     },
     {
      "pos": "SG",
-     "name": "Zaccharie Risacher"
+     "name": "Cooper Flagg"
     },
     {
      "pos": "SF",
-     "name": "Cooper Flagg"
+     "name": "Zaccharie Risacher"
     },
     {
      "pos": "PF",
@@ -9144,8 +9145,7 @@
      "pos": "C",
      "name": "Daniel Gafford"
     }
-   ],
-   "source": "Basketball Monster"
+   ]
   },
   "NYK": {
    "date": "2026-12-02",
@@ -9210,7 +9210,7 @@
    "time": "20:00",
    "vs": "SAS",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9222,24 +9222,25 @@
     },
     {
      "pos": "SF",
-     "name": "Allen Graves"
+     "name": "Jamison Battle"
     },
     {
      "pos": "PF",
-     "name": "Jamison Battle"
+     "name": "Allen Graves"
     },
     {
      "pos": "C",
      "name": "Jakob Poeltl"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "SAS": {
    "date": "2026-12-02",
    "time": "20:00",
    "vs": "TOR",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9251,17 +9252,18 @@
     },
     {
      "pos": "SF",
-     "name": "Devin Vassell"
+     "name": "Julian Champagnie"
     },
     {
      "pos": "PF",
-     "name": "Julian Champagnie"
+     "name": "Devin Vassell"
     },
     {
      "pos": "C",
      "name": "Victor Wembanyama"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "BKN": {
    "date": "2026-12-02",
@@ -18202,13 +18204,13 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-03T00:33:23+00:00",
+  "read_at": "2026-12-03T00:36:30+00:00",
   "date": "2026-12-02",
   "games": {
    "CHA@BOS": {
     "fav": "BOS",
-    "spread": 12.5,
-    "details": "BOS -12.5",
+    "spread": 11.5,
+    "details": "BOS -11.5",
     "provider": "Draft Kings"
    },
    "ORL@DAL": {
@@ -21864,17 +21866,6 @@
    "url": "https://www.rotowire.com/basketball/player/deni-avdija-5152",
    "at": "2026-11-30T00:45:00+00:00",
    "team": "POR"
-  },
-  {
-   "id": "nba541565",
-   "player": "Jusuf Nurkic",
-   "headline": "Posts triple-double in second game back",
-   "text": "Nurkic recorded 10 points (4-9 FG, 2-4 3Pt), 13 rebounds, 13 assists and one steal in 21 minutes during Sunday's 112-105 win over the Suns.",
-   "reporter": "",
-   "outlet": "",
-   "url": "https://www.rotowire.com/basketball/player/jusuf-nurkic-3580",
-   "at": "2026-11-30T00:35:00+00:00",
-   "team": "UTA"
   }
  ],
  "matchup_alerts": [
@@ -25658,9 +25649,9 @@
    "src": "ESPN",
    "kind": "O",
    "injury": "Illness",
-   "upd": "2026-12-02",
+   "upd": "2026-12-03",
    "until": "2026-12-06",
-   "note": "Green (illness) is listed as questionable for Wednesday's game against Sacramento.",
+   "note": "Green (illness) is out for Wednesday's game against the Kings, Duane Rankin of The Arizona Republic reports.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Jalen%20Green"
   },
@@ -29026,7 +29017,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-03T00:33:23+00:00",
+ "generated_at": "2026-12-03T00:36:30+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -29037,29 +29028,32 @@
   "espn_depth": {
    "ok": true,
    "at": "2026-12-03T00:33:20+00:00",
-   "teams": 30
+   "teams": 30,
+   "reused": true
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-03T00:33:20+00:00",
+   "at": "2026-12-03T00:36:29+00:00",
    "teams": 22,
    "injuries": 74
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-03T00:33:23+00:00",
+   "at": "2026-12-03T00:36:29+00:00",
    "teams": 20,
-   "verified": 10,
+   "verified": 14,
    "used": [
-    "ORL",
-    "DAL",
     "BKN",
-    "OKC"
+    "OKC",
+    "IND",
+    "ATL",
+    "TOR",
+    "SAS"
    ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-03T00:33:23+00:00",
+   "at": "2026-12-03T00:36:29+00:00",
    "current_players": 485,
    "last_players": 582
   },
@@ -29069,17 +29063,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-03T00:33:23+00:00",
+   "at": "2026-12-03T00:36:29+00:00",
    "count": 104
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-03T00:33:23+00:00",
+   "at": "2026-12-03T00:36:30+00:00",
    "count": 96
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-03T00:33:23+00:00",
+   "at": "2026-12-03T00:36:30+00:00",
    "count": 103
   },
   "x": {
@@ -29088,40 +29082,40 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-03T00:33:23+00:00",
+   "at": "2026-12-03T00:36:30+00:00",
    "players": 213,
    "read_at": "2026-12-03T00:30:01+00:00",
    "saved_for_history": 166
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-03T00:33:23+00:00",
+   "at": "2026-12-03T00:36:30+00:00",
    "players": 113,
    "read_at": "2026-12-03T00:30:02+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-03T00:33:23+00:00",
+   "at": "2026-12-03T00:36:30+00:00",
    "players": 10,
    "read_at": "2026-12-03T00:30:04+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-03T00:33:23+00:00",
+   "at": "2026-12-03T00:36:30+00:00",
    "games": 9,
-   "read_at": "2026-12-03T00:33:23+00:00"
+   "read_at": "2026-12-03T00:36:30+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-03T00:33:23+00:00",
+   "at": "2026-12-03T00:36:30+00:00",
    "injuries": 91,
    "notes": 153,
    "read_at": "2026-12-03T00:30:04+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-03T00:33:23+00:00",
-   "count": 71
+   "at": "2026-12-03T00:36:30+00:00",
+   "count": 70
   }
  }
 }
