@@ -9092,7 +9092,7 @@
    "time": "20:00",
    "vs": "DAL",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9108,20 +9108,21 @@
     },
     {
      "pos": "PF",
-     "name": "Wendell Carter"
+     "name": "Goga Bitadze"
     },
     {
      "pos": "C",
-     "name": "Goga Bitadze"
+     "name": "Wendell Carter"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "DAL": {
    "date": "2026-12-02",
    "time": "20:00",
    "vs": "ORL",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9129,7 +9130,7 @@
     },
     {
      "pos": "SG",
-     "name": "Max Christie"
+     "name": "Zaccharie Risacher"
     },
     {
      "pos": "SF",
@@ -9143,7 +9144,8 @@
      "pos": "C",
      "name": "Daniel Gafford"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "NYK": {
    "date": "2026-12-02",
@@ -9266,7 +9268,7 @@
    "time": "20:00",
    "vs": "OKC",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9274,11 +9276,11 @@
     },
     {
      "pos": "SG",
-     "name": "Michael Porter"
+     "name": "Danny Wolf"
     },
     {
      "pos": "SF",
-     "name": "Danny Wolf"
+     "name": "Michael Porter"
     },
     {
      "pos": "PF",
@@ -9288,22 +9290,23 @@
      "pos": "C",
      "name": "Day'Ron Sharpe"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "OKC": {
    "date": "2026-12-02",
    "time": "20:00",
    "vs": "BKN",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
-     "name": "Shai Gilgeous-Alexander"
+     "name": "Bennett Stirtz"
     },
     {
      "pos": "SG",
-     "name": "Bennett Stirtz"
+     "name": "Shai Gilgeous-Alexander"
     },
     {
      "pos": "SF",
@@ -9311,13 +9314,14 @@
     },
     {
      "pos": "PF",
-     "name": "Micah Peavy"
+     "name": "Kenrich Williams"
     },
     {
      "pos": "C",
      "name": "Isaiah Hartenstein"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "SAC": {
    "date": "2026-12-02",
@@ -9361,7 +9365,7 @@
     },
     {
      "pos": "SG",
-     "name": "Jalen Green"
+     "name": "Jordan Goodwin"
     },
     {
      "pos": "SF",
@@ -18198,7 +18202,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-03T00:30:04+00:00",
+  "read_at": "2026-12-03T00:33:23+00:00",
   "date": "2026-12-02",
   "games": {
    "CHA@BOS": {
@@ -28139,19 +28143,6 @@
   },
   {
    "team": "PHX",
-   "player": "Jalen Green",
-   "src": "RotoWire",
-   "kind": "O",
-   "injury": "",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "RotoWire tag: Out",
-   "through": "2026-12-02",
-   "st": "out",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=J.%20Green"
-  },
-  {
-   "team": "PHX",
    "player": "Mark Williams",
    "src": "RotoWire",
    "kind": "O",
@@ -29035,7 +29026,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-03T00:30:05+00:00",
+ "generated_at": "2026-12-03T00:33:23+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -29045,26 +29036,30 @@
   },
   "espn_depth": {
    "ok": true,
-   "at": "2026-12-02T23:30:39+00:00",
-   "teams": 30,
-   "reused": true
+   "at": "2026-12-03T00:33:20+00:00",
+   "teams": 30
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-03T00:30:00+00:00",
+   "at": "2026-12-03T00:33:20+00:00",
    "teams": 22,
-   "injuries": 75
+   "injuries": 74
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-03T00:30:00+00:00",
+   "at": "2026-12-03T00:33:23+00:00",
    "teams": 20,
-   "verified": 6,
-   "used": []
+   "verified": 10,
+   "used": [
+    "ORL",
+    "DAL",
+    "BKN",
+    "OKC"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-03T00:30:00+00:00",
+   "at": "2026-12-03T00:33:23+00:00",
    "current_players": 485,
    "last_players": 582
   },
@@ -29074,17 +29069,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-03T00:30:00+00:00",
+   "at": "2026-12-03T00:33:23+00:00",
    "count": 104
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-03T00:30:01+00:00",
+   "at": "2026-12-03T00:33:23+00:00",
    "count": 96
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-03T00:30:01+00:00",
+   "at": "2026-12-03T00:33:23+00:00",
    "count": 103
   },
   "x": {
@@ -29093,39 +29088,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-03T00:30:02+00:00",
+   "at": "2026-12-03T00:33:23+00:00",
    "players": 213,
    "read_at": "2026-12-03T00:30:01+00:00",
    "saved_for_history": 166
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-03T00:30:04+00:00",
+   "at": "2026-12-03T00:33:23+00:00",
    "players": 113,
    "read_at": "2026-12-03T00:30:02+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-03T00:30:04+00:00",
+   "at": "2026-12-03T00:33:23+00:00",
    "players": 10,
    "read_at": "2026-12-03T00:30:04+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-03T00:30:04+00:00",
+   "at": "2026-12-03T00:33:23+00:00",
    "games": 9,
-   "read_at": "2026-12-03T00:30:04+00:00"
+   "read_at": "2026-12-03T00:33:23+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-03T00:30:05+00:00",
+   "at": "2026-12-03T00:33:23+00:00",
    "injuries": 91,
    "notes": 153,
    "read_at": "2026-12-03T00:30:04+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-03T00:30:05+00:00",
+   "at": "2026-12-03T00:33:23+00:00",
    "count": 71
   }
  }
