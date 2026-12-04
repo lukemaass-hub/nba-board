@@ -8802,7 +8802,7 @@
    "time": "19:00",
    "vs": "ATL",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8814,7 +8814,7 @@
     },
     {
      "pos": "SF",
-     "name": "Kentavious Caldwell-Pope"
+     "name": "Dominick Barlow"
     },
     {
      "pos": "PF",
@@ -8824,14 +8824,15 @@
      "pos": "C",
      "name": "Joel Embiid"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "ATL": {
    "date": "2026-12-04",
    "time": "19:00",
    "vs": "PHI",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8853,7 +8854,8 @@
      "pos": "C",
      "name": "Onyeka Okongwu"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "SAS": {
    "date": "2026-12-04",
@@ -15012,7 +15014,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-04T23:30:39+00:00",
+  "read_at": "2026-12-04T23:36:47+00:00",
   "date": "2026-12-04",
   "games": {
    "PHI@ATL": {
@@ -22522,7 +22524,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-04T23:30:40+00:00",
+ "generated_at": "2026-12-04T23:36:47+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -22533,24 +22535,28 @@
   "espn_depth": {
    "ok": true,
    "at": "2026-12-04T23:30:37+00:00",
-   "teams": 30
+   "teams": 30,
+   "reused": true
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-04T23:30:37+00:00",
+   "at": "2026-12-04T23:36:46+00:00",
    "teams": 4,
    "injuries": 15
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-04T23:30:38+00:00",
+   "at": "2026-12-04T23:36:46+00:00",
    "teams": 4,
-   "verified": 0,
-   "used": []
+   "verified": 2,
+   "used": [
+    "PHI",
+    "ATL"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-04T23:30:38+00:00",
+   "at": "2026-12-04T23:36:46+00:00",
    "current_players": 490,
    "last_players": 582
   },
@@ -22560,17 +22566,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-04T23:30:38+00:00",
+   "at": "2026-12-04T23:36:47+00:00",
    "count": 97
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-04T23:30:38+00:00",
+   "at": "2026-12-04T23:36:47+00:00",
    "count": 96
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-04T23:30:38+00:00",
+   "at": "2026-12-04T23:36:47+00:00",
    "count": 99
   },
   "x": {
@@ -22579,39 +22585,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-04T23:30:39+00:00",
+   "at": "2026-12-04T23:36:47+00:00",
    "players": 41,
    "read_at": "2026-12-04T23:30:38+00:00",
    "saved_for_history": 46
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-04T23:30:39+00:00",
+   "at": "2026-12-04T23:36:47+00:00",
    "players": 22,
    "read_at": "2026-12-04T23:30:39+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-04T23:30:39+00:00",
+   "at": "2026-12-04T23:36:47+00:00",
    "players": 10,
    "read_at": "2026-12-04T23:30:39+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-04T23:30:39+00:00",
+   "at": "2026-12-04T23:36:47+00:00",
    "games": 2,
-   "read_at": "2026-12-04T23:30:39+00:00"
+   "read_at": "2026-12-04T23:36:47+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-04T23:30:40+00:00",
+   "at": "2026-12-04T23:36:47+00:00",
    "injuries": 19,
    "notes": 151,
    "read_at": "2026-12-04T23:30:39+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-04T23:30:40+00:00",
+   "at": "2026-12-04T23:36:47+00:00",
    "count": 67
   }
  }
