@@ -8824,8 +8824,7 @@
      "pos": "C",
      "name": "Alex Sarr"
     }
-   ],
-   "source": "Basketball Monster"
+   ]
   },
   "MIA": {
    "date": "2026-12-03",
@@ -8861,7 +8860,7 @@
    "time": "20:00",
    "vs": "CHI",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -14335,7 +14334,7 @@
  },
  "expected_minutes": {},
  "sportsline": {
-  "read_at": "2026-12-04T00:00:51+00:00",
+  "read_at": "2026-12-04T00:30:00+00:00",
   "date": "2026-12-03",
   "players": [
    {
@@ -14399,16 +14398,16 @@
     "min": 33.0
    },
    {
-    "player": "Jalen Smith",
-    "team": "CHI",
-    "game": "CLE@CHI",
-    "min": 30.0
-   },
-   {
     "player": "AJ Dybantsa",
     "team": "WAS",
     "game": "WAS@MIA",
     "min": 38.0
+   },
+   {
+    "player": "Jalen Smith",
+    "team": "CHI",
+    "game": "CLE@CHI",
+    "min": 30.0
    },
    {
     "player": "Davion Mitchell",
@@ -14713,7 +14712,7 @@
   ]
  },
  "rotowire_minutes": {
-  "read_at": "2026-12-04T00:00:52+00:00",
+  "read_at": "2026-12-04T00:30:01+00:00",
   "date": "2026-12-03",
   "players": [
    {
@@ -14879,7 +14878,7 @@
   ]
  },
  "fantasypros": {
-  "read_at": "2026-12-04T00:00:52+00:00",
+  "read_at": "2026-12-04T00:30:02+00:00",
   "date": "2026-12-03",
   "players": [
    {
@@ -14931,7 +14930,7 @@
  },
  "expected_mix": {
   "date": "2026-12-03",
-  "read_at": "2026-12-04T00:00:52+00:00",
+  "read_at": "2026-12-04T00:30:02+00:00",
   "players": [
    {
     "player": "Donovan Mitchell",
@@ -15375,7 +15374,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-04T00:07:00+00:00",
+  "read_at": "2026-12-04T00:30:02+00:00",
   "date": "2026-12-03",
   "games": {
    "WAS@MIA": {
@@ -15386,8 +15385,8 @@
    },
    "CLE@CHI": {
     "fav": "CLE",
-    "spread": 4.5,
-    "details": "CLE -4.5",
+    "spread": 5.5,
+    "details": "CLE -5.5",
     "provider": "Draft Kings"
    },
    "UTA@POR": {
@@ -15413,7 +15412,7 @@
   }
  },
  "presserwire": {
-  "read_at": "2026-12-04T00:00:52+00:00",
+  "read_at": "2026-12-04T00:30:02+00:00",
   "injuries": [
    {
     "team": "CHI",
@@ -17365,6 +17364,17 @@
  },
  "news": [
   {
+   "id": "nba542313",
+   "player": "James Harden",
+   "headline": "Will play Thursday",
+   "text": "Harden (illness) has been cleared to play Thursday against Chicago, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "reporter": "Chris Fedor",
+   "outlet": "The Cleveland Plain Dealer",
+   "url": "https://www.rotowire.com/basketball/player/james-harden-3018",
+   "at": "2026-12-04T00:21:00+00:00",
+   "team": "CLE"
+  },
+  {
    "id": "nba542310",
    "player": "Stephon Castle",
    "headline": "Available to play vs. Mavs",
@@ -18188,39 +18198,6 @@
    "url": "https://www.rotowire.com/basketball/player/max-christie-5723",
    "at": "2026-12-01T00:41:00+00:00",
    "team": "DAL"
-  },
-  {
-   "id": "nba541787",
-   "player": "Damian Lillard",
-   "headline": "Missing third straight game Tuesday",
-   "text": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
-   "reporter": "",
-   "outlet": "",
-   "url": "https://www.rotowire.com/basketball/player/damian-lillard-3304",
-   "at": "2026-12-01T00:22:00+00:00",
-   "team": "POR"
-  },
-  {
-   "id": "nba541785",
-   "player": "Deni Avdija",
-   "headline": "Questionable for Tuesday",
-   "text": "Avdija (quad) is questionable for Tuesday's game against the Timberwolves.",
-   "reporter": "",
-   "outlet": "",
-   "url": "https://www.rotowire.com/basketball/player/deni-avdija-5152",
-   "at": "2026-12-01T00:20:00+00:00",
-   "team": "POR"
-  },
-  {
-   "id": "nba541784",
-   "player": "Jaime Jaquez",
-   "headline": "Ruled out Monday",
-   "text": "Jaquez (ankle) won't play Monday against San Antonio.",
-   "reporter": "",
-   "outlet": "",
-   "url": "https://www.rotowire.com/basketball/player/jaime-jaquez-5960",
-   "at": "2026-12-01T00:11:00+00:00",
-   "team": "MIL"
   }
  ],
  "matchup_alerts": [
@@ -21208,18 +21185,6 @@
   },
   {
    "team": "CLE",
-   "player": "James Harden",
-   "src": "ESPN",
-   "kind": "G",
-   "injury": "Illness",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "Harden (illness) is questionable for Thursday's game against Chicago.",
-   "through": "2026-12-05",
-   "url": "https://www.espn.com/nba/injuries#:~:text=James%20Harden"
-  },
-  {
-   "team": "CLE",
    "player": "Norchad Omier",
    "src": "ESPN",
    "kind": "O",
@@ -22887,32 +22852,6 @@
   },
   {
    "team": "CLE",
-   "player": "James Harden",
-   "src": "RotoWire",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "RotoWire tag: Ques",
-   "through": "2026-12-03",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=J.%20Harden"
-  },
-  {
-   "team": "CLE",
-   "player": "James Harden",
-   "src": "RotoWire",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "RotoWire tag: Ques",
-   "through": "2026-12-03",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=J.%20Harden"
-  },
-  {
-   "team": "CLE",
    "player": "Evan Mobley",
    "src": "RotoWire",
    "kind": "O",
@@ -23079,6 +23018,23 @@
    "through": "2026-12-03",
    "st": "out",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=R.%20Williams"
+  },
+  {
+   "team": "CLE",
+   "player": "James Harden",
+   "src": "Chris Fedor",
+   "kind": "G",
+   "injury": "",
+   "upd": "2026-12-03",
+   "until": "",
+   "note": "Harden (illness) has been cleared to play Thursday against Chicago, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "through": "2026-12-03",
+   "st": "prob",
+   "url": "https://www.rotowire.com/basketball/player/james-harden-3018",
+   "from": "2026-12-03",
+   "override": true,
+   "at": "2026-12-04T00:21:00+00:00",
+   "from_news": true
   },
   {
    "team": "SAS",
@@ -23742,61 +23698,10 @@
    "override": true,
    "at": "2026-12-01T00:41:00+00:00",
    "from_news": true
-  },
-  {
-   "team": "POR",
-   "player": "Damian Lillard",
-   "src": "RotoWire news",
-   "kind": "O",
-   "injury": "",
-   "upd": "2026-12-01",
-   "until": "",
-   "note": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
-   "through": "2026-12-01",
-   "st": "out",
-   "url": "https://www.rotowire.com/basketball/player/damian-lillard-3304",
-   "from": "2026-12-01",
-   "override": true,
-   "at": "2026-12-01T00:22:00+00:00",
-   "from_news": true
-  },
-  {
-   "team": "POR",
-   "player": "Deni Avdija",
-   "src": "RotoWire news",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-01",
-   "until": "",
-   "note": "Avdija (quad) is questionable for Tuesday's game against the Timberwolves.",
-   "through": "2026-12-01",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/player/deni-avdija-5152",
-   "from": "2026-12-01",
-   "override": true,
-   "at": "2026-12-01T00:20:00+00:00",
-   "from_news": true
-  },
-  {
-   "team": "MIL",
-   "player": "Jaime Jaquez",
-   "src": "RotoWire news",
-   "kind": "O",
-   "injury": "",
-   "upd": "2026-11-30",
-   "until": "",
-   "note": "Jaquez (ankle) won't play Monday against San Antonio.",
-   "through": "2026-11-30",
-   "st": "out",
-   "url": "https://www.rotowire.com/basketball/player/jaime-jaquez-5960",
-   "from": "2026-11-30",
-   "override": true,
-   "at": "2026-12-01T00:11:00+00:00",
-   "from_news": true
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-04T00:07:00+00:00",
+ "generated_at": "2026-12-04T00:30:03+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -23812,22 +23717,20 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-04T00:06:59+00:00",
+   "at": "2026-12-04T00:29:59+00:00",
    "teams": 6,
-   "injuries": 18
+   "injuries": 16
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-04T00:06:59+00:00",
+   "at": "2026-12-04T00:30:00+00:00",
    "teams": 6,
-   "verified": 2,
-   "used": [
-    "WAS"
-   ]
+   "verified": 3,
+   "used": []
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-04T00:06:59+00:00",
+   "at": "2026-12-04T00:30:00+00:00",
    "current_players": 488,
    "last_players": 582
   },
@@ -23837,18 +23740,18 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-04T00:06:59+00:00",
+   "at": "2026-12-04T00:30:00+00:00",
    "count": 99
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-04T00:07:00+00:00",
+   "at": "2026-12-04T00:30:00+00:00",
    "count": 102
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-04T00:07:00+00:00",
-   "count": 101
+   "at": "2026-12-04T00:30:00+00:00",
+   "count": 100
   },
   "x": {
    "ok": null,
@@ -23856,40 +23759,40 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-04T00:07:00+00:00",
+   "at": "2026-12-04T00:30:01+00:00",
    "players": 62,
-   "read_at": "2026-12-04T00:00:51+00:00",
-   "saved_for_history": 65
+   "read_at": "2026-12-04T00:30:00+00:00",
+   "saved_for_history": 43
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-04T00:07:00+00:00",
+   "at": "2026-12-04T00:30:02+00:00",
    "players": 32,
-   "read_at": "2026-12-04T00:00:52+00:00"
+   "read_at": "2026-12-04T00:30:01+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-04T00:07:00+00:00",
+   "at": "2026-12-04T00:30:02+00:00",
    "players": 9,
-   "read_at": "2026-12-04T00:00:52+00:00"
+   "read_at": "2026-12-04T00:30:02+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-04T00:07:00+00:00",
+   "at": "2026-12-04T00:30:02+00:00",
    "games": 3,
-   "read_at": "2026-12-04T00:07:00+00:00"
+   "read_at": "2026-12-04T00:30:02+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-04T00:07:00+00:00",
+   "at": "2026-12-04T00:30:03+00:00",
    "injuries": 36,
    "notes": 152,
-   "read_at": "2026-12-04T00:00:52+00:00"
+   "read_at": "2026-12-04T00:30:02+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-04T00:07:00+00:00",
-   "count": 78
+   "at": "2026-12-04T00:30:03+00:00",
+   "count": 76
   }
  }
 }
