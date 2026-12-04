@@ -14282,11 +14282,11 @@
     "MIN"
    ]
   },
-  "fetched_at": "2026-12-04T19:34:46+00:00"
+  "fetched_at": "2026-12-04T23:30:38+00:00"
  },
  "expected_minutes": {},
  "sportsline": {
-  "read_at": "2026-12-04T19:34:47+00:00",
+  "read_at": "2026-12-04T23:30:38+00:00",
   "date": "2026-12-04",
   "players": [
    {
@@ -14386,16 +14386,16 @@
     "min": 27.0
    },
    {
-    "player": "Julian Champagnie",
-    "team": "SAS",
-    "game": "SA@DAL",
-    "min": 30.0
-   },
-   {
     "player": "Devin Vassell",
     "team": "SAS",
     "game": "SA@DAL",
     "min": 28.0
+   },
+   {
+    "player": "Julian Champagnie",
+    "team": "SAS",
+    "game": "SA@DAL",
+    "min": 30.0
    },
    {
     "player": "Daniel Gafford",
@@ -14422,16 +14422,16 @@
     "min": 27.0
    },
    {
-    "player": "Kentavious Caldwell-Pope",
-    "team": "PHI",
-    "game": "PHI@ATL",
-    "min": 25.0
-   },
-   {
     "player": "Zaccharie Risacher",
     "team": "DAL",
     "game": "SA@DAL",
     "min": 23.0
+   },
+   {
+    "player": "Kentavious Caldwell-Pope",
+    "team": "PHI",
+    "game": "PHI@ATL",
+    "min": 25.0
    },
    {
     "player": "Keldon Johnson",
@@ -14446,16 +14446,16 @@
     "min": 18.0
    },
    {
-    "player": "Dom Barlow",
-    "team": "PHI",
-    "game": "PHI@ATL",
-    "min": 19.0
-   },
-   {
     "player": "Caleb Martin",
     "team": "DAL",
     "game": "SA@DAL",
     "min": 21.0
+   },
+   {
+    "player": "Dom Barlow",
+    "team": "PHI",
+    "game": "PHI@ATL",
+    "min": 19.0
    },
    {
     "player": "Jock Landale",
@@ -14476,16 +14476,16 @@
     "min": 14.0
    },
    {
-    "player": "Anfernee Simons",
-    "team": "PHI",
-    "game": "PHI@ATL",
-    "min": 13.0
-   },
-   {
     "player": "Morez Johnson Jr.",
     "team": "DAL",
     "game": "SA@DAL",
     "min": 15.0
+   },
+   {
+    "player": "Anfernee Simons",
+    "team": "PHI",
+    "game": "PHI@ATL",
+    "min": 13.0
    },
    {
     "player": "Max Christie",
@@ -14538,7 +14538,7 @@
   ]
  },
  "rotowire_minutes": {
-  "read_at": "2026-12-04T19:34:48+00:00",
+  "read_at": "2026-12-04T23:30:39+00:00",
   "date": "2026-12-04",
   "players": [
    {
@@ -14654,7 +14654,7 @@
   ]
  },
  "fantasypros": {
-  "read_at": "2026-12-04T19:34:48+00:00",
+  "read_at": "2026-12-04T23:30:39+00:00",
   "date": "2026-12-04",
   "players": [
    {
@@ -14693,25 +14693,25 @@
     "min": 32.2
    },
    {
-    "player": "Stephon Castle",
-    "team": "SAS",
-    "min": 31.4
-   },
-   {
-    "player": "De'Aaron Fox",
-    "team": "SAS",
-    "min": 30.9
-   },
-   {
     "player": "Anfernee Simons",
     "team": "PHI",
     "min": 31.0
+   },
+   {
+    "player": "Stephon Castle",
+    "team": "SAS",
+    "min": 29.4
+   },
+   {
+    "player": "VJ Edgecombe",
+    "team": "PHI",
+    "min": 36.1
    }
   ]
  },
  "expected_mix": {
   "date": "2026-12-04",
-  "read_at": "2026-12-04T19:34:48+00:00",
+  "read_at": "2026-12-04T23:30:39+00:00",
   "players": [
    {
     "player": "Tyrese Maxey",
@@ -14756,28 +14756,22 @@
     "src": "FantasyPros"
    },
    {
-    "player": "Stephon Castle",
-    "team": "SAS",
-    "min": 31.4,
-    "src": "FantasyPros"
-   },
-   {
-    "player": "De'Aaron Fox",
-    "team": "SAS",
-    "min": 30.9,
-    "src": "FantasyPros"
-   },
-   {
     "player": "Anfernee Simons",
     "team": "PHI",
     "min": 31.0,
     "src": "FantasyPros"
    },
    {
+    "player": "Stephon Castle",
+    "team": "SAS",
+    "min": 29.4,
+    "src": "FantasyPros"
+   },
+   {
     "player": "VJ Edgecombe",
     "team": "PHI",
-    "min": 33.0,
-    "src": "RotoWire"
+    "min": 36.1,
+    "src": "FantasyPros"
    },
    {
     "player": "Joel Embiid",
@@ -14819,6 +14813,12 @@
     "player": "Justin Edwards",
     "team": "PHI",
     "min": 1.0,
+    "src": "RotoWire"
+   },
+   {
+    "player": "De'Aaron Fox",
+    "team": "SAS",
+    "min": 31.0,
     "src": "RotoWire"
    },
    {
@@ -14926,13 +14926,6 @@
     "src": "SportsLine"
    },
    {
-    "player": "Kentavious Caldwell-Pope",
-    "team": "PHI",
-    "game": "PHI@ATL",
-    "min": 25.0,
-    "src": "SportsLine"
-   },
-   {
     "player": "Zaccharie Risacher",
     "team": "DAL",
     "game": "SA@DAL",
@@ -14940,10 +14933,10 @@
     "src": "SportsLine"
    },
    {
-    "player": "Dom Barlow",
+    "player": "Kentavious Caldwell-Pope",
     "team": "PHI",
     "game": "PHI@ATL",
-    "min": 19.0,
+    "min": 25.0,
     "src": "SportsLine"
    },
    {
@@ -14951,6 +14944,13 @@
     "team": "DAL",
     "game": "SA@DAL",
     "min": 21.0,
+    "src": "SportsLine"
+   },
+   {
+    "player": "Dom Barlow",
+    "team": "PHI",
+    "game": "PHI@ATL",
+    "min": 19.0,
     "src": "SportsLine"
    },
    {
@@ -15012,20 +15012,20 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-04T19:34:49+00:00",
+  "read_at": "2026-12-04T23:30:39+00:00",
   "date": "2026-12-04",
   "games": {
    "PHI@ATL": {
     "fav": "PHI",
     "spread": 1.5,
     "details": "PHI -1.5",
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "SAS@DAL": {
     "fav": "SAS",
     "spread": 8.5,
     "details": "SA -8.5",
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    }
   },
   "tips": {
@@ -15040,7 +15040,7 @@
   }
  },
  "presserwire": {
-  "read_at": "2026-12-04T19:34:49+00:00",
+  "read_at": "2026-12-04T23:30:39+00:00",
   "injuries": [
    {
     "team": "ATL",
@@ -15269,9 +15269,183 @@
     "from": "2026-12-04",
     "override": true,
     "at": "2026-12-04T00:00:52+00:00"
+   },
+   {
+    "team": "DET",
+    "player": "Cade Cunningham",
+    "src": "NBA report",
+    "kind": "O",
+    "injury": "Right Knee Tendinopathy",
+    "upd": "2026-12-05",
+    "until": "",
+    "note": "",
+    "through": "2026-12-05",
+    "url": "https://presserwire.com/nba/games/2026-12-05-boston-celtics-at-detroit-pistons.html",
+    "from": "2026-12-05",
+    "override": true,
+    "at": "2026-12-04T23:30:39+00:00"
+   },
+   {
+    "team": "DET",
+    "player": "Jalen Duren",
+    "src": "NBA report",
+    "kind": "O",
+    "injury": "Right Hamstring Strain, Left Ankle Sprain",
+    "upd": "2026-12-05",
+    "until": "",
+    "note": "",
+    "through": "2026-12-05",
+    "url": "https://presserwire.com/nba/games/2026-12-05-boston-celtics-at-detroit-pistons.html",
+    "from": "2026-12-05",
+    "override": true,
+    "at": "2026-12-04T23:30:39+00:00"
+   },
+   {
+    "team": "DET",
+    "player": "Taurean Prince",
+    "src": "NBA report",
+    "kind": "O",
+    "injury": "Right Knee Arthroscopy",
+    "upd": "2026-12-05",
+    "until": "",
+    "note": "",
+    "through": "2026-12-05",
+    "url": "https://presserwire.com/nba/games/2026-12-05-boston-celtics-at-detroit-pistons.html",
+    "from": "2026-12-05",
+    "override": true,
+    "at": "2026-12-04T23:30:39+00:00"
+   },
+   {
+    "team": "DET",
+    "player": "Ebuka Okorie",
+    "src": "NBA report",
+    "kind": "G",
+    "injury": "Left Oblique Strain",
+    "upd": "2026-12-05",
+    "until": "",
+    "note": "",
+    "through": "2026-12-05",
+    "st": "q",
+    "url": "https://presserwire.com/nba/games/2026-12-05-boston-celtics-at-detroit-pistons.html",
+    "from": "2026-12-05",
+    "override": true,
+    "at": "2026-12-04T23:30:39+00:00"
    }
   ],
   "notes": [
+   {
+    "team": "PHX",
+    "players": [
+     "Dejounte Murray"
+    ],
+    "text": "Dejounte Murray didn't practice as his trade awaits physicals. \"No, just because the normal NBA processes haven't been finalized,\" Jordan Ott said. Murray hasn't played since Nov. 11. Asked about a Sunday debut, Ott didn't commit; he wants to see Murray take contact.",
+    "at": "2026-12-04T22:21:15+00:00",
+    "url": "https://presserwire.com/nba/availability.html"
+   },
+   {
+    "team": "SAC",
+    "players": [
+     "Malik Monk"
+    ],
+    "text": "Malik Monk said his ankle, the one he hurt early in the year, is \"almost back. I still ain't 100 though.\" On a report he may be out of the Kings' rotation under Mike Woodson: \"I didn't know I wasn't in the rotation besides the last 2 games. So Woody haven't said anything.\"",
+    "at": "2026-12-04T22:10:40+00:00",
+    "url": "https://presserwire.com/nba/availability.html"
+   },
+   {
+    "team": "ORL",
+    "players": [
+     "Wendell Carter Jr.",
+     "Goga Bitadze"
+    ],
+    "text": "Sean Sweeney said Paolo Banchero is \"progressing well\" and has \"been on the court some,\" but there's \"no timetable necessarily. Still just ramping up.\" Wendell Carter Jr. on playing the 4 next to Goga Bitadze: \"It's been tough. Not gonna lie.\"",
+    "at": "2026-12-04T22:02:55+00:00",
+    "url": "https://presserwire.com/nba/availability.html"
+   },
+   {
+    "team": "LAL",
+    "players": [
+     "Matisse Thybulle"
+    ],
+    "text": "Matisse Thybulle practised but sat out live play. \"He's doing better. He practiced. We held him out of live just as a precaution, but he did everything else,\" Lakers coach JJ Redick said. Asked at practice whether Thybulle plays against Oklahoma City: \"Not determined yet.\"",
+    "at": "2026-12-04T21:25:49+00:00",
+    "url": "https://presserwire.com/nba/availability.html"
+   },
+   {
+    "team": "CHA",
+    "players": [
+     "Grayson Allen",
+     "Sion James"
+    ],
+    "text": "\"We get some guys returning,\" Charles Lee said at Hornets practice. On starting Grayson Allen over Sion James against the Wizards: \"We saw some things that Grayson could really maybe add to that starting unit while also seeing some benefits that Sion gives to that backup unit.\"",
+    "at": "2026-12-04T21:15:46+00:00",
+    "url": "https://presserwire.com/nba/availability.html"
+   },
+   {
+    "team": "OKC",
+    "players": [
+     "Micah Peavy"
+    ],
+    "text": "\"I think it's a lot of rest and just a lot of guys cleaning up their little bangs and bruises that they have and then just working on all the little things defensively,\" Micah Peavy said at practice of the Thunder's stretch of six days and one game.",
+    "at": "2026-12-04T20:42:35+00:00",
+    "url": "https://presserwire.com/nba/availability.html"
+   },
+   {
+    "team": "IND",
+    "players": [
+     "Johnny Furphy"
+    ],
+    "text": "Johnny Furphy will \"probably\" play Sunday for the G League Boom \"and he's nearing a return with us,\" Rick Carlisle said at Pacers practice. \"Some of our best stretches of last year were when he was in the starting lineup. We played some\u2014 that smaller lineup for a few games.\"",
+    "at": "2026-12-04T20:34:06+00:00",
+    "url": "https://presserwire.com/nba/availability.html"
+   },
+   {
+    "team": "IND",
+    "players": [
+     "Quenton Jackson",
+     "Kelly Oubre Jr."
+    ],
+    "text": "Kelly Oubre Jr. missed Pacers practice with an illness. \"Expect him to be here on Sunday for practice,\" Rick Carlisle said. With Quenton Jackson out, he said: \"We'd probably play bigger off the bench. You know, Kelly would probably play some 2 instead of mostly 3.\"",
+    "at": "2026-12-04T20:34:01+00:00",
+    "url": "https://presserwire.com/nba/availability.html"
+   },
+   {
+    "team": "HOU",
+    "players": [
+     "Steven Adams"
+    ],
+    "text": "\"I still don't have full range of motion in my ankle, but you've just got to try and make it work,\" Rockets center Steven Adams said of the niggles tied to his ankle surgery. He expects it to improve. While out, he has kept practicing at a lower level to stay in rhythm.",
+    "at": "2026-12-04T20:33:46+00:00",
+    "url": "https://presserwire.com/nba/availability.html"
+   },
+   {
+    "team": "MIL",
+    "players": [
+     "Kasparas Jakucionis",
+     "Myles Turner"
+    ],
+    "text": "\"Everyone was full outside of Myles,\" Taylor Jenkins said, so Myles Turner was the only Bucks player not full in practice. Kasparas Jakucionis was a \"full participant in practice,\" Jenkins said.",
+    "at": "2026-12-04T20:24:05+00:00",
+    "url": "https://presserwire.com/nba/availability.html"
+   },
+   {
+    "team": "SAS",
+    "players": [
+     "Stephon Castle",
+     "Luke Kornet"
+    ],
+    "text": "Stephon Castle returns for the NBA Cup quarterfinal at Dallas after a game off. Luke Kornet: \"happy to have him back and... being mostly at full strength... So having him defensively is really important... he'll be ready to play and ready to compete.\"",
+    "at": "2026-12-04T20:08:52+00:00",
+    "url": "https://presserwire.com/nba/availability.html"
+   },
+   {
+    "team": "HOU",
+    "players": [
+     "Alperen Sengun"
+    ],
+    "text": "\"Last game was kind of back-to-back. Fred wasn't on the game. I needed to bring the ball a lot. You know, Marcus was out, so it was kind of different,\" Alperen Sengun said of the Rockets' last game.",
+    "at": "2026-12-04T19:55:01+00:00",
+    "url": "https://presserwire.com/nba/availability.html"
+   },
    {
     "team": "ATL",
     "players": [
@@ -15367,15 +15541,6 @@
     "url": "https://presserwire.com/nba/availability.html"
    },
    {
-    "team": "LAL",
-    "players": [
-     "Matisse Thybulle"
-    ],
-    "text": "\"Yeah, got a hit on the knee, but, you know, I get hit every game, so just put some hot pad on it. And go,\" Luka Doncic said after the Lakers' road win. Matisse Thybulle (right rib) didn't return. JJ Redick said: \"I think it was when he got cracked.\"",
-    "at": "2026-12-03T06:12:48+00:00",
-    "url": "https://presserwire.com/nba/availability.html"
-   },
-   {
     "team": "OKC",
     "players": [
      "Aday Mara"
@@ -15403,15 +15568,6 @@
     "url": "https://presserwire.com/nba/availability.html"
    },
    {
-    "team": "IND",
-    "players": [
-     "Quenton Jackson"
-    ],
-    "text": "\"Quenton Jackson jammed his left foot. That's why he didn't return. X-rays were negative. And we'll see if there's any other diagnostic things that need to be done,\" Pacers coach Rick Carlisle said of the injury in the win at Atlanta.",
-    "at": "2026-12-03T04:34:02+00:00",
-    "url": "https://presserwire.com/nba/availability.html"
-   },
-   {
     "team": "LAC",
     "players": [
      "Brandon Ingram",
@@ -15432,15 +15588,6 @@
     ],
     "text": "Julian Champagnie was a game-time call against Toronto. \"He's going to do his pregame stuff on the court and see how he's going,\" Spurs coach Mitch Johnson said. If he sat, Johnson didn't expect it to be long, and didn't want him taking risk for his consecutive-games streak.",
     "at": "2026-12-03T00:42:03+00:00",
-    "url": "https://presserwire.com/nba/availability.html"
-   },
-   {
-    "team": "SAS",
-    "players": [
-     "Stephon Castle"
-    ],
-    "text": "Stephon Castle is out against Toronto with wear and tear, Spurs coach Mitch Johnson said. \"He's had a heavy lift for a minute now again as other guys go out sometimes... his output is already at the top of the list. So anything added onto his is quite a bit.\"",
-    "at": "2026-12-03T00:41:58+00:00",
     "url": "https://presserwire.com/nba/availability.html"
    },
    {
@@ -15509,16 +15656,6 @@
     "url": "https://x.com/nbapresserwire/status/2127999334369386752"
    },
    {
-    "team": "HOU",
-    "players": [
-     "Alperen Sengun",
-     "Steven Adams"
-    ],
-    "text": "\"Haven't done as much due to Steven's minute restrictions, but love Alpi and Steven together,\" Ime Udoka said of Steven Adams and Alperen Sengun after beating Toronto. On the uneven defense: \"A big part is availability of certain guys. Obviously Steven's a huge part of that.\"",
-    "at": "2026-12-02T04:39:04+00:00",
-    "url": "https://presserwire.com/nba/availability.html"
-   },
-   {
     "team": "IND",
     "players": [
      "Tyrese Haliburton"
@@ -15530,7 +15667,6 @@
    {
     "team": "IND",
     "players": [
-     "Johnny Furphy",
      "Ben Sheppard"
     ],
     "text": "Rick Carlisle said the Pacers didn't have Ben Sheppard or Johnny Furphy in the win at Cleveland, but \"it's the first time we've had the group that was, you know, on paper going to be the group that started and came off the bench.\"",
@@ -15558,8 +15694,8 @@
    {
     "team": "LAL",
     "players": [
-     "Luka Doncic",
-     "Austin Reaves"
+     "Austin Reaves",
+     "Luka Doncic"
     ],
     "text": "Austin Reaves cut his head in the first quarter of the Lakers' loss at Houston: \"Me and Fred VanVleet deadbutted each other and that was really it.\" On fewer free throws for him and Luka Doncic: \"I was the world's worst ref. You know, kind of understand how hard it is.\"",
     "at": "2026-12-01T05:48:21+00:00",
@@ -15599,7 +15735,7 @@
     ],
     "text": "With Cade Cunningham out, Javonte Green said after the Pistons' game in Denver that \"we think we the, you know, the baddest team in the world\" and \"1 through 17, we can go out and compete with anybody any given night.\"",
     "at": "2026-12-01T03:22:16+00:00",
-    "url": "https://presserwire.com/nba/availability.html"
+    "url": "https://x.com/nbapresserwire/status/2127604165312704857"
    },
    {
     "team": "SAS",
@@ -16012,8 +16148,8 @@
    {
     "team": "MIL",
     "players": [
-     "Tyler Herro",
-     "Ousmane Dieng"
+     "Ousmane Dieng",
+     "Tyler Herro"
     ],
     "text": "\"Ous has been cleared, which is good,\" Bucks coach Taylor Jenkins said of Ousmane Dieng. \"And there'll be a little kind of get back into a rhythm there after, you know, the surgery, but everyone clear.\" On Tyler Herro: \"Obviously Tyler got knocked in the head, came out fine.\"",
     "at": "2026-11-24T22:48:39+00:00",
@@ -16045,24 +16181,6 @@
     ],
     "text": "Jonathan Isaac has no return timeline for Orlando but has been seen shooting. \"Yeah, progressing well, doing well, ramping up day by day. No timeline, but he's doing well, getting better,\" Magic coach Sean Sweeney said at shootaround before facing Detroit.",
     "at": "2026-11-24T17:50:00+00:00",
-    "url": "https://presserwire.com/nba/availability.html"
-   },
-   {
-    "team": "SAS",
-    "players": [
-     "Luke Kornet"
-    ],
-    "text": "With Victor Wembanyama and two starting guards out against Sacramento, Luke Kornet played more minutes. \"I thought he was phenomenal,\" Spurs coach Mitch Johnson said. \"I thought the people around him were better.\" He added, \"hopefully there's something to build off of.\"",
-    "at": "2026-11-24T07:32:51+00:00",
-    "url": "https://presserwire.com/nba/availability.html"
-   },
-   {
-    "team": "SAC",
-    "players": [
-     "Malik Monk"
-    ],
-    "text": "\"Ankle feeling good. Not too much aching. So yeah, I'm super close,\" Malik Monk said Monday of regaining his explosiveness. With Gabe Vincent added, Monk said he'll get reps at shooting guard, then move to point guard: \"I feel like it'll be way better.\"",
-    "at": "2026-11-24T07:17:18+00:00",
     "url": "https://presserwire.com/nba/availability.html"
    },
    {
@@ -16314,8 +16432,7 @@
    {
     "team": "MIL",
     "players": [
-     "Kyle Kuzma",
-     "Myles Turner"
+     "Kyle Kuzma"
     ],
     "text": "\"Myles and Kuz dealing with just some things that flagged in the last game. You know, anticipate them just day to day. They should be back on Saturday,\" Taylor Jenkins said of Myles Turner and Kyle Kuzma after the Bucks' loss to Portland.",
     "at": "2026-11-20T04:33:00+00:00",
@@ -16418,24 +16535,6 @@
     ],
     "text": "Jaylen Brown on 76ers teammate Tacko Fall, postgame: \"He's been hurt a little bit... we need some more tall people.\" Brown said he'd like to see Fall get an opportunity: \"he just got to stay ready, keep working, keep building off the injury he had.\"",
     "at": "2026-11-18T01:06:18+00:00",
-    "url": "https://presserwire.com/nba/availability.html"
-   },
-   {
-    "team": "OKC",
-    "players": [
-     "Micah Peavy"
-    ],
-    "text": "Micah Peavy \"is doing a great job, but he's a 2-way. And so he can only play 50 games,\" Thunder coach Mark Daigneault said. \"And so like the other night, we give him an inactive night to save a day and then we turn around against Sac and we like throw him in the game.\"",
-    "at": "2026-11-17T23:02:59+00:00",
-    "url": "https://presserwire.com/nba/availability.html"
-   },
-   {
-    "team": "PHX",
-    "players": [
-     "Dejounte Murray"
-    ],
-    "text": "Asked about Dejounte Murray's trade request and absence from the team, Derik Queen said at practice: \"This was my first time going through it, but I just leave it to the front office. Wish DJ the best, wish he was here.\"",
-    "at": "2026-11-17T21:42:52+00:00",
     "url": "https://presserwire.com/nba/availability.html"
    },
    {
@@ -16628,19 +16727,43 @@
     "text": "Asked Friday about De'Aaron Fox and Devin Vassell for the home game against Golden State, Spurs coach Mitch Johnson gave the same answer for both: \"Optimistic. We'll still go through pregame just to make sure, but yeah, in a good place.\"",
     "at": "2026-11-14T02:10:44+00:00",
     "url": "https://presserwire.com/nba/availability.html"
-   },
-   {
-    "team": "LAL",
-    "players": [
-     "Adou Thiero"
-    ],
-    "text": "\"Q was able to do the live part of the Stay Ready game,\" Lakers coach JJ Redick said Friday of Quentin Grimes. On Cameron Carr and Adou Thiero, who have both missed time, Redick said: \"Those guys need reps.\" He said Carr has dealt with wrist and oblique injuries.",
-    "at": "2026-11-13T21:16:43+00:00",
-    "url": "https://presserwire.com/nba/availability.html"
    }
   ]
  },
  "news": [
+  {
+   "id": "nba542378",
+   "player": "Cade Cunningham",
+   "headline": "Ruled out for Saturday",
+   "text": "Cunningham (knee) won't play Saturday against the Celtics.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/cade-cunningham-5336",
+   "at": "2026-12-04T22:19:00+00:00",
+   "team": "DET"
+  },
+  {
+   "id": "nba542376",
+   "player": "Fred VanVleet",
+   "headline": "Good to go for Sunday",
+   "text": "VanVleet (rest) is available for Sunday's game against the Suns, per Varun Shankar of the Houston Chronicle.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/fred-vanvleet-3935",
+   "at": "2026-12-04T20:57:00+00:00",
+   "team": "HOU"
+  },
+  {
+   "id": "nba542374",
+   "player": "Kawhi Leonard",
+   "headline": "Ramping up at practice",
+   "text": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/kawhi-leonard-3195",
+   "at": "2026-12-04T20:43:00+00:00",
+   "team": "TOR"
+  },
   {
    "id": "nba542369",
    "player": "Paolo Banchero",
@@ -17344,61 +17467,6 @@
    "url": "https://www.rotowire.com/basketball/player/aday-mara-6932",
    "at": "2026-12-01T23:43:00+00:00",
    "team": "OKC"
-  },
-  {
-   "id": "nba541939",
-   "player": "Jaime Jaquez",
-   "headline": "Questionable for Wednesday",
-   "text": "Jaquez (ankle) is questionable for Wednesday's game against the Knicks.",
-   "reporter": "",
-   "outlet": "",
-   "url": "https://www.rotowire.com/basketball/player/jaime-jaquez-5960",
-   "at": "2026-12-01T23:17:00+00:00",
-   "team": "MIL"
-  },
-  {
-   "id": "nba541938",
-   "player": "Stephon Castle",
-   "headline": "Sitting versus Toronto",
-   "text": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
-   "reporter": "",
-   "outlet": "",
-   "url": "https://www.rotowire.com/basketball/player/stephon-castle-6250",
-   "at": "2026-12-01T23:16:00+00:00",
-   "team": "SAS"
-  },
-  {
-   "id": "nba541937",
-   "player": "Julian Champagnie",
-   "headline": "Questionable for Wednesday",
-   "text": "Champagnie is questionable for Wednesday's game against the Raptors due to left hamstring tightness.",
-   "reporter": "",
-   "outlet": "",
-   "url": "https://www.rotowire.com/basketball/player/julian-champagnie-5728",
-   "at": "2026-12-01T23:15:00+00:00",
-   "team": "SAS"
-  },
-  {
-   "id": "nba541935",
-   "player": "Dylan Harper",
-   "headline": "Not listed on injury report",
-   "text": "Harper (hip) has been removed from the injury report ahead of Wednesday's game against the Raptors.",
-   "reporter": "",
-   "outlet": "",
-   "url": "https://www.rotowire.com/basketball/player/dylan-harper-6549",
-   "at": "2026-12-01T23:13:00+00:00",
-   "team": "SAS"
-  },
-  {
-   "id": "nba541936",
-   "player": "James Harden",
-   "headline": "Out with illness",
-   "text": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
-   "reporter": "Scott Agness",
-   "outlet": "FieldhouseFiles.com",
-   "url": "https://www.rotowire.com/basketball/player/james-harden-3018",
-   "at": "2026-12-01T23:13:00+00:00",
-   "team": "CLE"
   }
  ],
  "matchup_alerts": [
@@ -18046,18 +18114,6 @@
   },
   {
    "team": "DAL",
-   "player": "Dereck Lively II",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Foot",
-   "upd": "2026-12-01",
-   "until": "2026-12-14",
-   "note": "Expected to be out until at least Dec 14",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Dereck%20Lively%20II"
-  },
-  {
-   "team": "DAL",
    "player": "Tarik Biberovic",
    "src": "CBS",
    "kind": "O",
@@ -18067,6 +18123,18 @@
    "note": "Expected to be out until at least Dec 19",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Tarik%20Biberovic"
+  },
+  {
+   "team": "DAL",
+   "player": "Dereck Lively II",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Foot",
+   "upd": "2026-12-01",
+   "until": "2026-12-14",
+   "note": "Expected to be out until at least Dec 14",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Dereck%20Lively%20II"
   },
   {
    "team": "DAL",
@@ -18094,14 +18162,26 @@
   },
   {
    "team": "DET",
-   "player": "Cade Cunningham",
+   "player": "Ebuka Okorie",
    "src": "CBS",
    "kind": "G",
-   "injury": "Knee",
-   "upd": "2026-12-03",
+   "injury": "Oblique",
+   "upd": "2026-12-04",
    "until": "",
    "note": "",
    "through": "2026-12-06",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Ebuka%20Okorie"
+  },
+  {
+   "team": "DET",
+   "player": "Cade Cunningham",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Knee",
+   "upd": "2026-12-04",
+   "until": "2026-12-13",
+   "note": "Expected to be out until at least Dec 13",
+   "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Cade%20Cunningham"
   },
   {
@@ -18115,18 +18195,6 @@
    "note": "Expected to be out until at least Dec 13",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jalen%20Duren"
-  },
-  {
-   "team": "DET",
-   "player": "Ebuka Okorie",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Oblique",
-   "upd": "2026-11-24",
-   "until": "2026-12-13",
-   "note": "Expected to be out until at least Dec 13",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Ebuka%20Okorie"
   },
   {
    "team": "DET",
@@ -18187,30 +18255,6 @@
    "note": "Expected to be out until at least Jan 2",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jimmy%20Butler"
-  },
-  {
-   "team": "HOU",
-   "player": "Fred VanVleet",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Rest",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "",
-   "through": "2026-12-06",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Fred%20VanVleet"
-  },
-  {
-   "team": "HOU",
-   "player": "Isaiah Crawford",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Knee",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "",
-   "through": "2026-12-06",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Isaiah%20Crawford"
   },
   {
    "team": "IND",
@@ -18274,39 +18318,15 @@
   },
   {
    "team": "LAC",
-   "player": "Darius Garland",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Groin",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "",
-   "through": "2026-12-06",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Darius%20Garland"
-  },
-  {
-   "team": "LAC",
    "player": "Yanic Konan Niederhauser",
    "src": "CBS",
-   "kind": "G",
+   "kind": "O",
    "injury": "Toe",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "",
-   "through": "2026-12-06",
+   "upd": "2026-12-04",
+   "until": "2026-12-10",
+   "note": "Expected to be out until at least Dec 10",
+   "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Yanic%20Konan%20Niederhauser"
-  },
-  {
-   "team": "LAC",
-   "player": "Rui Hachimura",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Hamstring",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "",
-   "through": "2026-12-06",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Rui%20Hachimura"
   },
   {
    "team": "LAC",
@@ -18322,6 +18342,18 @@
   },
   {
    "team": "LAC",
+   "player": "Darius Garland",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Groin",
+   "upd": "2026-12-03",
+   "until": "",
+   "note": "",
+   "through": "2026-12-06",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Darius%20Garland"
+  },
+  {
+   "team": "LAC",
    "player": "Brandon Ingram",
    "src": "CBS",
    "kind": "G",
@@ -18331,6 +18363,18 @@
    "note": "",
    "through": "2026-12-06",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Brandon%20Ingram"
+  },
+  {
+   "team": "LAC",
+   "player": "Rui Hachimura",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Hamstring",
+   "upd": "2026-12-03",
+   "until": "",
+   "note": "",
+   "through": "2026-12-06",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Rui%20Hachimura"
   },
   {
    "team": "LAC",
@@ -18454,18 +18498,6 @@
   },
   {
    "team": "MIN",
-   "player": "LaMelo Ball",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Ankle",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "",
-   "through": "2026-12-06",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=LaMelo%20Ball"
-  },
-  {
-   "team": "MIN",
    "player": "Rudy Gobert",
    "src": "CBS",
    "kind": "G",
@@ -18475,6 +18507,18 @@
    "note": "",
    "through": "2026-12-06",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Rudy%20Gobert"
+  },
+  {
+   "team": "MIN",
+   "player": "LaMelo Ball",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Ankle",
+   "upd": "2026-12-03",
+   "until": "",
+   "note": "",
+   "through": "2026-12-06",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=LaMelo%20Ball"
   },
   {
    "team": "MIN",
@@ -18514,18 +18558,6 @@
   },
   {
    "team": "NOP",
-   "player": "Bennedict Mathurin",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Foot",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "",
-   "through": "2026-12-06",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Bennedict%20Mathurin"
-  },
-  {
-   "team": "NOP",
    "player": "Julian Reese",
    "src": "CBS",
    "kind": "G",
@@ -18538,18 +18570,6 @@
   },
   {
    "team": "NOP",
-   "player": "Jalen Green",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Illness",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "",
-   "through": "2026-12-06",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jalen%20Green"
-  },
-  {
-   "team": "NOP",
    "player": "Herbert Jones",
    "src": "CBS",
    "kind": "G",
@@ -18559,6 +18579,30 @@
    "note": "",
    "through": "2026-12-06",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Herbert%20Jones"
+  },
+  {
+   "team": "NOP",
+   "player": "Bennedict Mathurin",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Foot",
+   "upd": "2026-12-03",
+   "until": "",
+   "note": "",
+   "through": "2026-12-06",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Bennedict%20Mathurin"
+  },
+  {
+   "team": "NOP",
+   "player": "Jalen Green",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Illness",
+   "upd": "2026-12-03",
+   "until": "",
+   "note": "",
+   "through": "2026-12-06",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jalen%20Green"
   },
   {
    "team": "NYK",
@@ -18718,18 +18762,6 @@
   },
   {
    "team": "PHI",
-   "player": "Jaylen Brown",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Hamstring",
-   "upd": "2026-12-03",
-   "until": "2026-12-08",
-   "note": "Expected to be out until at least Dec 8",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jaylen%20Brown"
-  },
-  {
-   "team": "PHI",
    "player": "Dean Wade",
    "src": "CBS",
    "kind": "O",
@@ -18739,6 +18771,18 @@
    "note": "Expected to be out until at least Dec 8",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Dean%20Wade"
+  },
+  {
+   "team": "PHI",
+   "player": "Jaylen Brown",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Hamstring",
+   "upd": "2026-12-03",
+   "until": "2026-12-08",
+   "note": "Expected to be out until at least Dec 8",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jaylen%20Brown"
   },
   {
    "team": "PHI",
@@ -18886,6 +18930,18 @@
   },
   {
    "team": "TOR",
+   "player": "Kawhi Leonard",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Knee",
+   "upd": "2026-12-04",
+   "until": "2026-12-13",
+   "note": "Expected to be out until at least Dec 13",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Kawhi%20Leonard"
+  },
+  {
+   "team": "TOR",
    "player": "Immanuel Quickley",
    "src": "CBS",
    "kind": "G",
@@ -18934,18 +18990,6 @@
   },
   {
    "team": "TOR",
-   "player": "Kawhi Leonard",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Knee",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "",
-   "through": "2026-12-06",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Kawhi%20Leonard"
-  },
-  {
-   "team": "TOR",
    "player": "RJ Barrett",
    "src": "CBS",
    "kind": "O",
@@ -18958,18 +19002,6 @@
   },
   {
    "team": "UTA",
-   "player": "Svi Mykhailiuk",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Calf",
-   "upd": "2026-12-04",
-   "until": "",
-   "note": "",
-   "through": "2026-12-06",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Svi%20Mykhailiuk"
-  },
-  {
-   "team": "UTA",
    "player": "Josh Green",
    "src": "CBS",
    "kind": "G",
@@ -18979,6 +19011,18 @@
    "note": "",
    "through": "2026-12-06",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Josh%20Green"
+  },
+  {
+   "team": "UTA",
+   "player": "Svi Mykhailiuk",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Calf",
+   "upd": "2026-12-04",
+   "until": "",
+   "note": "",
+   "through": "2026-12-06",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Svi%20Mykhailiuk"
   },
   {
    "team": "UTA",
@@ -19190,7 +19234,7 @@
    "src": "Covers",
    "kind": "G",
    "injury": "Leg",
-   "upd": "2026-12-02",
+   "upd": "2026-12-03",
    "until": "",
    "note": "Sasser is Doubtful for Friday's (Dec. 4) game against the Spurs.",
    "through": "2026-12-06",
@@ -19202,7 +19246,7 @@
    "src": "Covers",
    "kind": "G",
    "injury": "Ankle",
-   "upd": "2026-12-02",
+   "upd": "2026-12-03",
    "until": "",
    "note": "Martin is Doubtful for Friday's (Dec. 4) game against the Spurs.",
    "through": "2026-12-06",
@@ -19366,7 +19410,7 @@
   },
   {
    "team": "HOU",
-   "player": "Fred VanVleet",
+   "player": "Fred Vanvleet",
    "src": "Covers",
    "kind": "G",
    "injury": "Knee",
@@ -19600,7 +19644,7 @@
    "injury": "Ankle",
    "upd": "2026-12-03",
    "until": "",
-   "note": "Larsson did not return on Thursday's (Dec. 3) game against the Wizards.",
+   "note": "Larsson did not return to Thursday's (Dec. 3) game against the Wizards.",
    "through": "2026-12-06",
    "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=P.%20Larsson"
   },
@@ -19874,7 +19918,7 @@
    "src": "Covers",
    "kind": "O",
    "injury": "Hamstring",
-   "upd": "2026-12-02",
+   "upd": "2026-12-03",
    "until": "",
    "note": "Wade is Out for Friday's (Dec. 4) game against the Hawks.",
    "through": "",
@@ -19886,7 +19930,7 @@
    "src": "Covers",
    "kind": "O",
    "injury": "Hamstring",
-   "upd": "2026-12-02",
+   "upd": "2026-12-03",
    "until": "",
    "note": "Brown is Out for Friday's (Dec. 4) game against the Hawks.",
    "through": "",
@@ -20434,6 +20478,30 @@
   },
   {
    "team": "DET",
+   "player": "Ebuka Okorie",
+   "src": "ESPN",
+   "kind": "O",
+   "injury": "Left Oblique Strain",
+   "upd": "2026-12-04",
+   "until": "2026-12-05",
+   "note": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
+   "through": "",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Ebuka%20Okorie"
+  },
+  {
+   "team": "DET",
+   "player": "Cade Cunningham",
+   "src": "ESPN",
+   "kind": "O",
+   "injury": "Right Knee",
+   "upd": "2026-12-04",
+   "until": "2026-12-13",
+   "note": "Cunningham (knee) won't play Saturday against the Celtics.",
+   "through": "",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Cade%20Cunningham"
+  },
+  {
+   "team": "DET",
    "player": "Jalen Duren",
    "src": "ESPN",
    "kind": "O",
@@ -20443,30 +20511,6 @@
    "note": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Jalen%20Duren"
-  },
-  {
-   "team": "DET",
-   "player": "Cade Cunningham",
-   "src": "ESPN",
-   "kind": "O",
-   "injury": "Right Knee",
-   "upd": "2026-12-02",
-   "until": "2026-12-05",
-   "note": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
-   "through": "",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Cade%20Cunningham"
-  },
-  {
-   "team": "DET",
-   "player": "Ebuka Okorie",
-   "src": "ESPN",
-   "kind": "O",
-   "injury": "Left Oblique Strain",
-   "upd": "2026-11-24",
-   "until": "2026-12-13",
-   "note": "The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",
-   "through": "",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Ebuka%20Okorie"
   },
   {
    "team": "DET",
@@ -20527,30 +20571,6 @@
    "note": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Jimmy%20Butler%20III"
-  },
-  {
-   "team": "HOU",
-   "player": "Fred VanVleet",
-   "src": "ESPN",
-   "kind": "G",
-   "injury": "Rest",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "VanVleet (rest) is out for Tuesday's game against Toronto.",
-   "through": "2026-12-06",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Fred%20VanVleet"
-  },
-  {
-   "team": "HOU",
-   "player": "Isaiah Crawford",
-   "src": "ESPN",
-   "kind": "G",
-   "injury": "Left Knee",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
-   "through": "2026-12-06",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Isaiah%20Crawford"
   },
   {
    "team": "IND",
@@ -20614,6 +20634,18 @@
   },
   {
    "team": "LAC",
+   "player": "Yanic Konan Niederhauser",
+   "src": "ESPN",
+   "kind": "O",
+   "injury": "Right Toe Soreness",
+   "upd": "2026-12-04",
+   "until": "2026-12-10",
+   "note": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+   "through": "",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Yanic%20Konan%20Niederhauser"
+  },
+  {
+   "team": "LAC",
    "player": "Darius Garland",
    "src": "ESPN",
    "kind": "G",
@@ -20647,18 +20679,6 @@
    "note": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
    "through": "2026-12-06",
    "url": "https://www.espn.com/nba/injuries#:~:text=Rui%20Hachimura"
-  },
-  {
-   "team": "LAC",
-   "player": "Yanic Konan Niederhauser",
-   "src": "ESPN",
-   "kind": "O",
-   "injury": "Right Toe Soreness",
-   "upd": "2026-12-02",
-   "until": "2026-12-06",
-   "note": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
-   "through": "",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Yanic%20Konan%20Niederhauser"
   },
   {
    "team": "LAC",
@@ -21238,6 +21258,18 @@
   },
   {
    "team": "TOR",
+   "player": "Kawhi Leonard",
+   "src": "ESPN",
+   "kind": "O",
+   "injury": "Left Knee Inflammation",
+   "upd": "2026-12-04",
+   "until": "2026-12-13",
+   "note": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+   "through": "",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Kawhi%20Leonard"
+  },
+  {
+   "team": "TOR",
    "player": "Collin Murray-Boyles",
    "src": "ESPN",
    "kind": "G",
@@ -21283,18 +21315,6 @@
    "note": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
    "through": "2026-12-06",
    "url": "https://www.espn.com/nba/injuries#:~:text=Immanuel%20Quickley"
-  },
-  {
-   "team": "TOR",
-   "player": "Kawhi Leonard",
-   "src": "ESPN",
-   "kind": "O",
-   "injury": "Left Knee Inflammation",
-   "upd": "2026-12-02",
-   "until": "2026-12-07",
-   "note": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
-   "through": "",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Kawhi%20Leonard"
   },
   {
    "team": "TOR",
@@ -21633,6 +21653,67 @@
    "at": "2026-12-04T00:00:52+00:00"
   },
   {
+   "team": "DET",
+   "player": "Cade Cunningham",
+   "src": "NBA report",
+   "kind": "O",
+   "injury": "Right Knee Tendinopathy",
+   "upd": "2026-12-05",
+   "until": "",
+   "note": "",
+   "through": "2026-12-05",
+   "url": "https://presserwire.com/nba/games/2026-12-05-boston-celtics-at-detroit-pistons.html",
+   "from": "2026-12-05",
+   "override": true,
+   "at": "2026-12-04T23:30:39+00:00"
+  },
+  {
+   "team": "DET",
+   "player": "Jalen Duren",
+   "src": "NBA report",
+   "kind": "O",
+   "injury": "Right Hamstring Strain, Left Ankle Sprain",
+   "upd": "2026-12-05",
+   "until": "",
+   "note": "",
+   "through": "2026-12-05",
+   "url": "https://presserwire.com/nba/games/2026-12-05-boston-celtics-at-detroit-pistons.html",
+   "from": "2026-12-05",
+   "override": true,
+   "at": "2026-12-04T23:30:39+00:00"
+  },
+  {
+   "team": "DET",
+   "player": "Taurean Prince",
+   "src": "NBA report",
+   "kind": "O",
+   "injury": "Right Knee Arthroscopy",
+   "upd": "2026-12-05",
+   "until": "",
+   "note": "",
+   "through": "2026-12-05",
+   "url": "https://presserwire.com/nba/games/2026-12-05-boston-celtics-at-detroit-pistons.html",
+   "from": "2026-12-05",
+   "override": true,
+   "at": "2026-12-04T23:30:39+00:00"
+  },
+  {
+   "team": "DET",
+   "player": "Ebuka Okorie",
+   "src": "NBA report",
+   "kind": "G",
+   "injury": "Left Oblique Strain",
+   "upd": "2026-12-05",
+   "until": "",
+   "note": "",
+   "through": "2026-12-05",
+   "st": "q",
+   "url": "https://presserwire.com/nba/games/2026-12-05-boston-celtics-at-detroit-pistons.html",
+   "from": "2026-12-05",
+   "override": true,
+   "at": "2026-12-04T23:30:39+00:00"
+  },
+  {
    "team": "PHI",
    "player": "Ariel Hukporti",
    "src": "RotoWire",
@@ -21826,6 +21907,40 @@
    "through": "2026-12-04",
    "st": "out",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=D.%20Lively"
+  },
+  {
+   "team": "DET",
+   "player": "Cade Cunningham",
+   "src": "RotoWire news",
+   "kind": "O",
+   "injury": "",
+   "upd": "2026-12-05",
+   "until": "",
+   "note": "Cunningham (knee) won't play Saturday against the Celtics.",
+   "through": "2026-12-05",
+   "st": "out",
+   "url": "https://www.rotowire.com/basketball/player/cade-cunningham-5336",
+   "from": "2026-12-05",
+   "override": true,
+   "at": "2026-12-04T22:19:00+00:00",
+   "from_news": true
+  },
+  {
+   "team": "HOU",
+   "player": "Fred VanVleet",
+   "src": "RotoWire news",
+   "kind": "G",
+   "injury": "",
+   "upd": "2026-12-06",
+   "until": "",
+   "note": "VanVleet (rest) is available for Sunday's game against the Suns, per Varun Shankar of the Houston Chronicle.",
+   "through": "2026-12-06",
+   "st": "prob",
+   "url": "https://www.rotowire.com/basketball/player/fred-vanvleet-3935",
+   "from": "2026-12-06",
+   "override": true,
+   "at": "2026-12-04T20:57:00+00:00",
+   "from_news": true
   },
   {
    "team": "MIA",
@@ -22404,105 +22519,38 @@
    "override": true,
    "at": "2026-12-01T23:43:00+00:00",
    "from_news": true
-  },
-  {
-   "team": "MIL",
-   "player": "Jaime Jaquez",
-   "src": "RotoWire news",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "Jaquez (ankle) is questionable for Wednesday's game against the Knicks.",
-   "through": "2026-12-02",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/player/jaime-jaquez-5960",
-   "from": "2026-12-02",
-   "override": true,
-   "at": "2026-12-01T23:17:00+00:00",
-   "from_news": true
-  },
-  {
-   "team": "SAS",
-   "player": "Stephon Castle",
-   "src": "RotoWire news",
-   "kind": "O",
-   "injury": "",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
-   "through": "2026-12-02",
-   "st": "out",
-   "url": "https://www.rotowire.com/basketball/player/stephon-castle-6250",
-   "from": "2026-12-02",
-   "override": true,
-   "at": "2026-12-01T23:16:00+00:00",
-   "from_news": true
-  },
-  {
-   "team": "SAS",
-   "player": "Julian Champagnie",
-   "src": "RotoWire news",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "Champagnie is questionable for Wednesday's game against the Raptors due to left hamstring tightness.",
-   "through": "2026-12-02",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/player/julian-champagnie-5728",
-   "from": "2026-12-02",
-   "override": true,
-   "at": "2026-12-01T23:15:00+00:00",
-   "from_news": true
-  },
-  {
-   "team": "CLE",
-   "player": "James Harden",
-   "src": "Scott Agness",
-   "kind": "O",
-   "injury": "",
-   "upd": "2026-12-01",
-   "until": "",
-   "note": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
-   "through": "2026-12-01",
-   "st": "out",
-   "url": "https://www.rotowire.com/basketball/player/james-harden-3018",
-   "from": "2026-12-01",
-   "override": true,
-   "at": "2026-12-01T23:13:00+00:00",
-   "from_news": true
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-04T19:34:49+00:00",
+ "generated_at": "2026-12-04T23:30:40+00:00",
  "sources": {
   "schedule": {
    "ok": true,
    "at": "2026-12-04T19:34:33+00:00",
-   "count": 1226
+   "count": 1226,
+   "reused": true
   },
   "espn_depth": {
    "ok": true,
-   "at": "2026-12-04T19:34:45+00:00",
+   "at": "2026-12-04T23:30:37+00:00",
    "teams": 30
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-04T19:34:46+00:00",
+   "at": "2026-12-04T23:30:37+00:00",
    "teams": 4,
    "injuries": 15
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-04T19:34:46+00:00",
+   "at": "2026-12-04T23:30:38+00:00",
    "teams": 4,
    "verified": 0,
    "used": []
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-04T19:34:47+00:00",
+   "at": "2026-12-04T23:30:38+00:00",
    "current_players": 490,
    "last_players": 582
   },
@@ -22512,18 +22560,18 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-04T19:34:47+00:00",
-   "count": 99
+   "at": "2026-12-04T23:30:38+00:00",
+   "count": 97
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-04T19:34:47+00:00",
+   "at": "2026-12-04T23:30:38+00:00",
    "count": 96
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-04T19:34:47+00:00",
-   "count": 101
+   "at": "2026-12-04T23:30:38+00:00",
+   "count": 99
   },
   "x": {
    "ok": null,
@@ -22531,40 +22579,40 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-04T19:34:48+00:00",
+   "at": "2026-12-04T23:30:39+00:00",
    "players": 41,
-   "read_at": "2026-12-04T19:34:47+00:00",
+   "read_at": "2026-12-04T23:30:38+00:00",
    "saved_for_history": 46
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-04T19:34:48+00:00",
+   "at": "2026-12-04T23:30:39+00:00",
    "players": 22,
-   "read_at": "2026-12-04T19:34:48+00:00"
+   "read_at": "2026-12-04T23:30:39+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-04T19:34:49+00:00",
+   "at": "2026-12-04T23:30:39+00:00",
    "players": 10,
-   "read_at": "2026-12-04T19:34:48+00:00"
+   "read_at": "2026-12-04T23:30:39+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-04T19:34:49+00:00",
+   "at": "2026-12-04T23:30:39+00:00",
    "games": 2,
-   "read_at": "2026-12-04T19:34:49+00:00"
+   "read_at": "2026-12-04T23:30:39+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-04T19:34:49+00:00",
-   "injuries": 15,
-   "notes": 148,
-   "read_at": "2026-12-04T19:34:49+00:00"
+   "at": "2026-12-04T23:30:40+00:00",
+   "injuries": 19,
+   "notes": 151,
+   "read_at": "2026-12-04T23:30:39+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-04T19:34:49+00:00",
-   "count": 69
+   "at": "2026-12-04T23:30:40+00:00",
+   "count": 67
   }
  }
 }
