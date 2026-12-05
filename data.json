@@ -14286,7 +14286,7 @@
  },
  "expected_minutes": {},
  "sportsline": {
-  "read_at": "2026-12-05T01:37:15+00:00",
+  "read_at": "2026-12-05T02:00:00+00:00",
   "date": "2026-12-04",
   "players": [
    {
@@ -14538,7 +14538,7 @@
   ]
  },
  "rotowire_minutes": {
-  "read_at": "2026-12-05T01:37:15+00:00",
+  "read_at": "2026-12-05T02:00:01+00:00",
   "date": "2026-12-04",
   "players": [
    {
@@ -14654,7 +14654,7 @@
   ]
  },
  "fantasypros": {
-  "read_at": "2026-12-05T01:37:16+00:00",
+  "read_at": "2026-12-05T02:00:01+00:00",
   "date": "2026-12-04",
   "players": [
    {
@@ -14711,7 +14711,7 @@
  },
  "expected_mix": {
   "date": "2026-12-04",
-  "read_at": "2026-12-05T01:37:16+00:00",
+  "read_at": "2026-12-05T02:00:01+00:00",
   "players": [
    {
     "player": "Tyrese Maxey",
@@ -15012,7 +15012,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-05T01:37:16+00:00",
+  "read_at": "2026-12-05T02:00:01+00:00",
   "date": "2026-12-04",
   "games": {
    "SAS@DAL": {
@@ -15034,7 +15034,7 @@
   }
  },
  "presserwire": {
-  "read_at": "2026-12-05T01:37:16+00:00",
+  "read_at": "2026-12-05T02:00:02+00:00",
   "injuries": [
    {
     "team": "ATL",
@@ -15098,6 +15098,21 @@
    },
    {
     "team": "DAL",
+    "player": "Caleb Martin",
+    "src": "NBA report",
+    "kind": "O",
+    "injury": "Left Ankle Sprain",
+    "upd": "2026-12-04",
+    "until": "",
+    "note": "",
+    "through": "2026-12-04",
+    "url": "https://presserwire.com/nba/games/2026-12-04-san-antonio-spurs-at-dallas-mavericks.html",
+    "from": "2026-12-04",
+    "override": true,
+    "at": "2026-12-05T02:00:02+00:00"
+   },
+   {
+    "team": "DAL",
     "player": "Dereck Lively II",
     "src": "NBA report",
     "kind": "O",
@@ -15110,6 +15125,21 @@
     "from": "2026-12-04",
     "override": true,
     "at": "2026-12-04T00:00:52+00:00"
+   },
+   {
+    "team": "DAL",
+    "player": "Marcus Sasser",
+    "src": "NBA report",
+    "kind": "O",
+    "injury": "Left Tibialis Posterior Tendinopathy",
+    "upd": "2026-12-04",
+    "until": "",
+    "note": "",
+    "through": "2026-12-04",
+    "url": "https://presserwire.com/nba/games/2026-12-04-san-antonio-spurs-at-dallas-mavericks.html",
+    "from": "2026-12-04",
+    "override": true,
+    "at": "2026-12-05T02:00:02+00:00"
    },
    {
     "team": "DAL",
@@ -15143,51 +15173,19 @@
    },
    {
     "team": "DAL",
-    "player": "Caleb Martin",
-    "src": "NBA report",
-    "kind": "G",
-    "injury": "Left Ankle Sprain",
-    "upd": "2026-12-04",
-    "until": "",
-    "note": "",
-    "through": "2026-12-04",
-    "st": "doubt",
-    "url": "https://presserwire.com/nba/games/2026-12-04-san-antonio-spurs-at-dallas-mavericks.html",
-    "from": "2026-12-04",
-    "override": true,
-    "at": "2026-12-04T00:00:52+00:00"
-   },
-   {
-    "team": "DAL",
-    "player": "Marcus Sasser",
-    "src": "NBA report",
-    "kind": "G",
-    "injury": "Left Tibialis Posterior Tendinopathy",
-    "upd": "2026-12-04",
-    "until": "",
-    "note": "",
-    "through": "2026-12-04",
-    "st": "doubt",
-    "url": "https://presserwire.com/nba/games/2026-12-04-san-antonio-spurs-at-dallas-mavericks.html",
-    "from": "2026-12-04",
-    "override": true,
-    "at": "2026-12-04T00:00:52+00:00"
-   },
-   {
-    "team": "DAL",
     "player": "Tobi Lawal",
     "src": "NBA report",
     "kind": "G",
-    "injury": "Right Groin Strain Team Qs played 16/27",
+    "injury": "Right Groin Strain",
     "upd": "2026-12-04",
     "until": "",
     "note": "",
     "through": "2026-12-04",
-    "st": "q",
+    "st": "avail",
     "url": "https://presserwire.com/nba/games/2026-12-04-san-antonio-spurs-at-dallas-mavericks.html",
     "from": "2026-12-04",
     "override": true,
-    "at": "2026-12-04T00:00:52+00:00"
+    "at": "2026-12-05T02:00:02+00:00"
    },
    {
     "team": "PHI",
@@ -17587,39 +17585,6 @@
    "url": "https://www.rotowire.com/basketball/player/deni-avdija-5152",
    "at": "2026-12-02T02:20:00+00:00",
    "team": "POR"
-  },
-  {
-   "id": "nba541968",
-   "player": "De'Anthony Melton",
-   "headline": "Cleared to play Tuesday",
-   "text": "Melton (ankle) is listed as available for Tuesday's game versus the Jazz.",
-   "reporter": "",
-   "outlet": "",
-   "url": "https://www.rotowire.com/basketball/player/deanthony-melton-4368",
-   "at": "2026-12-02T01:55:00+00:00",
-   "team": "GSW"
-  },
-  {
-   "id": "nba541966",
-   "player": "Brandin Podziemski",
-   "headline": "Available to play",
-   "text": "Podziemski (knee) is available for Tuesday's game against the Jazz.",
-   "reporter": "",
-   "outlet": "",
-   "url": "https://www.rotowire.com/basketball/player/brandin-podziemski-5889",
-   "at": "2026-12-02T01:50:00+00:00",
-   "team": "GSW"
-  },
-  {
-   "id": "nba541965",
-   "player": "Tyrese Haliburton",
-   "headline": "Won't play second half Tuesday",
-   "text": "Haliburton won't play the second half of Tuesday's game against the Cavs, Alex Golden of SI.com reports.",
-   "reporter": "Alex Golden",
-   "outlet": "SI.com",
-   "url": "https://www.rotowire.com/basketball/player/tyrese-haliburton-5114",
-   "at": "2026-12-02T01:41:00+00:00",
-   "team": "IND"
   }
  ],
  "matchup_alerts": [
@@ -20393,12 +20358,12 @@
    "team": "ATL",
    "player": "Luguentz Dort",
    "src": "ESPN",
-   "kind": "G",
+   "kind": "O",
    "injury": "Left Shoulder Bruise",
    "upd": "2026-12-05",
-   "until": "",
-   "note": "Dort is questionable to return to Friday's game against the 76ers due to a left shoulder contusion, Kevin Chouinard of the Hawks' official site reports.",
-   "through": "2026-12-06",
+   "until": "2026-12-12",
+   "note": "Dort (shoulder) won't return to Friday's game against the 76ers.",
+   "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Luguentz%20Dort"
   },
   {
@@ -20561,37 +20526,25 @@
    "team": "DAL",
    "player": "Marcus Sasser",
    "src": "ESPN",
-   "kind": "G",
+   "kind": "O",
    "injury": "Left Leg",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
-   "through": "2026-12-06",
+   "upd": "2026-12-05",
+   "until": "2026-12-14",
+   "note": "Sasser (leg) won't play Friday against the Spurs.",
+   "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Marcus%20Sasser"
   },
   {
    "team": "DAL",
    "player": "Caleb Martin",
    "src": "ESPN",
-   "kind": "G",
-   "injury": "Left Ankle Sprain",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
-   "through": "2026-12-06",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Caleb%20Martin"
-  },
-  {
-   "team": "DAL",
-   "player": "Tobi Lawal",
-   "src": "ESPN",
    "kind": "O",
-   "injury": "Right Groin Strain",
-   "upd": "2026-12-03",
-   "until": "2026-12-04",
-   "note": "Lawal (groin) is questionable for Friday's game against San Antonio.",
+   "injury": "Left Ankle Sprain",
+   "upd": "2026-12-05",
+   "until": "2026-12-14",
+   "note": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
    "through": "",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Tobi%20Lawal"
+   "url": "https://www.espn.com/nba/injuries#:~:text=Caleb%20Martin"
   },
   {
    "team": "DAL",
@@ -21663,6 +21616,21 @@
   },
   {
    "team": "DAL",
+   "player": "Caleb Martin",
+   "src": "NBA report",
+   "kind": "O",
+   "injury": "Left Ankle Sprain",
+   "upd": "2026-12-04",
+   "until": "",
+   "note": "",
+   "through": "2026-12-04",
+   "url": "https://presserwire.com/nba/games/2026-12-04-san-antonio-spurs-at-dallas-mavericks.html",
+   "from": "2026-12-04",
+   "override": true,
+   "at": "2026-12-05T02:00:02+00:00"
+  },
+  {
+   "team": "DAL",
    "player": "Dereck Lively II",
    "src": "NBA report",
    "kind": "O",
@@ -21675,6 +21643,21 @@
    "from": "2026-12-04",
    "override": true,
    "at": "2026-12-04T00:00:52+00:00"
+  },
+  {
+   "team": "DAL",
+   "player": "Marcus Sasser",
+   "src": "NBA report",
+   "kind": "O",
+   "injury": "Left Tibialis Posterior Tendinopathy",
+   "upd": "2026-12-04",
+   "until": "",
+   "note": "",
+   "through": "2026-12-04",
+   "url": "https://presserwire.com/nba/games/2026-12-04-san-antonio-spurs-at-dallas-mavericks.html",
+   "from": "2026-12-04",
+   "override": true,
+   "at": "2026-12-05T02:00:02+00:00"
   },
   {
    "team": "DAL",
@@ -21708,51 +21691,19 @@
   },
   {
    "team": "DAL",
-   "player": "Caleb Martin",
-   "src": "NBA report",
-   "kind": "G",
-   "injury": "Left Ankle Sprain",
-   "upd": "2026-12-04",
-   "until": "",
-   "note": "",
-   "through": "2026-12-04",
-   "st": "doubt",
-   "url": "https://presserwire.com/nba/games/2026-12-04-san-antonio-spurs-at-dallas-mavericks.html",
-   "from": "2026-12-04",
-   "override": true,
-   "at": "2026-12-04T00:00:52+00:00"
-  },
-  {
-   "team": "DAL",
-   "player": "Marcus Sasser",
-   "src": "NBA report",
-   "kind": "G",
-   "injury": "Left Tibialis Posterior Tendinopathy",
-   "upd": "2026-12-04",
-   "until": "",
-   "note": "",
-   "through": "2026-12-04",
-   "st": "doubt",
-   "url": "https://presserwire.com/nba/games/2026-12-04-san-antonio-spurs-at-dallas-mavericks.html",
-   "from": "2026-12-04",
-   "override": true,
-   "at": "2026-12-04T00:00:52+00:00"
-  },
-  {
-   "team": "DAL",
    "player": "Tobi Lawal",
    "src": "NBA report",
    "kind": "G",
-   "injury": "Right Groin Strain Team Qs played 16/27",
+   "injury": "Right Groin Strain",
    "upd": "2026-12-04",
    "until": "",
    "note": "",
    "through": "2026-12-04",
-   "st": "q",
+   "st": "avail",
    "url": "https://presserwire.com/nba/games/2026-12-04-san-antonio-spurs-at-dallas-mavericks.html",
    "from": "2026-12-04",
    "override": true,
-   "at": "2026-12-04T00:00:52+00:00"
+   "at": "2026-12-05T02:00:02+00:00"
   },
   {
    "team": "PHI",
@@ -22189,45 +22140,6 @@
   },
   {
    "team": "DAL",
-   "player": "Tobi Lawal",
-   "src": "RotoWire",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-04",
-   "until": "",
-   "note": "RotoWire tag: Ques",
-   "through": "2026-12-04",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=T.%20Lawal"
-  },
-  {
-   "team": "DAL",
-   "player": "Caleb Martin",
-   "src": "RotoWire",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-04",
-   "until": "",
-   "note": "RotoWire tag: Doubt",
-   "through": "2026-12-04",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=C.%20Martin"
-  },
-  {
-   "team": "DAL",
-   "player": "Marcus Sasser",
-   "src": "RotoWire",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-04",
-   "until": "",
-   "note": "RotoWire tag: Doubt",
-   "through": "2026-12-04",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=M.%20Sasser"
-  },
-  {
-   "team": "DAL",
    "player": "Tarik Biberovic",
    "src": "RotoWire",
    "kind": "O",
@@ -22264,6 +22176,32 @@
    "through": "2026-12-04",
    "st": "out",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=D.%20Lively"
+  },
+  {
+   "team": "DAL",
+   "player": "Caleb Martin",
+   "src": "RotoWire",
+   "kind": "O",
+   "injury": "",
+   "upd": "2026-12-04",
+   "until": "",
+   "note": "RotoWire tag: Out",
+   "through": "2026-12-04",
+   "st": "out",
+   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=C.%20Martin"
+  },
+  {
+   "team": "DAL",
+   "player": "Marcus Sasser",
+   "src": "RotoWire",
+   "kind": "O",
+   "injury": "",
+   "upd": "2026-12-04",
+   "until": "",
+   "note": "RotoWire tag: Out",
+   "through": "2026-12-04",
+   "st": "out",
+   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=M.%20Sasser"
   },
   {
    "team": "ATL",
@@ -22842,66 +22780,16 @@
    "override": true,
    "at": "2026-12-02T22:34:00+00:00",
    "from_news": true
-  },
-  {
-   "team": "GSW",
-   "player": "De'Anthony Melton",
-   "src": "RotoWire news",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-01",
-   "until": "",
-   "note": "Melton (ankle) is listed as available for Tuesday's game versus the Jazz.",
-   "through": "2026-12-01",
-   "st": "prob",
-   "url": "https://www.rotowire.com/basketball/player/deanthony-melton-4368",
-   "from": "2026-12-01",
-   "override": true,
-   "at": "2026-12-02T01:55:00+00:00",
-   "from_news": true
-  },
-  {
-   "team": "GSW",
-   "player": "Brandin Podziemski",
-   "src": "RotoWire news",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-01",
-   "until": "",
-   "note": "Podziemski (knee) is available for Tuesday's game against the Jazz.",
-   "through": "2026-12-01",
-   "st": "prob",
-   "url": "https://www.rotowire.com/basketball/player/brandin-podziemski-5889",
-   "from": "2026-12-01",
-   "override": true,
-   "at": "2026-12-02T01:50:00+00:00",
-   "from_news": true
-  },
-  {
-   "team": "IND",
-   "player": "Tyrese Haliburton",
-   "src": "Alex Golden",
-   "kind": "O",
-   "injury": "",
-   "upd": "2026-12-01",
-   "until": "",
-   "note": "Haliburton won't play the second half of Tuesday's game against the Cavs, Alex Golden of SI.com reports.",
-   "through": "2026-12-01",
-   "st": "out",
-   "url": "https://www.rotowire.com/basketball/player/tyrese-haliburton-5114",
-   "from": "2026-12-01",
-   "override": true,
-   "at": "2026-12-02T01:41:00+00:00",
-   "from_news": true
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-05T01:37:17+00:00",
+ "generated_at": "2026-12-05T02:00:02+00:00",
  "sources": {
   "schedule": {
    "ok": true,
    "at": "2026-12-05T01:37:13+00:00",
-   "count": 1226
+   "count": 1226,
+   "reused": true
   },
   "espn_depth": {
    "ok": true,
@@ -22911,20 +22799,20 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-05T01:37:14+00:00",
+   "at": "2026-12-05T01:59:59+00:00",
    "teams": 4,
-   "injuries": 16
+   "injuries": 15
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-05T01:37:14+00:00",
+   "at": "2026-12-05T02:00:00+00:00",
    "teams": 4,
    "verified": 2,
    "used": []
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-05T01:37:14+00:00",
+   "at": "2026-12-05T02:00:00+00:00",
    "current_players": 490,
    "last_players": 582
   },
@@ -22934,18 +22822,18 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-05T01:37:15+00:00",
+   "at": "2026-12-05T02:00:00+00:00",
    "count": 97
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-05T01:37:15+00:00",
+   "at": "2026-12-05T02:00:00+00:00",
    "count": 96
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-05T01:37:15+00:00",
-   "count": 101
+   "at": "2026-12-05T02:00:00+00:00",
+   "count": 100
   },
   "x": {
    "ok": null,
@@ -22953,40 +22841,40 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-05T01:37:15+00:00",
+   "at": "2026-12-05T02:00:01+00:00",
    "players": 41,
-   "read_at": "2026-12-05T01:37:15+00:00",
+   "read_at": "2026-12-05T02:00:00+00:00",
    "saved_for_history": 23
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-05T01:37:16+00:00",
+   "at": "2026-12-05T02:00:01+00:00",
    "players": 22,
-   "read_at": "2026-12-05T01:37:15+00:00"
+   "read_at": "2026-12-05T02:00:01+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-05T01:37:16+00:00",
+   "at": "2026-12-05T02:00:01+00:00",
    "players": 10,
-   "read_at": "2026-12-05T01:37:16+00:00"
+   "read_at": "2026-12-05T02:00:01+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-05T01:37:16+00:00",
+   "at": "2026-12-05T02:00:02+00:00",
    "games": 1,
-   "read_at": "2026-12-05T01:37:16+00:00"
+   "read_at": "2026-12-05T02:00:01+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-05T01:37:17+00:00",
+   "at": "2026-12-05T02:00:02+00:00",
    "injuries": 30,
    "notes": 153,
-   "read_at": "2026-12-05T01:37:16+00:00"
+   "read_at": "2026-12-05T02:00:02+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-05T01:37:17+00:00",
-   "count": 65
+   "at": "2026-12-05T02:00:02+00:00",
+   "count": 62
   }
  }
 }
