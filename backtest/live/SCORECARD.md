@@ -2,34 +2,36 @@
 
 Gain = 1+ minutes above the player's last-10-game average. Weights: last game x1, coach's-decision benchings x1. Picks lock at tip-off.
 
-**290 team-games scored** (2026-10-20 to 2026-11-29)
+**292 team-games scored** (2026-10-20 to 2026-12-04)
 
 | | #1 pick gained minutes |
 |---|---|
-| Model | 59.7% |
-| Next man up (same position) | 41.4% |
+| Model | 59.2% |
+| Next man up (same position) | 41.1% |
 | Random teammate | 40.0% |
 
-Model top 3: 56.6% gained. Rank correlation: 0.35.
+Model top 3: 56.4% gained. Rank correlation: 0.35.
 
 | Model's confidence | Games | #1 pick gained |
 |---|---|---|
 | high | 63 | 71.4% |
-| medium-high | 62 | 77.4% |
+| medium-high | 63 | 76.2% |
 | medium-low | 63 | 47.6% |
-| low | 102 | 49.0% |
+| low | 103 | 48.5% |
 
 ## Latest
 
 | Date | Team | Out | #1 pick (change) | Hit | Confidence |
 |---|---|---|---|---|---|
-| 2026-11-29 | POR | Damian Lillard (30) | Jrue Holiday (+5) | yes | low |
-| 2026-11-29 | NOP | Bennedict Mathurin (15); Dejounte Murray (31); Zion Williamson (33) | Yves Missi (-13) | no | medium-low |
-| 2026-11-29 | TOR | RJ Barrett (35) | Allen Graves (+1) | yes | medium-high |
+| 2026-12-04 | PHI | Jaylen Brown (31); Dean Wade (26) | Justin Edwards (-8) | no | medium-high |
+| 2026-12-04 | ATL | CJ McCollum (26) | Luguentz Dort (-21) | no | low |
 | 2026-11-29 | NYK | Josh Hart (30) | Landry Shamet (-2) | no | medium-low |
-| 2026-11-29 | ATL | Jock Landale (15); CJ McCollum (26) | Luguentz Dort (+3) | yes | low |
 | 2026-11-29 | DET | Cade Cunningham (35); Taurean Prince (22); Duncan Robinson (31) | Isaiah Joe (+13) | yes | high |
+| 2026-11-29 | ATL | Jock Landale (15); CJ McCollum (26) | Luguentz Dort (+3) | yes | low |
 | 2026-11-29 | UTA | Svi Mykhailiuk (25) | Mo Bamba (-19) | no | low |
+| 2026-11-29 | TOR | RJ Barrett (35) | Allen Graves (+1) | yes | medium-high |
+| 2026-11-29 | NOP | Bennedict Mathurin (15); Dejounte Murray (31); Zion Williamson (33) | Yves Missi (-13) | no | medium-low |
+| 2026-11-29 | POR | Damian Lillard (30) | Jrue Holiday (+5) | yes | low |
 | 2026-11-28 | CHA | Kon Knueppel (29); Dennis Schroder (29) | Christian Anderson (-1) | no | low |
 | 2026-11-28 | BKN | Nolan Traore (24); Moritz Wagner (16) | Mikel Brown Jr. (+2) | yes | low |
 | 2026-11-28 | WAS | Anthony Davis (35) | Khris Middleton (-8) | no | medium-low |
@@ -37,14 +39,12 @@ Model top 3: 56.6% gained. Rank correlation: 0.35.
 | 2026-11-27 | TOR | RJ Barrett (35) | Allen Graves (+13) | yes | medium-high |
 | 2026-11-27 | NYK | OG Anunoby (34); Miles McBride (16) | Jose Alvarado (+4) | yes | medium-high |
 | 2026-11-27 | DET | Cade Cunningham (35); Taurean Prince (22); Duncan Robinson (31) | Isaiah Joe (+8) | yes | high |
-| 2026-11-27 | BKN | Nolan Traore (24); Moritz Wagner (16) | Julius Randle (-2) | no | low |
 | 2026-11-27 | PHI | Jaylen Brown (31) | Kentavious Caldwell-Pope (-4) | no | low |
+| 2026-11-27 | BKN | Nolan Traore (24); Moritz Wagner (16) | Julius Randle (-2) | no | low |
 | 2026-11-27 | ATL | Jock Landale (15); CJ McCollum (26) | Dyson Daniels (+3) | yes | low |
+| 2026-11-27 | BOS | Mitchell Robinson (16) | Jayson Tatum (+4) | yes | low |
 | 2026-11-27 | MEM | Cameron Boozer (31); Jerami Grant (21) | Kris Murray (+16) | yes | high |
 | 2026-11-27 | MIN | LaMelo Ball (30); Jaylen Clark (16) | Ayo Dosunmu (+4) | yes | low |
-| 2026-11-27 | BOS | Mitchell Robinson (16) | Jayson Tatum (+4) | yes | low |
-| 2026-11-25 | MIN | Jaylen Clark (16) | Terrence Shannon Jr. (-3) | no | low |
-| 2026-11-25 | CHA | Grayson Allen (27); Ryan Kalkbrenner (18); Kon Knueppel (29); Dennis Schroder (29) | Coby White (+4) | yes | medium-high |
-| 2026-11-25 | CHI | Norman Powell (30); Jalen Smith (26); Caleb Wilson (31) | Buddy Hield (+6) | yes | medium-high |
-| 2026-11-25 | NYK | OG Anunoby (34); Miles McBride (16) | Jose Alvarado (+8) | yes | medium-high |
-| 2026-11-25 | CLE | Evan Mobley (32) | Jarrett Allen (+6) | yes | low |
+| 2026-11-25 | BKN | Nolan Traore (24) | Mikel Brown Jr. (-1) | no | low |
+| 2026-11-25 | MEM | Cameron Boozer (31); Jerami Grant (21) | Kris Murray (+21) | yes | high |
+| 2026-11-25 | OKC | Aday Mara (25); Nikola Topic (16); Jaylin Williams (17) | Isaiah Hartenstein (+5) | yes | low |
