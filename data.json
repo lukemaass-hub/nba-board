@@ -8802,7 +8802,7 @@
    "time": "19:30",
    "vs": "DET",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8810,28 +8810,29 @@
     },
     {
      "pos": "SG",
-     "name": "Hugo Gonzalez"
+     "name": "Jordan Walsh"
     },
     {
      "pos": "SF",
-     "name": "Jayson Tatum"
+     "name": "Paul George"
     },
     {
      "pos": "PF",
-     "name": "Paul George"
+     "name": "Jayson Tatum"
     },
     {
      "pos": "C",
      "name": "Neemias Queta"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "DET": {
    "date": "2026-12-05",
    "time": "19:30",
    "vs": "BOS",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8853,7 +8854,8 @@
      "pos": "C",
      "name": "John Collins"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "MEM": {
    "date": "2026-12-05",
@@ -15031,7 +15033,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-06T00:00:36+00:00",
+  "read_at": "2026-12-06T00:12:50+00:00",
   "date": "2026-12-05",
   "games": {
    "BOS@DET": {
@@ -17249,28 +17251,6 @@
    "url": "https://www.rotowire.com/basketball/player/trey-murphy-5401",
    "at": "2026-12-03T00:17:00+00:00",
    "team": "NOP"
-  },
-  {
-   "id": "nba542129",
-   "player": "Yves Missi",
-   "headline": "Available Wednesday",
-   "text": "Missi (knee) will play in Wednesday's game against the Lakers.",
-   "reporter": "",
-   "outlet": "",
-   "url": "https://www.rotowire.com/basketball/player/yves-missi-6268",
-   "at": "2026-12-03T00:11:00+00:00",
-   "team": "NOP"
-  },
-  {
-   "id": "nba542128",
-   "player": "Julian Champagnie",
-   "headline": "Good to go vs. Raptors",
-   "text": "Champagnie (hamstring) is available for Wednesday's game against the Raptors, Paul Garcia of ProjectSpurs.com reports.",
-   "reporter": "Paul Garcia",
-   "outlet": "ProjectSpurs.com",
-   "url": "https://www.rotowire.com/basketball/player/julian-champagnie-5728",
-   "at": "2026-12-03T00:08:00+00:00",
-   "team": "SAS"
   }
  ],
  "matchup_alerts": [
@@ -19094,18 +19074,6 @@
   },
   {
    "team": "DET",
-   "player": "Ebuka Okorie",
-   "src": "Covers",
-   "kind": "G",
-   "injury": "Oblique",
-   "upd": "2026-12-04",
-   "until": "",
-   "note": "Okorie is Questionable for Saturday's (Dec. 5) game against the Celtics.",
-   "through": "2026-12-07",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=E.%20Okorie"
-  },
-  {
-   "team": "DET",
    "player": "Jalen Duren",
    "src": "Covers",
    "kind": "O",
@@ -19874,18 +19842,6 @@
   },
   {
    "team": "TOR",
-   "player": "Scottie Barnes",
-   "src": "Covers",
-   "kind": "G",
-   "injury": "Knee",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "Barnes did not play on Wednesday's (Dec. 2) game against the Spurs.",
-   "through": "2026-12-07",
-   "url": "https://www.covers.com/sport/basketball/nba/injuries#:~:text=S.%20Barnes"
-  },
-  {
-   "team": "TOR",
    "player": "Collin Murray Boyles",
    "src": "Covers",
    "kind": "G",
@@ -20574,23 +20530,11 @@
    "src": "ESPN",
    "kind": "O",
    "injury": "Coach's Decision",
-   "upd": "2026-12-03",
+   "upd": "2026-12-05",
    "until": "2026-12-06",
-   "note": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
+   "note": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Kasparas%20Jakucionis"
-  },
-  {
-   "team": "MIL",
-   "player": "Cormac Ryan",
-   "src": "ESPN",
-   "kind": "G",
-   "injury": "Left Ankle Soreness",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
-   "through": "2026-12-07",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Cormac%20Ryan"
   },
   {
    "team": "MIL",
@@ -21067,7 +21011,7 @@
    "kind": "O",
    "injury": "Left Calf Strain",
    "upd": "2026-12-03",
-   "until": "2026-12-06",
+   "until": "2026-12-10",
    "note": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Svi%20Mykhailiuk"
@@ -22049,44 +21993,10 @@
    "override": true,
    "at": "2026-12-03T00:17:00+00:00",
    "from_news": true
-  },
-  {
-   "team": "NOP",
-   "player": "Yves Missi",
-   "src": "RotoWire news",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "Missi (knee) will play in Wednesday's game against the Lakers.",
-   "through": "2026-12-02",
-   "st": "prob",
-   "url": "https://www.rotowire.com/basketball/player/yves-missi-6268",
-   "from": "2026-12-02",
-   "override": true,
-   "at": "2026-12-03T00:11:00+00:00",
-   "from_news": true
-  },
-  {
-   "team": "SAS",
-   "player": "Julian Champagnie",
-   "src": "Paul Garcia",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "Champagnie (hamstring) is available for Wednesday's game against the Raptors, Paul Garcia of ProjectSpurs.com reports.",
-   "through": "2026-12-02",
-   "st": "prob",
-   "url": "https://www.rotowire.com/basketball/player/julian-champagnie-5728",
-   "from": "2026-12-02",
-   "override": true,
-   "at": "2026-12-03T00:08:00+00:00",
-   "from_news": true
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-06T00:00:37+00:00",
+ "generated_at": "2026-12-06T00:12:50+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -22097,24 +22007,28 @@
   "espn_depth": {
    "ok": true,
    "at": "2026-12-06T00:00:33+00:00",
-   "teams": 30
+   "teams": 30,
+   "reused": true
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-06T00:00:33+00:00",
+   "at": "2026-12-06T00:12:49+00:00",
    "teams": 4,
    "injuries": 12
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-06T00:00:34+00:00",
+   "at": "2026-12-06T00:12:49+00:00",
    "teams": 4,
-   "verified": 0,
-   "used": []
+   "verified": 2,
+   "used": [
+    "BOS",
+    "DET"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-06T00:00:35+00:00",
+   "at": "2026-12-06T00:12:49+00:00",
    "current_players": 490,
    "last_players": 582
   },
@@ -22124,18 +22038,18 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-06T00:00:35+00:00",
+   "at": "2026-12-06T00:12:50+00:00",
    "count": 94
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-06T00:00:35+00:00",
-   "count": 97
+   "at": "2026-12-06T00:12:50+00:00",
+   "count": 95
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-06T00:00:35+00:00",
-   "count": 95
+   "at": "2026-12-06T00:12:50+00:00",
+   "count": 94
   },
   "x": {
    "ok": null,
@@ -22143,40 +22057,40 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-06T00:00:36+00:00",
+   "at": "2026-12-06T00:12:50+00:00",
    "players": 41,
    "read_at": "2026-12-06T00:00:35+00:00",
    "saved_for_history": 47
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-06T00:00:36+00:00",
+   "at": "2026-12-06T00:12:50+00:00",
    "players": 25,
    "read_at": "2026-12-06T00:00:36+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-06T00:00:36+00:00",
+   "at": "2026-12-06T00:12:50+00:00",
    "players": 10,
    "read_at": "2026-12-06T00:00:36+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-06T00:00:37+00:00",
+   "at": "2026-12-06T00:12:50+00:00",
    "games": 2,
-   "read_at": "2026-12-06T00:00:36+00:00"
+   "read_at": "2026-12-06T00:12:50+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-06T00:00:37+00:00",
+   "at": "2026-12-06T00:12:50+00:00",
    "injuries": 15,
    "notes": 151,
    "read_at": "2026-12-06T00:00:37+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-06T00:00:37+00:00",
-   "count": 53
+   "at": "2026-12-06T00:12:50+00:00",
+   "count": 51
   }
  }
 }
