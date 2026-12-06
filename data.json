@@ -14286,7 +14286,7 @@
  },
  "expected_minutes": {},
  "sportsline": {
-  "read_at": "2026-12-06T02:13:24+00:00",
+  "read_at": "2026-12-06T02:30:01+00:00",
   "date": "2026-12-05",
   "players": [
    {
@@ -14538,7 +14538,7 @@
   ]
  },
  "rotowire_minutes": {
-  "read_at": "2026-12-06T02:13:24+00:00",
+  "read_at": "2026-12-06T02:30:02+00:00",
   "date": "2026-12-05",
   "players": [
    {
@@ -14669,7 +14669,7 @@
   ]
  },
  "fantasypros": {
-  "read_at": "2026-12-06T02:13:25+00:00",
+  "read_at": "2026-12-06T02:30:03+00:00",
   "date": "2026-12-05",
   "players": [
    {
@@ -14726,7 +14726,7 @@
  },
  "expected_mix": {
   "date": "2026-12-05",
-  "read_at": "2026-12-06T02:13:25+00:00",
+  "read_at": "2026-12-06T02:30:03+00:00",
   "players": [
    {
     "player": "Jayson Tatum",
@@ -15031,7 +15031,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-06T02:13:25+00:00",
+  "read_at": "2026-12-06T02:30:03+00:00",
   "date": "2026-12-05",
   "games": {
    "MEM@POR": {
@@ -15053,7 +15053,7 @@
   }
  },
  "presserwire": {
-  "read_at": "2026-12-06T02:13:25+00:00",
+  "read_at": "2026-12-06T02:30:03+00:00",
   "injuries": [
    {
     "team": "DET",
@@ -16684,6 +16684,17 @@
  },
  "news": [
   {
+   "id": "nba542474",
+   "player": "Paul Reed",
+   "headline": "Heads to locker room Saturday",
+   "text": "Reed headed back to the locker room after twisting his right ankle during Saturday's game against the Celtics, Bobby Krivitsky of Forbes.com reports.",
+   "reporter": "Bobby Krivitsky",
+   "outlet": "Forbes.com",
+   "url": "https://www.rotowire.com/basketball/player/paul-reed-5124",
+   "at": "2026-12-06T02:17:00+00:00",
+   "team": "DET"
+  },
+  {
    "id": "nba542470",
    "player": "Darius Garland",
    "headline": "Off injury report Sunday",
@@ -17133,17 +17144,6 @@
    "url": "https://www.rotowire.com/basketball/player/tyrese-maxey-5158",
    "at": "2026-12-03T02:34:00+00:00",
    "team": "PHI"
-  },
-  {
-   "id": "nba542159",
-   "player": "Max Strus",
-   "headline": "Entering starting lineup Wednesday",
-   "text": "Strus is listed in the starting lineup for Wednesday's game against Minnesota, Ohm Youngmisuk of ESPN.com reports.",
-   "reporter": "Ohm Youngmisuk",
-   "outlet": "ESPN.com",
-   "url": "https://www.rotowire.com/basketball/player/max-strus-4947",
-   "at": "2026-12-03T02:14:00+00:00",
-   "team": "LAC"
   }
  ],
  "matchup_alerts": [
@@ -20107,13 +20107,25 @@
   },
   {
    "team": "DET",
+   "player": "Paul Reed",
+   "src": "ESPN",
+   "kind": "G",
+   "injury": "Right Ankle",
+   "upd": "2026-12-06",
+   "until": "",
+   "note": "Reed headed back to the locker room after twisting his right ankle during Saturday's game against the Celtics, Bobby Krivitsky of Forbes.com reports.",
+   "through": "2026-12-07",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Paul%20Reed"
+  },
+  {
+   "team": "DET",
    "player": "Javonte Green",
    "src": "ESPN",
    "kind": "O",
    "injury": "Left Groin",
    "upd": "2026-12-06",
    "until": "2026-12-13",
-   "note": "Green closed with 14 points (6-13 FG, 2-7 3Pt), three rebounds, one assist and one steal over 20 minutes during Monday's 112-99 win over Denver.",
+   "note": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Javonte%20Green"
   },
@@ -21187,6 +21199,19 @@
   },
   {
    "team": "DET",
+   "player": "Paul Reed",
+   "src": "RotoWire",
+   "kind": "G",
+   "injury": "",
+   "upd": "2026-12-05",
+   "until": "",
+   "note": "RotoWire tag: Ques",
+   "through": "2026-12-05",
+   "st": "q",
+   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=P.%20Reed"
+  },
+  {
+   "team": "DET",
    "player": "Cade Cunningham",
    "src": "RotoWire",
    "kind": "O",
@@ -21659,27 +21684,10 @@
    "override": true,
    "at": "2026-12-03T05:47:00+00:00",
    "from_news": true
-  },
-  {
-   "team": "LAC",
-   "player": "Max Strus",
-   "src": "Ohm Youngmisuk",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-02",
-   "until": "",
-   "note": "Strus is listed in the starting lineup for Wednesday's game against Minnesota, Ohm Youngmisuk of ESPN.com reports.",
-   "through": "2026-12-02",
-   "st": "prob",
-   "url": "https://www.rotowire.com/basketball/player/max-strus-4947",
-   "from": "2026-12-02",
-   "override": true,
-   "at": "2026-12-03T02:14:00+00:00",
-   "from_news": true
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-06T02:13:26+00:00",
+ "generated_at": "2026-12-06T02:30:04+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -21695,20 +21703,20 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-06T02:13:22+00:00",
+   "at": "2026-12-06T02:30:00+00:00",
    "teams": 4,
-   "injuries": 13
+   "injuries": 14
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-06T02:13:22+00:00",
+   "at": "2026-12-06T02:30:00+00:00",
    "teams": 4,
    "verified": 2,
    "used": []
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-06T02:13:23+00:00",
+   "at": "2026-12-06T02:30:00+00:00",
    "current_players": 490,
    "last_players": 582
   },
@@ -21718,18 +21726,18 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-06T02:13:23+00:00",
+   "at": "2026-12-06T02:30:01+00:00",
    "count": 93
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-06T02:13:24+00:00",
+   "at": "2026-12-06T02:30:01+00:00",
    "count": 95
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-06T02:13:24+00:00",
-   "count": 92
+   "at": "2026-12-06T02:30:01+00:00",
+   "count": 93
   },
   "x": {
    "ok": null,
@@ -21737,39 +21745,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-06T02:13:24+00:00",
+   "at": "2026-12-06T02:30:02+00:00",
    "players": 41,
-   "read_at": "2026-12-06T02:13:24+00:00",
+   "read_at": "2026-12-06T02:30:01+00:00",
    "saved_for_history": 24
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-06T02:13:25+00:00",
+   "at": "2026-12-06T02:30:03+00:00",
    "players": 25,
-   "read_at": "2026-12-06T02:13:24+00:00"
+   "read_at": "2026-12-06T02:30:02+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-06T02:13:25+00:00",
+   "at": "2026-12-06T02:30:03+00:00",
    "players": 10,
-   "read_at": "2026-12-06T02:13:25+00:00"
+   "read_at": "2026-12-06T02:30:03+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-06T02:13:25+00:00",
+   "at": "2026-12-06T02:30:03+00:00",
    "games": 1,
-   "read_at": "2026-12-06T02:13:25+00:00"
+   "read_at": "2026-12-06T02:30:03+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-06T02:13:26+00:00",
+   "at": "2026-12-06T02:30:04+00:00",
    "injuries": 15,
    "notes": 151,
-   "read_at": "2026-12-06T02:13:25+00:00"
+   "read_at": "2026-12-06T02:30:03+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-06T02:13:26+00:00",
+   "at": "2026-12-06T02:30:04+00:00",
    "count": 42
   }
  }
