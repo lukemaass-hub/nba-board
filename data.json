@@ -9063,36 +9063,37 @@
    "time": "19:00",
    "vs": "LAC",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
-     "name": "Bones Hyland"
-    },
-    {
-     "pos": "SG",
      "name": "Ayo Dosunmu"
     },
     {
-     "pos": "SF",
+     "pos": "SG",
      "name": "Terrence Shannon"
     },
     {
-     "pos": "PF",
+     "pos": "SF",
      "name": "Jonathan Kuminga"
     },
     {
+     "pos": "PF",
+     "name": "Trey Lyles"
+    },
+    {
      "pos": "C",
-     "name": "Rudy Gobert"
+     "name": "Joan Beringer"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "LAL": {
    "date": "2026-12-06",
    "time": "19:00",
    "vs": "OKC",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9114,14 +9115,15 @@
      "pos": "C",
      "name": "Walker Kessler"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "OKC": {
    "date": "2026-12-06",
    "time": "19:00",
    "vs": "LAL",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9129,7 +9131,7 @@
     },
     {
      "pos": "SG",
-     "name": "Bennett Stirtz"
+     "name": "Jared McCain"
     },
     {
      "pos": "SF",
@@ -9137,7 +9139,7 @@
     },
     {
      "pos": "PF",
-     "name": "Kenrich Williams"
+     "name": "Alex Caruso"
     },
     {
      "pos": "C",
@@ -16606,7 +16608,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-06T23:33:06+00:00",
+  "read_at": "2026-12-06T23:36:12+00:00",
   "date": "2026-12-06",
   "games": {
    "LAC@MIN": {
@@ -24228,7 +24230,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-06T23:33:07+00:00",
+ "generated_at": "2026-12-06T23:36:12+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -24244,20 +24246,23 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-06T23:33:03+00:00",
+   "at": "2026-12-06T23:36:10+00:00",
    "teams": 14,
    "injuries": 36
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-06T23:33:03+00:00",
+   "at": "2026-12-06T23:36:10+00:00",
    "teams": 14,
-   "verified": 8,
-   "used": []
+   "verified": 11,
+   "used": [
+    "LAL",
+    "MIN"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-06T23:33:03+00:00",
+   "at": "2026-12-06T23:36:10+00:00",
    "current_players": 490,
    "last_players": 582
   },
@@ -24267,17 +24272,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-06T23:33:04+00:00",
+   "at": "2026-12-06T23:36:11+00:00",
    "count": 90
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-06T23:33:04+00:00",
+   "at": "2026-12-06T23:36:11+00:00",
    "count": 92
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-06T23:33:04+00:00",
+   "at": "2026-12-06T23:36:11+00:00",
    "count": 91
   },
   "x": {
@@ -24286,39 +24291,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-06T23:33:05+00:00",
+   "at": "2026-12-06T23:36:11+00:00",
    "players": 118,
    "read_at": "2026-12-06T23:33:04+00:00",
    "saved_for_history": 59
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-06T23:33:05+00:00",
+   "at": "2026-12-06T23:36:11+00:00",
    "players": 77,
    "read_at": "2026-12-06T23:33:05+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-06T23:33:06+00:00",
+   "at": "2026-12-06T23:36:11+00:00",
    "players": 10,
    "read_at": "2026-12-06T23:33:05+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-06T23:33:06+00:00",
+   "at": "2026-12-06T23:36:12+00:00",
    "games": 3,
-   "read_at": "2026-12-06T23:33:06+00:00"
+   "read_at": "2026-12-06T23:36:12+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-06T23:33:06+00:00",
+   "at": "2026-12-06T23:36:12+00:00",
    "injuries": 64,
    "notes": 52,
    "read_at": "2026-12-06T23:33:06+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-06T23:33:07+00:00",
+   "at": "2026-12-06T23:36:12+00:00",
    "count": 47
   }
  }
