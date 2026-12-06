@@ -9034,7 +9034,7 @@
    "time": "19:00",
    "vs": "MIN",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9056,7 +9056,8 @@
      "pos": "C",
      "name": "Brook Lopez"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "MIN": {
    "date": "2026-12-06",
@@ -9083,10 +9084,9 @@
     },
     {
      "pos": "C",
-     "name": "Joan Beringer"
+     "name": "Rudy Gobert"
     }
-   ],
-   "source": "Basketball Monster"
+   ]
   },
   "LAL": {
    "date": "2026-12-06",
@@ -16608,13 +16608,13 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-06T23:36:12+00:00",
+  "read_at": "2026-12-06T23:39:18+00:00",
   "date": "2026-12-06",
   "games": {
    "LAC@MIN": {
     "fav": "MIN",
-    "spread": 6.5,
-    "details": "MIN -6.5",
+    "spread": 5.5,
+    "details": "MIN -5.5",
     "provider": "DraftKings"
    },
    "LAL@OKC": {
@@ -24230,7 +24230,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-06T23:36:12+00:00",
+ "generated_at": "2026-12-06T23:39:18+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -24246,23 +24246,23 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-06T23:36:10+00:00",
+   "at": "2026-12-06T23:39:16+00:00",
    "teams": 14,
    "injuries": 36
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-06T23:36:10+00:00",
+   "at": "2026-12-06T23:39:17+00:00",
    "teams": 14,
-   "verified": 11,
+   "verified": 12,
    "used": [
     "LAL",
-    "MIN"
+    "LAC"
    ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-06T23:36:10+00:00",
+   "at": "2026-12-06T23:39:17+00:00",
    "current_players": 490,
    "last_players": 582
   },
@@ -24272,17 +24272,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-06T23:36:11+00:00",
+   "at": "2026-12-06T23:39:17+00:00",
    "count": 90
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-06T23:36:11+00:00",
+   "at": "2026-12-06T23:39:18+00:00",
    "count": 92
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-06T23:36:11+00:00",
+   "at": "2026-12-06T23:39:18+00:00",
    "count": 91
   },
   "x": {
@@ -24291,39 +24291,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-06T23:36:11+00:00",
+   "at": "2026-12-06T23:39:18+00:00",
    "players": 118,
    "read_at": "2026-12-06T23:33:04+00:00",
    "saved_for_history": 59
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-06T23:36:11+00:00",
+   "at": "2026-12-06T23:39:18+00:00",
    "players": 77,
    "read_at": "2026-12-06T23:33:05+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-06T23:36:11+00:00",
+   "at": "2026-12-06T23:39:18+00:00",
    "players": 10,
    "read_at": "2026-12-06T23:33:05+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-06T23:36:12+00:00",
+   "at": "2026-12-06T23:39:18+00:00",
    "games": 3,
-   "read_at": "2026-12-06T23:36:12+00:00"
+   "read_at": "2026-12-06T23:39:18+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-06T23:36:12+00:00",
+   "at": "2026-12-06T23:39:18+00:00",
    "injuries": 64,
    "notes": 52,
    "read_at": "2026-12-06T23:33:06+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-06T23:36:12+00:00",
+   "at": "2026-12-06T23:39:18+00:00",
    "count": 47
   }
  }
