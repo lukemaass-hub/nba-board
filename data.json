@@ -8860,7 +8860,7 @@
    "time": "17:00",
    "vs": "UTA",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8889,7 +8889,7 @@
    "time": "17:00",
    "vs": "MIL",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8911,7 +8911,8 @@
      "pos": "C",
      "name": "Jusuf Nurkic"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "ORL": {
    "date": "2026-12-06",
@@ -16842,13 +16843,13 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-06T21:30:03+00:00",
+  "read_at": "2026-12-06T21:36:12+00:00",
   "date": "2026-12-06",
   "games": {
    "MIL@UTA": {
     "fav": "UTA",
-    "spread": 2.5,
-    "details": "UTAH -2.5",
+    "spread": 3.5,
+    "details": "UTAH -3.5",
     "provider": "DraftKings"
    },
    "ORL@CLE": {
@@ -18507,6 +18508,17 @@
   ]
  },
  "news": [
+  {
+   "id": "nba542540",
+   "player": "OG Anunoby",
+   "headline": "Won't play Sunday",
+   "text": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+   "reporter": "Stefan Bondy",
+   "outlet": "The New York Post",
+   "url": "https://www.rotowire.com/basketball/player/og-anunoby-4121",
+   "at": "2026-12-06T21:31:00+00:00",
+   "team": "NYK"
+  },
   {
    "id": "nba542536",
    "player": "Jalen Green",
@@ -22313,6 +22325,18 @@
   },
   {
    "team": "NYK",
+   "player": "OG Anunoby",
+   "src": "ESPN",
+   "kind": "O",
+   "injury": "Right Hamstring Soreness",
+   "upd": "2026-12-06",
+   "until": "2026-12-10",
+   "note": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+   "through": "",
+   "url": "https://www.espn.com/nba/injuries#:~:text=OG%20Anunoby"
+  },
+  {
+   "team": "NYK",
    "player": "Jordan Clarkson",
    "src": "ESPN",
    "kind": "O",
@@ -22322,18 +22346,6 @@
    "note": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Jordan%20Clarkson"
-  },
-  {
-   "team": "NYK",
-   "player": "OG Anunoby",
-   "src": "ESPN",
-   "kind": "G",
-   "injury": "Right Hamstring Soreness",
-   "upd": "2026-12-05",
-   "until": "",
-   "note": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
-   "through": "2026-12-08",
-   "url": "https://www.espn.com/nba/injuries#:~:text=OG%20Anunoby"
   },
   {
    "team": "NYK",
@@ -23259,14 +23271,14 @@
    "team": "NYK",
    "player": "OG Anunoby",
    "src": "RotoWire",
-   "kind": "G",
+   "kind": "O",
    "injury": "",
    "upd": "2026-12-06",
    "until": "",
-   "note": "RotoWire tag: Ques",
+   "note": "RotoWire tag: Out",
    "through": "2026-12-06",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=O.%20Anunoby"
+   "st": "out",
+   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=OG%20Anunoby"
   },
   {
    "team": "NYK",
@@ -23501,6 +23513,23 @@
    "through": "2026-12-06",
    "st": "out",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=S.%20Jones"
+  },
+  {
+   "team": "NYK",
+   "player": "OG Anunoby",
+   "src": "Stefan Bondy",
+   "kind": "O",
+   "injury": "",
+   "upd": "2026-12-06",
+   "until": "",
+   "note": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+   "through": "2026-12-06",
+   "st": "out",
+   "url": "https://www.rotowire.com/basketball/player/og-anunoby-4121",
+   "from": "2026-12-06",
+   "override": true,
+   "at": "2026-12-06T21:31:00+00:00",
+   "from_news": true
   },
   {
    "team": "TOR",
@@ -23895,7 +23924,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-06T21:30:04+00:00",
+ "generated_at": "2026-12-06T21:36:13+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -23911,20 +23940,22 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-06T21:30:00+00:00",
+   "at": "2026-12-06T21:36:11+00:00",
    "teams": 14,
    "injuries": 39
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-06T21:30:01+00:00",
+   "at": "2026-12-06T21:36:11+00:00",
    "teams": 14,
-   "verified": 2,
-   "used": []
+   "verified": 4,
+   "used": [
+    "UTA"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-06T21:30:01+00:00",
+   "at": "2026-12-06T21:36:11+00:00",
    "current_players": 490,
    "last_players": 582
   },
@@ -23934,17 +23965,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-06T21:30:01+00:00",
+   "at": "2026-12-06T21:36:12+00:00",
    "count": 92
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-06T21:30:02+00:00",
+   "at": "2026-12-06T21:36:12+00:00",
    "count": 92
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-06T21:30:02+00:00",
+   "at": "2026-12-06T21:36:12+00:00",
    "count": 93
   },
   "x": {
@@ -23953,40 +23984,40 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-06T21:30:02+00:00",
+   "at": "2026-12-06T21:36:12+00:00",
    "players": 141,
    "read_at": "2026-12-06T21:30:02+00:00",
    "saved_for_history": 128
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-06T21:30:03+00:00",
+   "at": "2026-12-06T21:36:12+00:00",
    "players": 77,
    "read_at": "2026-12-06T21:30:02+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-06T21:30:03+00:00",
+   "at": "2026-12-06T21:36:12+00:00",
    "players": 10,
    "read_at": "2026-12-06T21:30:03+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-06T21:30:03+00:00",
+   "at": "2026-12-06T21:36:13+00:00",
    "games": 6,
-   "read_at": "2026-12-06T21:30:03+00:00"
+   "read_at": "2026-12-06T21:36:12+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-06T21:30:04+00:00",
+   "at": "2026-12-06T21:36:13+00:00",
    "injuries": 15,
    "notes": 147,
    "read_at": "2026-12-06T21:30:03+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-06T21:30:04+00:00",
-   "count": 44
+   "at": "2026-12-06T21:36:13+00:00",
+   "count": 45
   }
  }
 }
