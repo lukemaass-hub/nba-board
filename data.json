@@ -8947,7 +8947,7 @@
    "time": "18:00",
    "vs": "ORL",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9067,7 +9067,7 @@
    "starters": [
     {
      "pos": "PG",
-     "name": "Terrence Shannon"
+     "name": "Bones Hyland"
     },
     {
      "pos": "SG",
@@ -9075,11 +9075,11 @@
     },
     {
      "pos": "SF",
-     "name": "Jonathan Kuminga"
+     "name": "Terrence Shannon"
     },
     {
      "pos": "PF",
-     "name": "Jaden McDaniels"
+     "name": "Jonathan Kuminga"
     },
     {
      "pos": "C",
@@ -14576,7 +14576,7 @@
  },
  "expected_minutes": {},
  "sportsline": {
-  "read_at": "2026-12-06T22:06:33+00:00",
+  "read_at": "2026-12-06T22:30:02+00:00",
   "date": "2026-12-06",
   "players": [
    {
@@ -14592,21 +14592,21 @@
     "min": 36.0
    },
    {
-    "player": "Darius Acuff Jr.",
-    "team": "SAC",
-    "game": "SAC@DEN",
-    "min": 40.0
-   },
-   {
     "player": "Shai Gilgeous-Alexander",
     "team": "OKC",
     "game": "LAL@OKC",
     "min": 34.0
    },
    {
-    "player": "Franz Wagner",
-    "team": "ORL",
-    "game": "ORL@CLE",
+    "player": "Darius Acuff Jr.",
+    "team": "SAC",
+    "game": "SAC@DEN",
+    "min": 40.0
+   },
+   {
+    "player": "Jalen Brunson",
+    "team": "NYK",
+    "game": "WAS@NY",
     "min": 35.0
    },
    {
@@ -14616,9 +14616,9 @@
     "min": 33.0
    },
    {
-    "player": "Jalen Brunson",
-    "team": "NYK",
-    "game": "WAS@NY",
+    "player": "Franz Wagner",
+    "team": "ORL",
+    "game": "ORL@CLE",
     "min": 35.0
    },
    {
@@ -14706,15 +14706,15 @@
     "min": 33.0
    },
    {
-    "player": "Desmond Bane",
-    "team": "ORL",
-    "game": "ORL@CLE",
-    "min": 34.0
-   },
-   {
     "player": "Trae Young",
     "team": "WAS",
     "game": "WAS@NY",
+    "min": 34.0
+   },
+   {
+    "player": "Desmond Bane",
+    "team": "ORL",
+    "game": "ORL@CLE",
     "min": 34.0
    },
    {
@@ -14724,28 +14724,22 @@
     "min": 34.0
    },
    {
-    "player": "OG Anunoby",
-    "team": "NYK",
-    "game": "WAS@NY",
-    "min": 35.0
-   },
-   {
     "player": "Austin Reaves",
     "team": "LAL",
     "game": "LAL@OKC",
     "min": 35.0
    },
    {
-    "player": "Brandon Ingram",
-    "team": "LAC",
-    "game": "LAC@MIN",
-    "min": 32.0
-   },
-   {
     "player": "AJ Dybantsa",
     "team": "WAS",
     "game": "WAS@NY",
     "min": 38.0
+   },
+   {
+    "player": "Brandon Ingram",
+    "team": "LAC",
+    "game": "LAC@MIN",
+    "min": 32.0
    },
    {
     "player": "Rudy Gobert",
@@ -14772,10 +14766,10 @@
     "min": 28.0
    },
    {
-    "player": "Jarrett Allen",
-    "team": "CLE",
-    "game": "ORL@CLE",
-    "min": 28.0
+    "player": "Josh Hart",
+    "team": "NYK",
+    "game": "WAS@NY",
+    "min": 30.0
    },
    {
     "player": "Walker Kessler",
@@ -14784,22 +14778,28 @@
     "min": 31.0
    },
    {
+    "player": "Jarrett Allen",
+    "team": "CLE",
+    "game": "ORL@CLE",
+    "min": 28.0
+   },
+   {
     "player": "Ajay Mitchell",
     "team": "OKC",
     "game": "LAL@OKC",
     "min": 29.0
    },
    {
-    "player": "Josh Hart",
-    "team": "NYK",
-    "game": "WAS@NY",
-    "min": 30.0
-   },
-   {
     "player": "Jalen Suggs",
     "team": "ORL",
     "game": "ORL@CLE",
     "min": 28.0
+   },
+   {
+    "player": "Kyshawn George",
+    "team": "WAS",
+    "game": "WAS@NY",
+    "min": 34.0
    },
    {
     "player": "Anthony Black",
@@ -14820,12 +14820,6 @@
     "min": 19.0
    },
    {
-    "player": "Kyshawn George",
-    "team": "WAS",
-    "game": "WAS@NY",
-    "min": 34.0
-   },
-   {
     "player": "Isaiah Hartenstein",
     "team": "OKC",
     "game": "LAL@OKC",
@@ -14844,12 +14838,6 @@
     "min": 29.0
    },
    {
-    "player": "Cameron Johnson",
-    "team": "DEN",
-    "game": "SAC@DEN",
-    "min": 30.0
-   },
-   {
     "player": "Kel`El Ware",
     "team": "MIL",
     "game": "MIL@UTA",
@@ -14860,6 +14848,12 @@
     "team": "MIL",
     "game": "MIL@UTA",
     "min": 25.0
+   },
+   {
+    "player": "Cameron Johnson",
+    "team": "DEN",
+    "game": "SAC@DEN",
+    "min": 30.0
    },
    {
     "player": "Brayden Burries",
@@ -14904,16 +14898,16 @@
     "min": 30.0
    },
    {
-    "player": "Aday Mara",
-    "team": "OKC",
-    "game": "LAL@OKC",
-    "min": 25.0
-   },
-   {
     "player": "Aaron Gordon",
     "team": "DEN",
     "game": "SAC@DEN",
     "min": 29.0
+   },
+   {
+    "player": "Aday Mara",
+    "team": "OKC",
+    "game": "LAL@OKC",
+    "min": 25.0
    },
    {
     "player": "Brice Sensabaugh",
@@ -14940,22 +14934,16 @@
     "min": 30.0
    },
    {
-    "player": "Keegan Murray",
-    "team": "SAC",
-    "game": "SAC@DEN",
-    "min": 33.0
-   },
-   {
     "player": "Peyton Watson",
     "team": "CLE",
     "game": "ORL@CLE",
     "min": 29.0
    },
    {
-    "player": "Rui Hachimura",
-    "team": "LAC",
-    "game": "LAC@MIN",
-    "min": 31.0
+    "player": "Keegan Murray",
+    "team": "SAC",
+    "game": "SAC@DEN",
+    "min": 33.0
    },
    {
     "player": "Alex Sarr",
@@ -14964,15 +14952,21 @@
     "min": 27.0
    },
    {
-    "player": "Brook Lopez",
-    "team": "LAC",
-    "game": "LAC@MIN",
-    "min": 26.0
-   },
-   {
     "player": "Mikal Bridges",
     "team": "NYK",
     "game": "WAS@NY",
+    "min": 26.0
+   },
+   {
+    "player": "Rui Hachimura",
+    "team": "LAC",
+    "game": "LAC@MIN",
+    "min": 31.0
+   },
+   {
+    "player": "Brook Lopez",
+    "team": "LAC",
+    "game": "LAC@MIN",
     "min": 26.0
    },
    {
@@ -14982,10 +14976,10 @@
     "min": 25.0
    },
    {
-    "player": "Nikola Vucevic",
-    "team": "ORL",
-    "game": "ORL@CLE",
-    "min": 21.0
+    "player": "Landry Shamet",
+    "team": "NYK",
+    "game": "WAS@NY",
+    "min": 29.0
    },
    {
     "player": "Jordan Goodwin",
@@ -14994,16 +14988,16 @@
     "min": 24.0
    },
    {
+    "player": "Nikola Vucevic",
+    "team": "ORL",
+    "game": "ORL@CLE",
+    "min": 21.0
+   },
+   {
     "player": "Isaiah Collier",
     "team": "UTA",
     "game": "MIL@UTA",
     "min": 19.0
-   },
-   {
-    "player": "Malik Monk",
-    "team": "SAC",
-    "game": "SAC@DEN",
-    "min": 20.0
    },
    {
     "player": "Oso Ighodaro",
@@ -15012,10 +15006,10 @@
     "min": 27.0
    },
    {
-    "player": "Tristan da Silva",
-    "team": "ORL",
-    "game": "ORL@CLE",
-    "min": 25.0
+    "player": "Malik Monk",
+    "team": "SAC",
+    "game": "SAC@DEN",
+    "min": 20.0
    },
    {
     "player": "Jaylon Tyson",
@@ -15024,10 +15018,10 @@
     "min": 25.0
    },
    {
-    "player": "Landry Shamet",
-    "team": "NYK",
-    "game": "WAS@NY",
-    "min": 29.0
+    "player": "Tristan da Silva",
+    "team": "ORL",
+    "game": "ORL@CLE",
+    "min": 25.0
    },
    {
     "player": "DeMar DeRozan",
@@ -15052,6 +15046,12 @@
     "team": "UTA",
     "game": "MIL@UTA",
     "min": 18.0
+   },
+   {
+    "player": "Andre Drummond",
+    "team": "NYK",
+    "game": "WAS@NY",
+    "min": 16.0
    },
    {
     "player": "Precious Achiuwa",
@@ -15084,6 +15084,12 @@
     "min": 26.0
    },
    {
+    "player": "Jose Alvarado",
+    "team": "NYK",
+    "game": "WAS@NY",
+    "min": 17.0
+   },
+   {
     "player": "Trey Lyles",
     "team": "MIN",
     "game": "LAC@MIN",
@@ -15114,6 +15120,12 @@
     "min": 19.0
    },
    {
+    "player": "Miles McBride",
+    "team": "NYK",
+    "game": "WAS@NY",
+    "min": 21.0
+   },
+   {
     "player": "Tari Eason",
     "team": "HOU",
     "game": "PHO@HOU",
@@ -15126,12 +15138,6 @@
     "min": 18.0
    },
    {
-    "player": "Jake LaRavia",
-    "team": "LAL",
-    "game": "LAL@OKC",
-    "min": 24.0
-   },
-   {
     "player": "Goga Bitadze",
     "team": "ORL",
     "game": "ORL@CLE",
@@ -15142,6 +15148,12 @@
     "team": "MIN",
     "game": "LAC@MIN",
     "min": 15.0
+   },
+   {
+    "player": "Jake LaRavia",
+    "team": "LAL",
+    "game": "LAL@OKC",
+    "min": 24.0
    },
    {
     "player": "Sam Merrill",
@@ -15160,12 +15172,6 @@
     "team": "UTA",
     "game": "MIL@UTA",
     "min": 15.0
-   },
-   {
-    "player": "Andre Drummond",
-    "team": "NYK",
-    "game": "WAS@NY",
-    "min": 14.0
    },
    {
     "player": "Ziaire Williams",
@@ -15204,16 +15210,16 @@
     "min": 16.0
    },
    {
-    "player": "Jose Alvarado",
-    "team": "NYK",
-    "game": "WAS@NY",
-    "min": 14.0
-   },
-   {
     "player": "Khaman Maluach",
     "team": "PHX",
     "game": "PHO@HOU",
     "min": 16.0
+   },
+   {
+    "player": "Tre Johnson",
+    "team": "WAS",
+    "game": "WAS@NY",
+    "min": 21.0
    },
    {
     "player": "Khris Middleton",
@@ -15234,12 +15240,6 @@
     "min": 13.0
    },
    {
-    "player": "Tre Johnson",
-    "team": "WAS",
-    "game": "WAS@NY",
-    "min": 21.0
-   },
-   {
     "player": "Matisse Thybulle",
     "team": "LAL",
     "game": "LAL@OKC",
@@ -15250,12 +15250,6 @@
     "team": "HOU",
     "game": "PHO@HOU",
     "min": 18.0
-   },
-   {
-    "player": "Miles McBride",
-    "team": "NYK",
-    "game": "WAS@NY",
-    "min": 17.0
    },
    {
     "player": "Leaky Black",
@@ -15294,6 +15288,12 @@
     "min": 11.0
    },
    {
+    "player": "Carlton Carrington",
+    "team": "WAS",
+    "game": "WAS@NY",
+    "min": 17.0
+   },
+   {
     "player": "Pete Nance",
     "team": "MIL",
     "game": "MIL@UTA",
@@ -15304,12 +15304,6 @@
     "team": "SAC",
     "game": "SAC@DEN",
     "min": 15.0
-   },
-   {
-    "player": "Carlton Carrington",
-    "team": "WAS",
-    "game": "WAS@NY",
-    "min": 17.0
    },
    {
     "player": "Jevon Carter",
@@ -15334,6 +15328,12 @@
     "team": "LAC",
     "game": "LAC@MIN",
     "min": 14.0
+   },
+   {
+    "player": "Tyler Kolek",
+    "team": "NYK",
+    "game": "WAS@NY",
+    "min": 8.0
    },
    {
     "player": "Kobe Sanders",
@@ -15408,12 +15408,6 @@
     "min": 12.0
    },
    {
-    "player": "Tyler Kolek",
-    "team": "NYK",
-    "game": "WAS@NY",
-    "min": 7.0
-   },
-   {
     "player": "Brooks Barnhizer",
     "team": "OKC",
     "game": "LAL@OKC",
@@ -15428,7 +15422,7 @@
   ]
  },
  "rotowire_minutes": {
-  "read_at": "2026-12-06T22:06:33+00:00",
+  "read_at": "2026-12-06T22:30:02+00:00",
   "date": "2026-12-06",
   "players": [
    {
@@ -15764,7 +15758,7 @@
    {
     "player": "Anthony Davis",
     "team": "WAS",
-    "min": 35.0
+    "min": 36.0
    },
    {
     "player": "AJ Dybantsa",
@@ -15779,12 +15773,12 @@
    {
     "player": "Trae Young",
     "team": "WAS",
-    "min": 30.0
+    "min": 31.0
    },
    {
     "player": "Alex Sarr",
     "team": "WAS",
-    "min": 28.0
+    "min": 29.0
    },
    {
     "player": "Bilal Coulibaly",
@@ -15814,12 +15808,12 @@
    {
     "player": "Anthony Gill",
     "team": "WAS",
-    "min": 4.0
+    "min": 2.0
    }
   ]
  },
  "fantasypros": {
-  "read_at": "2026-12-06T22:06:34+00:00",
+  "read_at": "2026-12-06T22:30:03+00:00",
   "date": "2026-12-06",
   "players": [
    {
@@ -15876,7 +15870,7 @@
  },
  "expected_mix": {
   "date": "2026-12-06",
-  "read_at": "2026-12-06T22:06:34+00:00",
+  "read_at": "2026-12-06T22:30:03+00:00",
   "players": [
    {
     "player": "Luka Doncic",
@@ -16307,7 +16301,7 @@
    {
     "player": "Anthony Davis",
     "team": "WAS",
-    "min": 35.0,
+    "min": 36.0,
     "src": "RotoWire"
    },
    {
@@ -16325,13 +16319,13 @@
    {
     "player": "Trae Young",
     "team": "WAS",
-    "min": 30.0,
+    "min": 31.0,
     "src": "RotoWire"
    },
    {
     "player": "Alex Sarr",
     "team": "WAS",
-    "min": 28.0,
+    "min": 29.0,
     "src": "RotoWire"
    },
    {
@@ -16367,7 +16361,7 @@
    {
     "player": "Anthony Gill",
     "team": "WAS",
-    "min": 4.0,
+    "min": 2.0,
     "src": "RotoWire"
    },
    {
@@ -16434,13 +16428,6 @@
     "src": "SportsLine"
    },
    {
-    "player": "OG Anunoby",
-    "team": "NYK",
-    "game": "WAS@NY",
-    "min": 35.0,
-    "src": "SportsLine"
-   },
-   {
     "player": "Rudy Gobert",
     "team": "MIN",
     "game": "LAC@MIN",
@@ -16469,6 +16456,13 @@
     "src": "SportsLine"
    },
    {
+    "player": "Josh Hart",
+    "team": "NYK",
+    "game": "WAS@NY",
+    "min": 30.0,
+    "src": "SportsLine"
+   },
+   {
     "player": "Jarrett Allen",
     "team": "CLE",
     "game": "ORL@CLE",
@@ -16480,13 +16474,6 @@
     "team": "OKC",
     "game": "LAL@OKC",
     "min": 29.0,
-    "src": "SportsLine"
-   },
-   {
-    "player": "Josh Hart",
-    "team": "NYK",
-    "game": "WAS@NY",
-    "min": 30.0,
     "src": "SportsLine"
    },
    {
@@ -16539,17 +16526,17 @@
     "src": "SportsLine"
    },
    {
-    "player": "Aday Mara",
-    "team": "OKC",
-    "game": "LAL@OKC",
-    "min": 25.0,
-    "src": "SportsLine"
-   },
-   {
     "player": "Aaron Gordon",
     "team": "DEN",
     "game": "SAC@DEN",
     "min": 29.0,
+    "src": "SportsLine"
+   },
+   {
+    "player": "Aday Mara",
+    "team": "OKC",
+    "game": "LAL@OKC",
+    "min": 25.0,
     "src": "SportsLine"
    },
    {
@@ -16588,6 +16575,13 @@
     "src": "SportsLine"
    },
    {
+    "player": "Landry Shamet",
+    "team": "NYK",
+    "game": "WAS@NY",
+    "min": 29.0,
+    "src": "SportsLine"
+   },
+   {
     "player": "Isaiah Collier",
     "team": "UTA",
     "game": "MIL@UTA",
@@ -16599,13 +16593,6 @@
     "team": "CLE",
     "game": "ORL@CLE",
     "min": 25.0,
-    "src": "SportsLine"
-   },
-   {
-    "player": "Landry Shamet",
-    "team": "NYK",
-    "game": "WAS@NY",
-    "min": 29.0,
     "src": "SportsLine"
    },
    {
@@ -16623,6 +16610,13 @@
     "src": "SportsLine"
    },
    {
+    "player": "Andre Drummond",
+    "team": "NYK",
+    "game": "WAS@NY",
+    "min": 16.0,
+    "src": "SportsLine"
+   },
+   {
     "player": "Alex Caruso",
     "team": "OKC",
     "game": "LAL@OKC",
@@ -16634,6 +16628,13 @@
     "team": "OKC",
     "game": "LAL@OKC",
     "min": 23.0,
+    "src": "SportsLine"
+   },
+   {
+    "player": "Jose Alvarado",
+    "team": "NYK",
+    "game": "WAS@NY",
+    "min": 17.0,
     "src": "SportsLine"
    },
    {
@@ -16662,6 +16663,13 @@
     "team": "CLE",
     "game": "ORL@CLE",
     "min": 19.0,
+    "src": "SportsLine"
+   },
+   {
+    "player": "Miles McBride",
+    "team": "NYK",
+    "game": "WAS@NY",
+    "min": 21.0,
     "src": "SportsLine"
    },
    {
@@ -16700,24 +16708,10 @@
     "src": "SportsLine"
    },
    {
-    "player": "Andre Drummond",
-    "team": "NYK",
-    "game": "WAS@NY",
-    "min": 14.0,
-    "src": "SportsLine"
-   },
-   {
     "player": "Mario Hezonja",
     "team": "CLE",
     "game": "ORL@CLE",
     "min": 15.0,
-    "src": "SportsLine"
-   },
-   {
-    "player": "Jose Alvarado",
-    "team": "NYK",
-    "game": "WAS@NY",
-    "min": 14.0,
     "src": "SportsLine"
    },
    {
@@ -16732,13 +16726,6 @@
     "team": "HOU",
     "game": "PHO@HOU",
     "min": 18.0,
-    "src": "SportsLine"
-   },
-   {
-    "player": "Miles McBride",
-    "team": "NYK",
-    "game": "WAS@NY",
-    "min": 17.0,
     "src": "SportsLine"
    },
    {
@@ -16784,6 +16771,13 @@
     "src": "SportsLine"
    },
    {
+    "player": "Tyler Kolek",
+    "team": "NYK",
+    "game": "WAS@NY",
+    "min": 8.0,
+    "src": "SportsLine"
+   },
+   {
     "player": "Trevon Brazile",
     "team": "DEN",
     "game": "SAC@DEN",
@@ -16826,13 +16820,6 @@
     "src": "SportsLine"
    },
    {
-    "player": "Tyler Kolek",
-    "team": "NYK",
-    "game": "WAS@NY",
-    "min": 7.0,
-    "src": "SportsLine"
-   },
-   {
     "player": "Brooks Barnhizer",
     "team": "OKC",
     "game": "LAL@OKC",
@@ -16842,19 +16829,13 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-06T22:06:34+00:00",
+  "read_at": "2026-12-06T22:30:04+00:00",
   "date": "2026-12-06",
   "games": {
-   "MIL@UTA": {
-    "fav": "UTA",
-    "spread": 2.5,
-    "details": "UTAH -2.5",
-    "provider": "DraftKings"
-   },
    "ORL@CLE": {
-    "fav": "ORL",
+    "fav": "CLE",
     "spread": 1.5,
-    "details": "ORL -1.5",
+    "details": "CLE -1.5",
     "provider": "DraftKings"
    },
    "WAS@NYK": {
@@ -16865,8 +16846,8 @@
    },
    "LAC@MIN": {
     "fav": "MIN",
-    "spread": 7.5,
-    "details": "MIN -7.5",
+    "spread": 6.5,
+    "details": "MIN -6.5",
     "provider": "DraftKings"
    },
    "LAL@OKC": {
@@ -16914,7 +16895,7 @@
   }
  },
  "presserwire": {
-  "read_at": "2026-12-06T22:06:34+00:00",
+  "read_at": "2026-12-06T22:30:04+00:00",
   "injuries": [
    {
     "team": "DET",
@@ -18507,6 +18488,50 @@
   ]
  },
  "news": [
+  {
+   "id": "nba542548",
+   "player": "Jaden McDaniels",
+   "headline": "Won't play Sunday",
+   "text": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/jaden-mcdaniels-5221",
+   "at": "2026-12-06T22:25:00+00:00",
+   "team": "MIN"
+  },
+  {
+   "id": "nba542547",
+   "player": "Coby White",
+   "headline": "Might not play Monday",
+   "text": "White (back) is listed as questionable for Monday's game in Toronto.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/coby-white-4801",
+   "at": "2026-12-06T22:23:00+00:00",
+   "team": "CHA"
+  },
+  {
+   "id": "nba542544",
+   "player": "Tyrese Haliburton",
+   "headline": "Off injury report for Monday",
+   "text": "Haliburton (hamstring injury management) is not listed on the injury report ahead of Monday's game versus Miami.",
+   "reporter": "",
+   "outlet": "",
+   "url": "https://www.rotowire.com/basketball/player/tyrese-haliburton-5114",
+   "at": "2026-12-06T22:13:00+00:00",
+   "team": "IND"
+  },
+  {
+   "id": "nba542541",
+   "player": "Jarrett Allen",
+   "headline": "Gets green light Sunday",
+   "text": "Allen (oblique) will play in Sunday's game against the Magic, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "reporter": "Chris Fedor",
+   "outlet": "The Cleveland Plain Dealer",
+   "url": "https://www.rotowire.com/basketball/player/jarrett-allen-4122",
+   "at": "2026-12-06T22:08:00+00:00",
+   "team": "CLE"
+  },
   {
    "id": "nba542540",
    "player": "OG Anunoby",
@@ -21727,15 +21752,15 @@
   },
   {
    "team": "CHA",
-   "player": "Dennis Schroder",
+   "player": "Coby White",
    "src": "ESPN",
-   "kind": "O",
-   "injury": "Left Hamstring Strain",
-   "upd": "2026-11-24",
-   "until": "2026-12-12",
-   "note": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
-   "through": "",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Dennis%20Schroder"
+   "kind": "G",
+   "injury": "Back Soreness",
+   "upd": "2026-12-06",
+   "until": "",
+   "note": "White closed with 25 points (8-18 FG, 4-10 3Pt, 5-5 FT), three rebounds, four assists and one steal across 30 minutes during Wednesday's 105-99 loss to Boston.",
+   "through": "2026-12-08",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Coby%20White"
   },
   {
    "team": "CHA",
@@ -21777,25 +21802,13 @@
    "team": "CLE",
    "player": "Meleek Thomas",
    "src": "ESPN",
-   "kind": "G",
+   "kind": "O",
    "injury": "Illness",
    "upd": "2026-12-06",
-   "until": "",
-   "note": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
-   "through": "2026-12-08",
+   "until": "2026-12-10",
+   "note": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+   "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Meleek%20Thomas"
-  },
-  {
-   "team": "CLE",
-   "player": "Jarrett Allen",
-   "src": "ESPN",
-   "kind": "G",
-   "injury": "Right Oblique Strain",
-   "upd": "2026-12-05",
-   "until": "",
-   "note": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
-   "through": "2026-12-08",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Jarrett%20Allen"
   },
   {
    "team": "CLE",
@@ -22015,6 +22028,18 @@
   },
   {
    "team": "IND",
+   "player": "Johnny Furphy",
+   "src": "ESPN",
+   "kind": "O",
+   "injury": "Knee",
+   "upd": "2026-12-06",
+   "until": "2026-12-10",
+   "note": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
+   "through": "",
+   "url": "https://www.espn.com/nba/injuries#:~:text=Johnny%20Furphy"
+  },
+  {
+   "team": "IND",
    "player": "Quenton Jackson",
    "src": "ESPN",
    "kind": "O",
@@ -22024,30 +22049,6 @@
    "note": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
    "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Quenton%20Jackson"
-  },
-  {
-   "team": "IND",
-   "player": "T.J. McConnell",
-   "src": "ESPN",
-   "kind": "G",
-   "injury": "Hamstring",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-   "through": "2026-12-08",
-   "url": "https://www.espn.com/nba/injuries#:~:text=T.J.%20McConnell"
-  },
-  {
-   "team": "IND",
-   "player": "Tyrese Haliburton",
-   "src": "ESPN",
-   "kind": "O",
-   "injury": "Left Hamstring",
-   "upd": "2026-12-02",
-   "until": "2026-12-07",
-   "note": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
-   "through": "",
-   "url": "https://www.espn.com/nba/injuries#:~:text=Tyrese%20Haliburton"
   },
   {
    "team": "IND",
@@ -22197,12 +22198,12 @@
    "team": "MIN",
    "player": "Jaden McDaniels",
    "src": "ESPN",
-   "kind": "G",
+   "kind": "O",
    "injury": "Illness",
    "upd": "2026-12-06",
-   "until": "",
+   "until": "2026-12-10",
    "note": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
-   "through": "2026-12-08",
+   "through": "",
    "url": "https://www.espn.com/nba/injuries#:~:text=Jaden%20McDaniels"
   },
   {
@@ -23118,19 +23119,6 @@
   },
   {
    "team": "CLE",
-   "player": "Meleek Thomas",
-   "src": "RotoWire",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-06",
-   "until": "",
-   "note": "RotoWire tag: Ques",
-   "through": "2026-12-06",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=M.%20Thomas"
-  },
-  {
-   "team": "CLE",
    "player": "Evan Mobley",
    "src": "RotoWire",
    "kind": "O",
@@ -23141,6 +23129,19 @@
    "through": "2026-12-06",
    "st": "out",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=E.%20Mobley"
+  },
+  {
+   "team": "CLE",
+   "player": "Meleek Thomas",
+   "src": "RotoWire",
+   "kind": "O",
+   "injury": "",
+   "upd": "2026-12-06",
+   "until": "",
+   "note": "RotoWire tag: Out",
+   "through": "2026-12-06",
+   "st": "out",
+   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=M.%20Thomas"
   },
   {
    "team": "CLE",
@@ -23274,32 +23275,6 @@
   },
   {
    "team": "MIN",
-   "player": "Jaden McDaniels",
-   "src": "RotoWire",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-06",
-   "until": "",
-   "note": "RotoWire tag: Ques",
-   "through": "2026-12-06",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=J.%20McDaniels"
-  },
-  {
-   "team": "MIN",
-   "player": "Jaden McDaniels",
-   "src": "RotoWire",
-   "kind": "G",
-   "injury": "",
-   "upd": "2026-12-06",
-   "until": "",
-   "note": "RotoWire tag: Ques",
-   "through": "2026-12-06",
-   "st": "q",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=J.%20McDaniels"
-  },
-  {
-   "team": "MIN",
    "player": "LaMelo Ball",
    "src": "RotoWire",
    "kind": "O",
@@ -23349,6 +23324,19 @@
    "through": "2026-12-06",
    "st": "out",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=A.%20Edwards"
+  },
+  {
+   "team": "MIN",
+   "player": "Jaden McDaniels",
+   "src": "RotoWire",
+   "kind": "O",
+   "injury": "",
+   "upd": "2026-12-06",
+   "until": "",
+   "note": "RotoWire tag: Out",
+   "through": "2026-12-06",
+   "st": "out",
+   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=J.%20McDaniels"
   },
   {
    "team": "OKC",
@@ -23453,6 +23441,57 @@
    "through": "2026-12-06",
    "st": "out",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=S.%20Jones"
+  },
+  {
+   "team": "MIN",
+   "player": "Jaden McDaniels",
+   "src": "RotoWire news",
+   "kind": "O",
+   "injury": "",
+   "upd": "2026-12-06",
+   "until": "",
+   "note": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
+   "through": "2026-12-06",
+   "st": "out",
+   "url": "https://www.rotowire.com/basketball/player/jaden-mcdaniels-5221",
+   "from": "2026-12-06",
+   "override": true,
+   "at": "2026-12-06T22:25:00+00:00",
+   "from_news": true
+  },
+  {
+   "team": "CHA",
+   "player": "Coby White",
+   "src": "RotoWire news",
+   "kind": "O",
+   "injury": "",
+   "upd": "2026-12-07",
+   "until": "",
+   "note": "White (back) is listed as questionable for Monday's game in Toronto.",
+   "through": "2026-12-07",
+   "st": "out",
+   "url": "https://www.rotowire.com/basketball/player/coby-white-4801",
+   "from": "2026-12-07",
+   "override": true,
+   "at": "2026-12-06T22:23:00+00:00",
+   "from_news": true
+  },
+  {
+   "team": "CLE",
+   "player": "Jarrett Allen",
+   "src": "Chris Fedor",
+   "kind": "G",
+   "injury": "",
+   "upd": "2026-12-06",
+   "until": "",
+   "note": "Allen (oblique) will play in Sunday's game against the Magic, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "through": "2026-12-06",
+   "st": "prob",
+   "url": "https://www.rotowire.com/basketball/player/jarrett-allen-4122",
+   "from": "2026-12-06",
+   "override": true,
+   "at": "2026-12-06T22:08:00+00:00",
+   "from_news": true
   },
   {
    "team": "NYK",
@@ -23847,7 +23886,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-06T22:06:35+00:00",
+ "generated_at": "2026-12-06T22:30:05+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -23858,24 +23897,25 @@
   "espn_depth": {
    "ok": true,
    "at": "2026-12-06T22:06:31+00:00",
-   "teams": 30
+   "teams": 30,
+   "reused": true
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-06T22:06:31+00:00",
+   "at": "2026-12-06T22:30:00+00:00",
    "teams": 14,
-   "injuries": 37
+   "injuries": 36
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-06T22:06:32+00:00",
+   "at": "2026-12-06T22:30:01+00:00",
    "teams": 14,
-   "verified": 4,
+   "verified": 5,
    "used": []
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-06T22:06:32+00:00",
+   "at": "2026-12-06T22:30:01+00:00",
    "current_players": 490,
    "last_players": 582
   },
@@ -23885,18 +23925,18 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-06T22:06:32+00:00",
+   "at": "2026-12-06T22:30:01+00:00",
    "count": 92
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-06T22:06:33+00:00",
+   "at": "2026-12-06T22:30:01+00:00",
    "count": 92
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-06T22:06:33+00:00",
-   "count": 93
+   "at": "2026-12-06T22:30:02+00:00",
+   "count": 91
   },
   "x": {
    "ok": null,
@@ -23904,40 +23944,40 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-06T22:06:33+00:00",
-   "players": 141,
-   "read_at": "2026-12-06T22:06:33+00:00",
-   "saved_for_history": 105
+   "at": "2026-12-06T22:30:02+00:00",
+   "players": 140,
+   "read_at": "2026-12-06T22:30:02+00:00",
+   "saved_for_history": 104
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-06T22:06:34+00:00",
+   "at": "2026-12-06T22:30:03+00:00",
    "players": 77,
-   "read_at": "2026-12-06T22:06:33+00:00"
+   "read_at": "2026-12-06T22:30:02+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-06T22:06:34+00:00",
+   "at": "2026-12-06T22:30:03+00:00",
    "players": 10,
-   "read_at": "2026-12-06T22:06:34+00:00"
+   "read_at": "2026-12-06T22:30:03+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-06T22:06:34+00:00",
-   "games": 6,
-   "read_at": "2026-12-06T22:06:34+00:00"
+   "at": "2026-12-06T22:30:04+00:00",
+   "games": 5,
+   "read_at": "2026-12-06T22:30:04+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-06T22:06:35+00:00",
+   "at": "2026-12-06T22:30:04+00:00",
    "injuries": 15,
    "notes": 147,
-   "read_at": "2026-12-06T22:06:34+00:00"
+   "read_at": "2026-12-06T22:30:04+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-06T22:06:35+00:00",
-   "count": 42
+   "at": "2026-12-06T22:30:05+00:00",
+   "count": 46
   }
  }
 }
