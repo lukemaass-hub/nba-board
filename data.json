@@ -8860,7 +8860,7 @@
    "time": "22:00",
    "vs": "POR",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8868,11 +8868,11 @@
     },
     {
      "pos": "SG",
-     "name": "Cedric Coward"
+     "name": "Jaylen Wells"
     },
     {
      "pos": "SF",
-     "name": "Jaylen Wells"
+     "name": "Cedric Coward"
     },
     {
      "pos": "PF",
@@ -8882,14 +8882,15 @@
      "pos": "C",
      "name": "Zach Edey"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   },
   "POR": {
    "date": "2026-12-05",
    "time": "22:00",
    "vs": "MEM",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -8911,7 +8912,8 @@
      "pos": "C",
      "name": "Donovan Clingan"
     }
-   ]
+   ],
+   "source": "Basketball Monster"
   }
  },
  "season_minutes": {
@@ -15031,7 +15033,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-06T02:30:03+00:00",
+  "read_at": "2026-12-06T02:33:08+00:00",
   "date": "2026-12-05",
   "games": {
    "MEM@POR": {
@@ -17803,18 +17805,6 @@
   },
   {
    "team": "DAL",
-   "player": "Tarik Biberovic",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Heel",
-   "upd": "2026-12-01",
-   "until": "2026-12-19",
-   "note": "Expected to be out until at least Dec 19",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Tarik%20Biberovic"
-  },
-  {
-   "team": "DAL",
    "player": "Dereck Lively II",
    "src": "CBS",
    "kind": "O",
@@ -17824,6 +17814,18 @@
    "note": "Expected to be out until at least Dec 14",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Dereck%20Lively%20II"
+  },
+  {
+   "team": "DAL",
+   "player": "Tarik Biberovic",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Heel",
+   "upd": "2026-12-01",
+   "until": "2026-12-19",
+   "note": "Expected to be out until at least Dec 19",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Tarik%20Biberovic"
   },
   {
    "team": "DAL",
@@ -17848,6 +17850,30 @@
    "note": "Expected to be out until at least Dec 17",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Spencer%20Jones"
+  },
+  {
+   "team": "DET",
+   "player": "Javonte Green",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Groin",
+   "upd": "2026-12-05",
+   "until": "2026-12-13",
+   "note": "Expected to be out until at least Dec 13",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Javonte%20Green"
+  },
+  {
+   "team": "DET",
+   "player": "Paul Reed",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Ankle",
+   "upd": "2026-12-05",
+   "until": "",
+   "note": "",
+   "through": "2026-12-07",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Paul%20Reed"
   },
   {
    "team": "DET",
@@ -17935,18 +17961,6 @@
   },
   {
    "team": "HOU",
-   "player": "Tari Eason",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Illness",
-   "upd": "2026-12-05",
-   "until": "",
-   "note": "",
-   "through": "2026-12-07",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Tari%20Eason"
-  },
-  {
-   "team": "HOU",
    "player": "Isaiah Crawford",
    "src": "CBS",
    "kind": "G",
@@ -17956,6 +17970,18 @@
    "note": "",
    "through": "2026-12-07",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Isaiah%20Crawford"
+  },
+  {
+   "team": "HOU",
+   "player": "Tari Eason",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Illness",
+   "upd": "2026-12-05",
+   "until": "",
+   "note": "",
+   "through": "2026-12-07",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Tari%20Eason"
   },
   {
    "team": "IND",
@@ -17971,18 +17997,6 @@
   },
   {
    "team": "IND",
-   "player": "T.J. McConnell",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Hamstring",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "",
-   "through": "2026-12-07",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=T.J.%20McConnell"
-  },
-  {
-   "team": "IND",
    "player": "Tyrese Haliburton",
    "src": "CBS",
    "kind": "G",
@@ -17992,6 +18006,18 @@
    "note": "",
    "through": "2026-12-07",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Tyrese%20Haliburton"
+  },
+  {
+   "team": "IND",
+   "player": "T.J. McConnell",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Hamstring",
+   "upd": "2026-12-03",
+   "until": "",
+   "note": "",
+   "through": "2026-12-07",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=T.J.%20McConnell"
   },
   {
    "team": "IND",
@@ -18007,6 +18033,18 @@
   },
   {
    "team": "LAC",
+   "player": "Bradley Beal",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Knee",
+   "upd": "2026-12-05",
+   "until": "2026-12-10",
+   "note": "Expected to be out until at least Dec 10",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Bradley%20Beal"
+  },
+  {
+   "team": "LAC",
    "player": "Yanic Konan Niederhauser",
    "src": "CBS",
    "kind": "O",
@@ -18016,54 +18054,6 @@
    "note": "Expected to be out until at least Dec 10",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Yanic%20Konan%20Niederhauser"
-  },
-  {
-   "team": "LAC",
-   "player": "Darius Garland",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Groin",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "",
-   "through": "2026-12-07",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Darius%20Garland"
-  },
-  {
-   "team": "LAC",
-   "player": "Bradley Beal",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Knee",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "",
-   "through": "2026-12-07",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Bradley%20Beal"
-  },
-  {
-   "team": "LAC",
-   "player": "Brandon Ingram",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Achilles",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "",
-   "through": "2026-12-07",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Brandon%20Ingram"
-  },
-  {
-   "team": "LAC",
-   "player": "Rui Hachimura",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Hamstring",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "",
-   "through": "2026-12-07",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Rui%20Hachimura"
   },
   {
    "team": "LAC",
@@ -18235,6 +18225,18 @@
   },
   {
    "team": "NOP",
+   "player": "Bennedict Mathurin",
+   "src": "CBS",
+   "kind": "G",
+   "injury": "Foot",
+   "upd": "2026-12-03",
+   "until": "",
+   "note": "",
+   "through": "2026-12-07",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Bennedict%20Mathurin"
+  },
+  {
+   "team": "NOP",
    "player": "Jalen Green",
    "src": "CBS",
    "kind": "G",
@@ -18256,18 +18258,6 @@
    "note": "",
    "through": "2026-12-07",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Herbert%20Jones"
-  },
-  {
-   "team": "NOP",
-   "player": "Bennedict Mathurin",
-   "src": "CBS",
-   "kind": "G",
-   "injury": "Foot",
-   "upd": "2026-12-03",
-   "until": "",
-   "note": "",
-   "through": "2026-12-07",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Bennedict%20Mathurin"
   },
   {
    "team": "NYK",
@@ -18367,6 +18357,18 @@
   },
   {
    "team": "ORL",
+   "player": "Jonathan Isaac",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Knee",
+   "upd": "2026-12-05",
+   "until": "2026-12-14",
+   "note": "Expected to be out until at least Dec 14",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jonathan%20Isaac"
+  },
+  {
+   "team": "ORL",
    "player": "Izaiyah Nelson",
    "src": "CBS",
    "kind": "O",
@@ -18391,18 +18393,6 @@
   },
   {
    "team": "ORL",
-   "player": "Jonathan Isaac",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Knee",
-   "upd": "2026-12-05",
-   "until": "2026-12-14",
-   "note": "Expected to be out until at least Dec 14",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jonathan%20Isaac"
-  },
-  {
-   "team": "ORL",
    "player": "Paolo Banchero",
    "src": "CBS",
    "kind": "O",
@@ -18415,18 +18405,6 @@
   },
   {
    "team": "PHI",
-   "player": "Jaylen Brown",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Hamstring",
-   "upd": "2026-12-05",
-   "until": "2026-12-12",
-   "note": "Expected to be out until at least Dec 12",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jaylen%20Brown"
-  },
-  {
-   "team": "PHI",
    "player": "Dean Wade",
    "src": "CBS",
    "kind": "O",
@@ -18436,6 +18414,18 @@
    "note": "Expected to be out until at least Dec 12",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Dean%20Wade"
+  },
+  {
+   "team": "PHI",
+   "player": "Jaylen Brown",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Hamstring",
+   "upd": "2026-12-05",
+   "until": "2026-12-12",
+   "note": "Expected to be out until at least Dec 12",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Jaylen%20Brown"
   },
   {
    "team": "PHI",
@@ -18487,18 +18477,6 @@
   },
   {
    "team": "POR",
-   "player": "Damian Lillard",
-   "src": "CBS",
-   "kind": "O",
-   "injury": "Calf",
-   "upd": "2026-12-04",
-   "until": "2026-12-12",
-   "note": "Expected to be out until at least Dec 12",
-   "through": "",
-   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Damian%20Lillard"
-  },
-  {
-   "team": "POR",
    "player": "Yang Hansen",
    "src": "CBS",
    "kind": "O",
@@ -18508,6 +18486,18 @@
    "note": "Expected to be out until at least Dec 12",
    "through": "",
    "url": "https://www.cbssports.com/nba/injuries/#:~:text=Yang%20Hansen"
+  },
+  {
+   "team": "POR",
+   "player": "Damian Lillard",
+   "src": "CBS",
+   "kind": "O",
+   "injury": "Calf",
+   "upd": "2026-12-04",
+   "until": "2026-12-12",
+   "note": "Expected to be out until at least Dec 12",
+   "through": "",
+   "url": "https://www.cbssports.com/nba/injuries/#:~:text=Damian%20Lillard"
   },
   {
    "team": "POR",
@@ -21687,7 +21677,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-06T02:30:04+00:00",
+ "generated_at": "2026-12-06T02:33:08+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -21703,20 +21693,23 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-06T02:30:00+00:00",
+   "at": "2026-12-06T02:33:07+00:00",
    "teams": 4,
    "injuries": 14
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-06T02:30:00+00:00",
+   "at": "2026-12-06T02:33:08+00:00",
    "teams": 4,
-   "verified": 2,
-   "used": []
+   "verified": 4,
+   "used": [
+    "MEM",
+    "POR"
+   ]
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-06T02:30:00+00:00",
+   "at": "2026-12-06T02:33:08+00:00",
    "current_players": 490,
    "last_players": 582
   },
@@ -21726,17 +21719,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-06T02:30:01+00:00",
-   "count": 93
+   "at": "2026-12-06T02:33:08+00:00",
+   "count": 92
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-06T02:30:01+00:00",
+   "at": "2026-12-06T02:33:08+00:00",
    "count": 95
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-06T02:30:01+00:00",
+   "at": "2026-12-06T02:33:08+00:00",
    "count": 93
   },
   "x": {
@@ -21745,39 +21738,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-06T02:30:02+00:00",
+   "at": "2026-12-06T02:33:08+00:00",
    "players": 41,
    "read_at": "2026-12-06T02:30:01+00:00",
    "saved_for_history": 24
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-06T02:30:03+00:00",
+   "at": "2026-12-06T02:33:08+00:00",
    "players": 25,
    "read_at": "2026-12-06T02:30:02+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-06T02:30:03+00:00",
+   "at": "2026-12-06T02:33:08+00:00",
    "players": 10,
    "read_at": "2026-12-06T02:30:03+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-06T02:30:03+00:00",
+   "at": "2026-12-06T02:33:08+00:00",
    "games": 1,
-   "read_at": "2026-12-06T02:30:03+00:00"
+   "read_at": "2026-12-06T02:33:08+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-06T02:30:04+00:00",
+   "at": "2026-12-06T02:33:08+00:00",
    "injuries": 15,
    "notes": 151,
    "read_at": "2026-12-06T02:30:03+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-06T02:30:04+00:00",
+   "at": "2026-12-06T02:33:08+00:00",
    "count": 42
   }
  }
