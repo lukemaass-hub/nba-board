@@ -9150,7 +9150,7 @@
    "time": "21:00",
    "vs": "DEN",
    "home": false,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -9158,15 +9158,15 @@
     },
     {
      "pos": "SG",
-     "name": "Emanuel Sharp"
-    },
-    {
-     "pos": "SF",
      "name": "De'Andre Hunter"
     },
     {
-     "pos": "PF",
+     "pos": "SF",
      "name": "Keegan Murray"
+    },
+    {
+     "pos": "PF",
+     "name": "Precious Achiuwa"
     },
     {
      "pos": "C",
@@ -9179,7 +9179,7 @@
    "time": "21:00",
    "vs": "SAC",
    "home": true,
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     {
      "pos": "PG",
@@ -16397,7 +16397,7 @@
   ]
  },
  "lines": {
-  "read_at": "2026-12-07T01:30:03+00:00",
+  "read_at": "2026-12-07T01:39:13+00:00",
   "date": "2026-12-06",
   "games": {
    "SAC@DEN": {
@@ -16408,10 +16408,6 @@
    }
   },
   "tips": {
-   "ORL@CLE": [
-    "2026-12-06",
-    "18:00"
-   ],
    "WAS@NYK": [
     "2026-12-06",
     "18:00"
@@ -23194,6 +23190,19 @@
   },
   {
    "team": "UTA",
+   "player": "Svi Mykhailiuk",
+   "src": "RotoWire",
+   "kind": "G",
+   "injury": "",
+   "upd": "2026-12-06",
+   "until": "",
+   "note": "RotoWire tag: Ques",
+   "through": "2026-12-06",
+   "st": "q",
+   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=S.%20Mykhailiuk"
+  },
+  {
+   "team": "UTA",
    "player": "Josh Green",
    "src": "RotoWire",
    "kind": "O",
@@ -23230,19 +23239,6 @@
    "through": "2026-12-06",
    "st": "out",
    "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=L.%20Markkanen"
-  },
-  {
-   "team": "UTA",
-   "player": "Svi Mykhailiuk",
-   "src": "RotoWire",
-   "kind": "O",
-   "injury": "",
-   "upd": "2026-12-06",
-   "until": "",
-   "note": "RotoWire tag: Out",
-   "through": "2026-12-06",
-   "st": "out",
-   "url": "https://www.rotowire.com/basketball/nba-lineups.php#:~:text=S.%20Mykhailiuk"
   },
   {
    "team": "ORL",
@@ -24065,7 +24061,7 @@
   }
  ],
  "restrictions": [],
- "generated_at": "2026-12-07T01:30:03+00:00",
+ "generated_at": "2026-12-07T01:39:14+00:00",
  "sources": {
   "schedule": {
    "ok": true,
@@ -24081,20 +24077,20 @@
   },
   "rotowire": {
    "ok": true,
-   "at": "2026-12-07T01:30:00+00:00",
+   "at": "2026-12-07T01:39:12+00:00",
    "teams": 14,
    "injuries": 36
   },
   "bm_lineups": {
    "ok": true,
-   "at": "2026-12-07T01:30:00+00:00",
+   "at": "2026-12-07T01:39:12+00:00",
    "teams": 14,
-   "verified": 12,
+   "verified": 14,
    "used": []
   },
   "season_minutes": {
    "ok": true,
-   "at": "2026-12-07T01:30:00+00:00",
+   "at": "2026-12-07T01:39:12+00:00",
    "current_players": 490,
    "last_players": 582
   },
@@ -24104,17 +24100,17 @@
   },
   "cbs": {
    "ok": true,
-   "at": "2026-12-07T01:30:01+00:00",
+   "at": "2026-12-07T01:39:13+00:00",
    "count": 90
   },
   "covers": {
    "ok": true,
-   "at": "2026-12-07T01:30:01+00:00",
+   "at": "2026-12-07T01:39:13+00:00",
    "count": 93
   },
   "espn": {
    "ok": true,
-   "at": "2026-12-07T01:30:01+00:00",
+   "at": "2026-12-07T01:39:13+00:00",
    "count": 91
   },
   "x": {
@@ -24123,39 +24119,39 @@
   },
   "sportsline": {
    "ok": true,
-   "at": "2026-12-07T01:30:02+00:00",
+   "at": "2026-12-07T01:39:13+00:00",
    "players": 96,
    "read_at": "2026-12-07T01:30:01+00:00",
    "saved_for_history": 22
   },
   "rotowire_minutes": {
    "ok": true,
-   "at": "2026-12-07T01:30:02+00:00",
+   "at": "2026-12-07T01:39:13+00:00",
    "players": 77,
    "read_at": "2026-12-07T01:30:02+00:00"
   },
   "fantasypros": {
    "ok": true,
-   "at": "2026-12-07T01:30:03+00:00",
+   "at": "2026-12-07T01:39:13+00:00",
    "players": 10,
    "read_at": "2026-12-07T01:30:02+00:00"
   },
   "lines": {
    "ok": true,
-   "at": "2026-12-07T01:30:03+00:00",
+   "at": "2026-12-07T01:39:13+00:00",
    "games": 1,
-   "read_at": "2026-12-07T01:30:03+00:00"
+   "read_at": "2026-12-07T01:39:13+00:00"
   },
   "presserwire": {
    "ok": true,
-   "at": "2026-12-07T01:30:03+00:00",
+   "at": "2026-12-07T01:39:13+00:00",
    "injuries": 64,
    "notes": 52,
    "read_at": "2026-12-07T01:30:03+00:00"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-07T01:30:03+00:00",
+   "at": "2026-12-07T01:39:14+00:00",
    "count": 50
   }
  }
