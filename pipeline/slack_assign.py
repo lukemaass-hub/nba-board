@@ -146,7 +146,7 @@ ALSO_INCLUDE = {"2026-10-26": [OWNER]}
 ALWAYS_INCLUDE = [OWNER]
 
 
-PAUSED = False   # True = send nothing (user, Nov 19 2026 paused; Nov 20 owner-only instead)
+PAUSED = True   # user, Dec 7 2026: "disable the bot sending messages, we have it set up elsewhere now"
 # Owner only (user, Nov 17 2026: "have the info send to me so I can verify before it starts sending to other people"):
 # every report goes to the owner's DM with the bot, marked [TEST] with who it would have gone to. False = traders again.
 OWNER_ONLY = False   # user, Nov 24 2026: "lets start that again" (traders get their group DMs)

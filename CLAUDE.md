@@ -306,3 +306,6 @@ Plain language, no jargon, short answers. The user is not a developer: say exact
   ran the 6 AM refresh; a backup check ran 9 h late), so the timer slept until the 4 PM games. gate.py now reads ESPN's
   scoreboard (today + tomorrow, standard library) before choosing the next wake-up and in the backup gate
   (espn_tips / fix_schedule): ESPN's tip time wins, games missing from the schedule are added.
+- Dec 7 2026 (user): "disable the bot sending messages, we have it set up elsewhere now; also stop GitHub sends and checks for
+  now" -> PAUSED = True, and the update-data, pregame-timer and backtest-live workflows are DISABLED in GitHub (Actions >
+  workflow > "Enable workflow" turns each back on). Running runs were cancelled.
